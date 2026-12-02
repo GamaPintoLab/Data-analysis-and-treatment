@@ -1,0 +1,7878 @@
+supermodulo,gene
+Behavior,APP
+Behavior,ARRB2
+Behavior,BBS2
+Behavior,BBS4
+Behavior,CHRNA4
+Behavior,CHRNB2
+Behavior,CRHBP
+Behavior,FGF2
+Behavior,FOSB
+Behavior,GRM2
+Behavior,HDAC2
+Behavior,PAFAH1B1
+Behavior,PRKN
+Behavior,SEPTIN5
+Behavior,PTEN
+Behavior,SLC1A1
+Behavior,SNCA
+Behavior,TSC1
+Behavior,NRXN3
+Behavior,NRXN1
+Behavior,NRXN2
+Behavior,CARTPT
+Behavior,PUM1
+Behavior,INPP5F
+Behavior,MAPRE3
+Behavior,SHANK2
+Behavior,SEZ6L
+Behavior,CNTNAP2
+Behavior,SEZ6L2
+Behavior,SHANK1
+Behavior,NLGN3
+Behavior,NLGN4X
+Behavior,NLGN2
+Behavior,BTBD9
+Behavior,SEZ6
+Behavior,UBE2N
+Behavior,ARF6
+Behavior,SHMT1
+Behavior,SHMT2
+Behavior,GPD1
+Behavior,GPD1L
+Behavior,ERBB4
+Behavior,EGFR
+Behavior,MAPK1
+Behavior,MAPK3
+Behavior,MAPK7
+Behavior,MAPK11
+Behavior,MAPK14
+Behavior,XPO6
+Behavior,CASK
+Behavior,MPP1
+Behavior,MPP7
+Behavior,MPP2
+Behavior,MPP3
+Behavior,KCNH1
+Behavior,NCAM1
+Behavior,NCAM2
+Behavior,ERC2
+Behavior,ERC1
+Behavior,ADCY1
+Behavior,ADCY3
+Behavior,ADCY8
+Behavior,ADCY4
+Behavior,ADCY2
+Behavior,ADCY5
+Behavior,WIPF1
+Behavior,WIPF2
+Behavior,ATP1A3
+Behavior,ATP1A1
+Behavior,ATP1A2
+Behavior,ATP4A
+Behavior,LMNA
+Behavior,LMNB1
+Behavior,LMNB2
+Behavior,CDK5R1
+Behavior,CDK5R2
+Behavior,FXR1
+Behavior,FXR2
+Behavior,FMR1
+Behavior,GNAQ
+Behavior,GNA11
+Behavior,GNAZ
+Behavior,MFN2
+Behavior,MFN1
+Behavior,SEMA3A
+Behavior,SEMA3C
+Behavior,SEMA4C
+Behavior,SEMA4A
+Behavior,SEMA4D
+Behavior,SEMA6B
+Behavior,SEMA6D
+Behavior,SEMA5A
+Behavior,SEMA7A
+Behavior,SEMA4F
+Behavior,SEMA4B
+Behavior,TARDBP
+Behavior,CSNK1D
+Behavior,CSNK1E
+Behavior,CSNK1A1
+Behavior,MAPRE1
+Behavior,MAPRE2
+Behavior,PUM2
+Behavior,DLG1
+Behavior,DLG4
+Behavior,DLG2
+Behavior,DLG3
+Behavior,ATP2A1
+Behavior,ATP2A2
+Behavior,ATP2C1
+Behavior,GEMIN2
+Behavior,RASA1
+Behavior,ZBTB48
+Behavior,ZXDC
+Behavior,PRKACB
+Behavior,PRKACA
+Behavior,PRKACG
+Behavior,KCNA1
+Behavior,KCNA2
+Behavior,KCNA6
+Behavior,CDK5
+Behavior,CDK16
+Behavior,CDK18
+Behavior,CDK14
+Behavior,PRKAR2A
+Behavior,PRKAR2B
+Behavior,PRKAR1B
+Behavior,PRKAR1A
+Behavior,ADARB1
+Behavior,ADAR
+Behavior,PPP1R3E
+Behavior,AUTS2
+Behavior,FBRSL1
+Behavior,PLCB4
+Behavior,PLCB1
+Behavior,PPP1CC
+Behavior,PPP1CA
+Behavior,PPP1CB
+Behavior,CLOCK
+Behavior,NPAS2
+Behavior,PER1
+Behavior,KCTD15
+Behavior,KCTD1
+Behavior,SIRT1
+Behavior,DDX20
+Behavior,GPD2
+Behavior,HOMER2
+Behavior,HOMER1
+Behavior,HOMER3
+Behavior,ARFIP2
+Behavior,ARFIP1
+Behavior,AMFR
+Behavior,APOE
+Behavior,B2M
+Behavior,CALB1
+Behavior,CAMK4
+Behavior,CASP3
+Behavior,CBR3
+Behavior,CHRM1
+Behavior,CLN3
+Behavior,CREB1
+Behavior,CRH
+Behavior,EGR1
+Behavior,EP300
+Behavior,EPHB2
+Behavior,FEN1
+Behavior,FGF13
+Behavior,FYN
+Behavior,GATM
+Behavior,KAT2A
+Behavior,GPI
+Behavior,GRIA1
+Behavior,GRIN1
+Behavior,GRIN2A
+Behavior,GRIN2B
+Behavior,GRM5
+Behavior,HTT
+Behavior,INSR
+Behavior,KIT
+Behavior,MAP1A
+Behavior,MAPT
+Behavior,MECP2
+Behavior,MEF2C
+Behavior,MGAT3
+Behavior,NF1
+Behavior,NRGN
+Behavior,NTRK1
+Behavior,NTRK2
+Behavior,SERPINF1
+Behavior,PPP3CB
+Behavior,PRKCA
+Behavior,PRKCG
+Behavior,PRNP
+Behavior,LGMN
+Behavior,PTPRZ1
+Behavior,RASGRF1
+Behavior,S100B
+Behavior,ATXN1
+Behavior,SCN2A
+Behavior,ST3GAL4
+Behavior,SLC1A4
+Behavior,SLC6A1
+Behavior,SLC8A2
+Behavior,SLC8A3
+Behavior,ABCC8
+Behavior,SYT4
+Behavior,TAC1
+Behavior,VLDLR
+Behavior,TUSC3
+Behavior,PICALM
+Behavior,PIAS1
+Behavior,KAT2B
+Behavior,SYNJ1
+Behavior,EIF4A3
+Behavior,PJA2
+Behavior,DOP1B
+Behavior,DGCR2
+Behavior,SIGMAR1
+Behavior,ABCA7
+Behavior,ATP8A1
+Behavior,DEAF1
+Behavior,RGS14
+Behavior,PLK2
+Behavior,PGRMC1
+Behavior,CPEB3
+Behavior,CIC
+Behavior,CYFIP1
+Behavior,SYT11
+Behavior,ARC
+Behavior,CUX2
+Behavior,ADNP
+Behavior,MAPK8IP2
+Behavior,NIPBL
+Behavior,CHMP2B
+Behavior,BLOC1S6
+Behavior,GIT1
+Behavior,YTHDF1
+Behavior,SOBP
+Behavior,NSUN5
+Behavior,ACSS2
+Behavior,JPH3
+Behavior,SHROOM4
+Behavior,GPR158
+Behavior,CLSTN2
+Behavior,NDRG4
+Behavior,NETO1
+Behavior,MAGT1
+Behavior,BRSK1
+Behavior,TTBK1
+Behavior,PPP1R9B
+Behavior,ATAD1
+Behavior,TTC8
+Behavior,GPR155
+Behavior,JAKMIP1
+Behavior,ATXN1L
+Behavior,EIF2AK4
+Behavior,SHISA7
+Behavior,STAT5B
+Behavior,STAT6
+Behavior,STAT3
+Behavior,STAT4
+Behavior,STAT2
+Behavior,STAT1
+Behavior,ANK2
+Behavior,ANK3
+Behavior,ANK1
+Behavior,AKAP1
+Behavior,SRC
+Behavior,YES1
+Behavior,LYN
+Behavior,TYK2
+Behavior,JAK1
+Behavior,ABL2
+Behavior,FLNA
+Behavior,FLNC
+Behavior,FLNB
+Behavior,AGAP1
+Behavior,AGAP3
+Behavior,AGAP2
+Behavior,ATXN2
+Behavior,ATXN2L
+Behavior,CTNNB1
+Behavior,JUP
+Behavior,DYRK1A
+Behavior,DYRK1B
+Behavior,DYRK2
+Behavior,APLP2
+Behavior,APLP1
+Behavior,PTPRO
+Behavior,PTPRJ
+Behavior,MCU
+Behavior,MCUB
+Behavior,YWHAZ
+Behavior,YWHAB
+Behavior,YWHAH
+Behavior,YWHAG
+Behavior,YWHAQ
+Behavior,YWHAE
+Behavior,MOV10
+Behavior,EPS8L2
+Behavior,EPS8
+Behavior,MAP1B
+Behavior,MAP1S
+Behavior,PABPC1
+Behavior,HNRNPAB
+Behavior,HNRNPD
+Behavior,SCRIB
+Behavior,CAMK2D
+Behavior,CAMK2A
+Behavior,CAMK2G
+Behavior,CAMK2B
+Behavior,RBFOX3
+Behavior,RBFOX2
+Behavior,RBFOX1
+Behavior,GSK3B
+Behavior,GSK3A
+Behavior,NR1H2
+Behavior,HDAC4
+Behavior,HDAC5
+Behavior,HDAC9
+Behavior,HDAC6
+Behavior,RPS6KA3
+Behavior,RPS6KA2
+Behavior,RPS6KA1
+Behavior,RPS6KB1
+Behavior,AKT1
+Behavior,AKT2
+Behavior,RPS6KA5
+Behavior,AKT3
+Behavior,RPS6KA4
+Behavior,PRKCI
+Behavior,PRKCZ
+Behavior,AGO1
+Behavior,AGO2
+Behavior,AGO3
+Behavior,GARNL3
+Behavior,GRB2
+Behavior,RHOG
+Behavior,CDC42
+Behavior,EHMT2
+Behavior,EHMT1
+Behavior,CPEB2
+Behavior,CPEB4
+Behavior,TEX2
+Behavior,CHD9
+Behavior,CHD6
+Behavior,CHD8
+Behavior,DNM1
+Behavior,DNM2
+Behavior,DNM3
+Behavior,DNM1L
+Behavior,IRS1
+Behavior,IRS2
+Behavior,PQBP1
+Behavior,BLOC1S1
+Behavior,ABAT
+Behavior,ABCA2
+Behavior,ZFHX3
+Behavior,CNTN1
+Behavior,MTOR
+Behavior,GRM1
+Behavior,GRM6
+Behavior,KCND2
+Behavior,PEX13
+Behavior,SOD1
+Behavior,STRN
+Behavior,MTA1
+Behavior,NCOR1
+Behavior,NCOA2
+Behavior,BACE1
+Behavior,CRBN
+Behavior,VPS35
+Behavior,ANKH
+Behavior,LRRK2
+Behavior,OGT
+Behavior,CUL3
+Behavior,CUL4A
+Behavior,CUL4B
+Behavior,GEMIN5
+Behavior,CSNK2A1
+Behavior,CSNK2A2
+Behavior,SMN2
+Behavior,SMN1
+Behavior,ARHGEF40
+Behavior,CREBBP
+Behavior,UNC79
+Behavior,RACK1
+Behavior,KIF1B
+Behavior,KIF1A
+Behavior,KIF13B
+Behavior,PPP1R12B
+Behavior,PPP1R12A
+Behavior,PPP1R12C
+Behavior,PRKG1
+Behavior,ITPR1
+Behavior,ITPR2
+Behavior,ITPR3
+Behavior,UNC80
+Behavior,CSNK2B
+Behavior,FOSL2
+Behavior,ATF2
+Behavior,FOXO3
+Behavior,CRY2
+Behavior,DICER1
+Behavior,RPAP3
+Behavior,PIN1
+Behavior,ELP3
+Behavior,FBXL15
+Traffic,ABCA2
+Traffic,ABL2
+Traffic,GRK2
+Traffic,GRK3
+Traffic,AP2A1
+Traffic,AP2A2
+Traffic,AP1B1
+Traffic,AP2B1
+Traffic,AHSG
+Traffic,AIF1
+Traffic,AMPH
+Traffic,BIN1
+Traffic,ANK2
+Traffic,ANXA1
+Traffic,ANXA2
+Traffic,ANXA3
+Traffic,ANXA11
+Traffic,APLP1
+Traffic,APOA1
+Traffic,APOC2
+Traffic,APOC3
+Traffic,APOE
+Traffic,APP
+Traffic,ARF6
+Traffic,ARRB1
+Traffic,ARRB2
+Traffic,AXL
+Traffic,B2M
+Traffic,ADGRB1
+Traffic,BCL2L1
+Traffic,CFB
+Traffic,BICD1
+Traffic,C3
+Traffic,C4A
+Traffic,C4B
+Traffic,C4BPA
+Traffic,CALR
+Traffic,CANX
+Traffic,CAPN2
+Traffic,CAV1
+Traffic,CBL
+Traffic,CD9
+Traffic,SCARB1
+Traffic,SCARB2
+Traffic,CD44
+Traffic,CD47
+Traffic,CD63
+Traffic,CD81
+Traffic,CDC42
+Traffic,CDH13
+Traffic,CDK5
+Traffic,LYST
+Traffic,AP2M1
+Traffic,AP1S1
+Traffic,AP2S1
+Traffic,AP3S1
+Traffic,CLU
+Traffic,CLN3
+Traffic,CLTA
+Traffic,CLTB
+Traffic,CLTC
+Traffic,CSK
+Traffic,CSNK1D
+Traffic,CSNK1E
+Traffic,CSNK1G2
+Traffic,CSNK1G3
+Traffic,CTBP1
+Traffic,DGKQ
+Traffic,DLG4
+Traffic,DNM1
+Traffic,DNASE2
+Traffic,DNM2
+Traffic,DOCK1
+Traffic,DPYSL2
+Traffic,TOR1A
+Traffic,LPAR1
+Traffic,EFNB2
+Traffic,CTTN
+Traffic,EPS15
+Traffic,FMR1
+Traffic,FYN
+Traffic,GAK
+Traffic,GAS6
+Traffic,GRB2
+Traffic,GRIA1
+Traffic,GSN
+Traffic,H1-1
+Traffic,HIP1
+Traffic,HMGB1
+Traffic,HPCA
+Traffic,HSPG2
+Traffic,IGF2R
+Traffic,INPPL1
+Traffic,INSR
+Traffic,ITGA4
+Traffic,ITGAM
+Traffic,ITGAV
+Traffic,ITGB1
+Traffic,ITGB2
+Traffic,LGALS3
+Traffic,LIMK1
+Traffic,LRP1
+Traffic,LRP3
+Traffic,LRP4
+Traffic,LRPAP1
+Traffic,LYN
+Traffic,M6PR
+Traffic,MKLN1
+Traffic,MRC1
+Traffic,MYO1B
+Traffic,MX1
+Traffic,MYH9
+Traffic,MYLK
+Traffic,MYO1C
+Traffic,MYO1D
+Traffic,MYO1E
+Traffic,MYO5A
+Traffic,MYO5B
+Traffic,MYO6
+Traffic,NME1
+Traffic,OPHN1
+Traffic,PAK1
+Traffic,PRKN
+Traffic,PIK3C2A
+Traffic,PIK3C3
+Traffic,PIK3CA
+Traffic,PIK3CB
+Traffic,PI4KB
+Traffic,PLCG2
+Traffic,PPP3CA
+Traffic,PPP3CB
+Traffic,PPP3CC
+Traffic,PPP3R1
+Traffic,PPT1
+Traffic,PRKACA
+Traffic,PRKCD
+Traffic,PRKCE
+Traffic,MAPK1
+Traffic,MAPK3
+Traffic,PTK2
+Traffic,PTPN1
+Traffic,PTPRC
+Traffic,PTPRJ
+Traffic,RAB1A
+Traffic,RAB4A
+Traffic,RAB5A
+Traffic,RAB5B
+Traffic,RAB27B
+Traffic,RAB5C
+Traffic,RALA
+Traffic,RALB
+Traffic,RAP1A
+Traffic,RIT2
+Traffic,ROCK1
+Traffic,SORT1
+Traffic,ATXN2
+Traffic,SDCBP
+Traffic,ITSN1
+Traffic,SH3GL1
+Traffic,SH3GL2
+Traffic,SH3GL3
+Traffic,SMPD1
+Traffic,SNCB
+Traffic,SNCA
+Traffic,SNCG
+Traffic,SNX1
+Traffic,SOD1
+Traffic,SORL1
+Traffic,SRC
+Traffic,STAT3
+Traffic,STX1A
+Traffic,VAMP2
+Traffic,VAMP7
+Traffic,SYP
+Traffic,SYT1
+Traffic,SYT4
+Traffic,TF
+Traffic,TFRC
+Traffic,TGM2
+Traffic,THBS1
+Traffic,TSC2
+Traffic,TSG101
+Traffic,TUB
+Traffic,TYRO3
+Traffic,NR1H2
+Traffic,VAV2
+Traffic,VLDLR
+Traffic,VTN
+Traffic,YES1
+Traffic,LRP8
+Traffic,RAB7A
+Traffic,AP3B2
+Traffic,CLTCL1
+Traffic,PICALM
+Traffic,PIP5K1A
+Traffic,PLA2G6
+Traffic,EEA1
+Traffic,GAS7
+Traffic,DGKD
+Traffic,NUMB
+Traffic,BECN1
+Traffic,SNX3
+Traffic,CREG1
+Traffic,SYNJ1
+Traffic,MTMR2
+Traffic,WASF1
+Traffic,AP3D1
+Traffic,WASL
+Traffic,HIP1R
+Traffic,SYT7
+Traffic,UNC119
+Traffic,MTMR6
+Traffic,RABEP1
+Traffic,HGS
+Traffic,REPS2
+Traffic,MAPKAPK2
+Traffic,CYTH2
+Traffic,RAB9A
+Traffic,ZFYVE9
+Traffic,PICK1
+Traffic,SCAMP1
+Traffic,RIN1
+Traffic,CLINT1
+Traffic,ZFYVE16
+Traffic,TM9SF4
+Traffic,TBC1D5
+Traffic,SNX17
+Traffic,DNAJC6
+Traffic,ELMO1
+Traffic,MAGI2
+Traffic,FCHSD2
+Traffic,SNAP91
+Traffic,MRC2
+Traffic,RABGAP1L
+Traffic,IQSEC1
+Traffic,ARHGAP25
+Traffic,TOM1
+Traffic,DNM1L
+Traffic,ATP9A
+Traffic,ARPC3
+Traffic,TNK2
+Traffic,FLOT1
+Traffic,AP3S2
+Traffic,RABEPK
+Traffic,ABCA7
+Traffic,ATP8A1
+Traffic,RACK1
+Traffic,AP4B1
+Traffic,NEU3
+Traffic,USP20
+Traffic,RALBP1
+Traffic,EHD1
+Traffic,AP3M2
+Traffic,LMAN2
+Traffic,RAB31
+Traffic,CORO1A
+Traffic,PACSIN2
+Traffic,SYNRG
+Traffic,PARK7
+Traffic,RAB11FIP2
+Traffic,AAK1
+Traffic,NLGN1
+Traffic,INPP5F
+Traffic,EPN2
+Traffic,RAB21
+Traffic,USP33
+Traffic,FNBP1
+Traffic,IQSEC2
+Traffic,FCHO1
+Traffic,NCDN
+Traffic,MESD
+Traffic,SYT11
+Traffic,JMJD6
+Traffic,ARC
+Traffic,EHBP1
+Traffic,FKBP15
+Traffic,DNAJC13
+Traffic,NEDD4L
+Traffic,PIP5K1C
+Traffic,SCRIB
+Traffic,CORO1C
+Traffic,PLXNB2
+Traffic,LETMD1
+Traffic,HEATR5A
+Traffic,NECAP1
+Traffic,CLIP3
+Traffic,DNM3
+Traffic,APPL1
+Traffic,GAPVD1
+Traffic,VPS33B
+Traffic,AP3M1
+Traffic,SNX5
+Traffic,RABGEF1
+Traffic,SGSM3
+Traffic,DBNL
+Traffic,PYCARD
+Traffic,PACSIN3
+Traffic,HOOK2
+Traffic,EPN1
+Traffic,SNX12
+Traffic,LRP12
+Traffic,UBQLN2
+Traffic,PACSIN1
+Traffic,SH3KBP1
+Traffic,EHD4
+Traffic,EHD3
+Traffic,EHD2
+Traffic,ITSN2
+Traffic,CALY
+Traffic,PLLP
+Traffic,SH3GLB1
+Traffic,VPS28
+Traffic,RAB9B
+Traffic,SNX9
+Traffic,ANKFY1
+Traffic,NCKIPSD
+Traffic,RAB14
+Traffic,ATP6V1H
+Traffic,SYT17
+Traffic,LRP1B
+Traffic,RAB4B
+Traffic,CSNK1G1
+Traffic,NLGN3
+Traffic,HEATR5B
+Traffic,NECAB2
+Traffic,FNBP1L
+Traffic,OCIAD1
+Traffic,EPN3
+Traffic,RNF220
+Traffic,APPL2
+Traffic,ARL8B
+Traffic,PIP4P2
+Traffic,CARMIL1
+Traffic,LYAR
+Traffic,SLC48A1
+Traffic,RUFY2
+Traffic,SCYL2
+Traffic,VAC14
+Traffic,NECAP2
+Traffic,ARFGAP1
+Traffic,LMBRD1
+Traffic,SH3GLB2
+Traffic,SLC17A7
+Traffic,CAMK1D
+Traffic,RAB22A
+Traffic,ESYT2
+Traffic,MIB1
+Traffic,DENND1A
+Traffic,GPR107
+Traffic,EPS15L1
+Traffic,SMAP1
+Traffic,VIPAS39
+Traffic,ELMO2
+Traffic,USP46
+Traffic,MTMR9
+Traffic,MCTP1
+Traffic,CBLL1
+Traffic,RABEP2
+Traffic,DENND1C
+Traffic,RUFY1
+Traffic,ITCH
+Traffic,RAB34
+Traffic,WDR54
+Traffic,BLTP1
+Traffic,SGIP1
+Traffic,ATAD1
+Traffic,REPS1
+Traffic,STON2
+Traffic,CCDC32
+Traffic,LRSAM1
+Traffic,DNER
+Traffic,ARHGAP12
+Traffic,SNX18
+Traffic,STX1B
+Traffic,XKR4
+Traffic,FCHO2
+Traffic,ARAP1
+Traffic,LRRK2
+Traffic,OCIAD2
+Traffic,SLC9B2
+Traffic,SIRPA
+Traffic,TAMALIN
+Traffic,SCAMP5
+Traffic,PIKFYVE
+Traffic,STEAP2
+Traffic,BTBD8
+Traffic,ANKRD13D
+Traffic,RAB15
+Traffic,ARHGEF37
+Traffic,MYO18A
+Traffic,IQSEC3
+Traffic,ARF4
+Traffic,ARF5
+Traffic,CRK
+Traffic,CRKL
+Traffic,RHOG
+Traffic,MAP2K7
+Traffic,TLN2
+Traffic,TLN1
+Traffic,CD2AP
+Traffic,DYRK1A
+Traffic,DYRK1B
+Traffic,DYRK2
+Traffic,NLGN4X
+Traffic,NLGN2
+Traffic,MSN
+Traffic,EZR
+Traffic,RDX
+Traffic,NF2
+Traffic,NRXN1
+Traffic,NRXN3
+Traffic,NRXN2
+Traffic,VPS45
+Traffic,VPS18
+Traffic,KANSL1
+Traffic,SYT2
+Traffic,SYT5
+Traffic,RBSN
+Traffic,WIPF1
+Traffic,WIPF2
+Traffic,PAFAH1B1
+Traffic,DAB1
+Traffic,MAP3K4
+Traffic,GNAQ
+Traffic,GNA11
+Traffic,GNAZ
+Traffic,VPS33A
+Traffic,HCLS1
+Traffic,VPS35
+Traffic,WWP2
+Traffic,WWP1
+Traffic,TJP2
+Traffic,TJP1
+Traffic,ACTN1
+Traffic,ACTN2
+Traffic,SPTBN2
+Traffic,SPTA1
+Traffic,SPTBN1
+Traffic,SPTBN4
+Traffic,SPTAN1
+Traffic,AP1M1
+Traffic,PRKCG
+Traffic,PRKCB
+Traffic,PRKCA
+Traffic,RASA1
+Traffic,INPP5B
+Traffic,OCRL
+Traffic,BICD2
+Traffic,PTPN11
+Traffic,PTPN6
+Traffic,NUMBL
+Traffic,AP3B1
+Traffic,SNAP29
+Traffic,PLCB4
+Traffic,PLCB1
+Traffic,MAPK8
+Traffic,MAPK10
+Traffic,MAPK9
+Traffic,GTF2A1
+Traffic,ARFGAP3
+Traffic,PCYT1A
+Traffic,PCYT1B
+Traffic,NAA25
+Traffic,RAB11B
+Traffic,HOOK3
+Traffic,HOOK1
+Traffic,DCTN2
+Traffic,LRRK1
+Traffic,VPS8
+Traffic,USP9X
+Traffic,USP9Y
+Traffic,USP24
+Traffic,POFUT1
+Traffic,AKT1
+Traffic,AKT2
+Traffic,ATP1A1
+Traffic,ATP1A2
+Traffic,ATP1A3
+Traffic,ATP1B1
+Traffic,ATP1B2
+Traffic,ATP1B3
+Traffic,ATP2B4
+Traffic,ATP4A
+Traffic,HCN2
+Traffic,CACNA1A
+Traffic,CACNA1B
+Traffic,CACNA1C
+Traffic,CACNA1E
+Traffic,CACNA2D1
+Traffic,CREBL2
+Traffic,DLG1
+Traffic,SLC29A1
+Traffic,EPRS1
+Traffic,FABP3
+Traffic,ACSL1
+Traffic,ACSL3
+Traffic,GPM6B
+Traffic,GRB10
+Traffic,GRM6
+Traffic,GSK3A
+Traffic,SLC29A2
+Traffic,IRS1
+Traffic,KCNJ3
+Traffic,KCNJ4
+Traffic,KCNJ6
+Traffic,KCNJ9
+Traffic,KCNJ10
+Traffic,KCNJ11
+Traffic,NOS1
+Traffic,PIK3R1
+Traffic,FXYD1
+Traffic,PRKCI
+Traffic,PRNP
+Traffic,RAB3B
+Traffic,RGS4
+Traffic,RPS6KB1
+Traffic,SLC1A1
+Traffic,SLC1A2
+Traffic,SLC1A3
+Traffic,SLC1A4
+Traffic,SLC1A6
+Traffic,SLC2A1
+Traffic,SLC2A3
+Traffic,SLC3A2
+Traffic,SLC6A1
+Traffic,SLC6A7
+Traffic,SLC6A9
+Traffic,SLC6A11
+Traffic,SLC7A1
+Traffic,SLC8A1
+Traffic,SLC8A3
+Traffic,SLC9A1
+Traffic,SLC12A2
+Traffic,SLC16A2
+Traffic,SNAP25
+Traffic,ABCC8
+Traffic,TRPM2
+Traffic,SLC30A1
+Traffic,SHOC2
+Traffic,SLC7A5
+Traffic,IRS2
+Traffic,PEA15
+Traffic,CACNA1I
+Traffic,SYNGR3
+Traffic,SLC25A27
+Traffic,AKAP5
+Traffic,CARTPT
+Traffic,SLC12A6
+Traffic,HCN4
+Traffic,SLC9A6
+Traffic,ARL6IP5
+Traffic,SORBS1
+Traffic,CERS1
+Traffic,ARPP19
+Traffic,SLC38A3
+Traffic,SLC27A5
+Traffic,SLC27A4
+Traffic,SLC27A2
+Traffic,ARL6IP1
+Traffic,SLC7A8
+Traffic,ISCU
+Traffic,LRRC8B
+Traffic,SLC39A14
+Traffic,SLC7A11
+Traffic,SLC24A2
+Traffic,SLC39A6
+Traffic,STK39
+Traffic,TRPV2
+Traffic,PRKAG2
+Traffic,SIRT6
+Traffic,FXYD7
+Traffic,FXYD6
+Traffic,SLC38A2
+Traffic,PID1
+Traffic,SELENOS
+Traffic,LRRC8A
+Traffic,SLC7A10
+Traffic,SLC39A10
+Traffic,SLC30A5
+Traffic,SLC38A1
+Traffic,LRRC8C
+Traffic,SLC9A7
+Traffic,OSBPL8
+Traffic,SLC18B1
+Traffic,SLC36A4
+Traffic,SLC39A11
+Traffic,SLC36A1
+Traffic,HCN1
+Traffic,SLC27A1
+Traffic,WNK1
+Traffic,WNK3
+Traffic,WNK2
+Traffic,FTH1
+Traffic,CYTH1
+Traffic,CYTH3
+Traffic,STAU2
+Traffic,STAU1
+Traffic,RAE1
+Traffic,SCD
+Traffic,SCD5
+Traffic,ERBB4
+Traffic,EGFR
+Traffic,TPT1
+Traffic,ANK3
+Traffic,ANK1
+Traffic,TYK2
+Traffic,JAK1
+Traffic,STK3
+Traffic,STK4
+Traffic,NIPA1
+Traffic,FAT3
+Traffic,FAT4
+Traffic,FAT2
+Traffic,KAZN
+Traffic,CASK
+Traffic,MPP1
+Traffic,MPP7
+Traffic,MPP2
+Traffic,MPP3
+Traffic,GPC5
+Traffic,GPC1
+Traffic,GPC6
+Traffic,NCAM1
+Traffic,NCAM2
+Traffic,CELSR2
+Traffic,SYTL5
+Traffic,SYTL2
+Traffic,PAK3
+Traffic,PAK2
+Traffic,ENAH
+Traffic,EVL
+Traffic,VASP
+Traffic,SPTB
+Traffic,FXR1
+Traffic,FXR2
+Traffic,G3BP1
+Traffic,G3BP2
+Traffic,SYNCRIP
+Traffic,HNRNPR
+Traffic,ARHGEF6
+Traffic,ARHGEF7
+Traffic,DST
+Traffic,MACF1
+Traffic,PLEC
+Traffic,DSP
+Traffic,ARHGAP17
+Traffic,ARHGAP44
+Traffic,PDXP
+Traffic,FZD3
+Traffic,MAP1A
+Traffic,MAP1B
+Traffic,MAP1S
+Traffic,LLGL1
+Traffic,LLGL2
+Traffic,WWC1
+Traffic,ROCK2
+Traffic,CAMK2D
+Traffic,CAMK2A
+Traffic,CAMK2G
+Traffic,CAMK2B
+Traffic,SEMA3A
+Traffic,SEMA3C
+Traffic,SEMA4C
+Traffic,SEMA4A
+Traffic,SEMA4D
+Traffic,SEMA6B
+Traffic,SEMA6D
+Traffic,SEMA5A
+Traffic,SEMA7A
+Traffic,SEMA4F
+Traffic,SEMA4B
+Traffic,TARDBP
+Traffic,KCNMA1
+Traffic,GSK3B
+Traffic,SDC3
+Traffic,SDC4
+Traffic,KIF1B
+Traffic,KIF1A
+Traffic,KIF13B
+Traffic,WBP2
+Traffic,PUM2
+Traffic,PUM1
+Traffic,DLG2
+Traffic,DLG3
+Traffic,TRIO
+Traffic,KALRN
+Traffic,ARHGEF25
+Traffic,PTPRD
+Traffic,PTPRF
+Traffic,PTPRS
+Traffic,PTPRZ1
+Traffic,SKP1
+Traffic,RHEB
+Traffic,GNAO1
+Traffic,GNAI2
+Traffic,GNAI1
+Traffic,GNAI3
+Traffic,SNX16
+Traffic,TBL1XR1
+Traffic,DVL3
+Traffic,DVL1
+Traffic,TRIM3
+Traffic,TRIM2
+Traffic,SMAD4
+Traffic,XRN1
+Traffic,XRN2
+Traffic,UBAP2
+Traffic,UBAP2L
+Traffic,MTOR
+Traffic,RPTOR
+Traffic,MYCBP2
+Traffic,TAOK1
+Traffic,TAOK3
+Traffic,TAOK2
+Traffic,STRIP1
+Traffic,STRIP2
+Traffic,FBXO45
+Traffic,MAP2K6
+Traffic,MAP2K4
+Traffic,STK38L
+Traffic,KRAS
+Traffic,HRAS
+Traffic,NRAS
+Traffic,RRAS2
+Traffic,RRAS
+Traffic,RAP1B
+Traffic,MRAS
+Traffic,ACVR1B
+Traffic,SMAD3
+Traffic,SMAD2
+Traffic,ACTR2
+Traffic,CDK16
+Traffic,CDK18
+Traffic,CDK14
+Traffic,GIT2
+Traffic,GIT1
+Traffic,CAPRIN1
+Traffic,CAPRIN2
+Traffic,PPFIA2
+Traffic,PPFIA1
+Traffic,PPFIA3
+Traffic,PPFIA4
+Traffic,MATK
+Traffic,LAMA5
+Traffic,LAMA4
+Traffic,LAMA2
+Traffic,LAMC1
+Traffic,PIK3CD
+Traffic,ARHGAP1
+Traffic,FBXW7
+Traffic,NLK
+Traffic,UEVLD
+Traffic,KATNAL1
+Traffic,CHD9
+Traffic,CHD6
+Traffic,CHD8
+Traffic,CAPZB
+Traffic,BRAF
+Traffic,RAF1
+Traffic,RICTOR
+Traffic,MOB4
+Traffic,FOXO3
+Traffic,ANAPC2
+Traffic,MAPK14
+Traffic,MAPK11
+Traffic,MAPK7
+Traffic,LPP
+Traffic,ZYX
+Traffic,AKT3
+Traffic,RPS6KA1
+Traffic,RPS6KA5
+Traffic,RPS6KA2
+Traffic,RPS6KA4
+Traffic,RPS6KA3
+Traffic,LIN7B
+Traffic,LIN7C
+Traffic,LIN7A
+Traffic,PDZD11
+Traffic,MAPKAP1
+Traffic,TSC1
+Traffic,ACTR3
+Traffic,ACTR3B
+Traffic,RXRA
+Traffic,RXRB
+Traffic,NR2F1
+Traffic,NR2F6
+Traffic,PDPK1
+Traffic,PTEN
+Traffic,BMPR2
+Traffic,GNL3L
+Traffic,GNL3
+Traffic,PIP4K2A
+Traffic,PIP4K2B
+Traffic,PIP4K2C
+Traffic,DBN1
+Traffic,UBE3A
+Traffic,ARFIP2
+Traffic,ARFIP1
+Traffic,ABCA3
+Traffic,ADRA2A
+Traffic,AP1G1
+Traffic,ARHGDIA
+Traffic,ALDH7A1
+Traffic,CACNB4
+Traffic,CASP3
+Traffic,FGA
+Traffic,FGB
+Traffic,FGG
+Traffic,KCNB1
+Traffic,LAMP1
+Traffic,LGALS9
+Traffic,NSF
+Traffic,P2RY1
+Traffic,PLS3
+Traffic,SEPTIN5
+Traffic,SEPTIN4
+Traffic,PRKAA1
+Traffic,PRKAR1B
+Traffic,MAP2K1
+Traffic,MAP2K2
+Traffic,RAB3A
+Traffic,SEC13
+Traffic,STX4
+Traffic,STXBP1
+Traffic,STXBP3
+Traffic,SYN1
+Traffic,TAC1
+Traffic,EIPR1
+Traffic,USP7
+Traffic,STAM
+Traffic,DOC2B
+Traffic,DOC2A
+Traffic,CADPS
+Traffic,VAMP4
+Traffic,SNX4
+Traffic,NRP1
+Traffic,BSN
+Traffic,RAB29
+Traffic,BAIAP3
+Traffic,SLC4A8
+Traffic,VPS4B
+Traffic,RAB3D
+Traffic,PREPL
+Traffic,SEC24C
+Traffic,RIMS2
+Traffic,RIMS3
+Traffic,SCRN1
+Traffic,GAB2
+Traffic,C2CD5
+Traffic,SEC24D
+Traffic,SV2B
+Traffic,DOP1B
+Traffic,PDCD6IP
+Traffic,SEC24B
+Traffic,LYPLA1
+Traffic,CSPG5
+Traffic,SEC24A
+Traffic,CPLX2
+Traffic,CPLX1
+Traffic,RAPGEF4
+Traffic,RNF139
+Traffic,SNF8
+Traffic,SEC31A
+Traffic,RPH3A
+Traffic,RAB3GAP1
+Traffic,SV2C
+Traffic,RIMS1
+Traffic,MON2
+Traffic,CLASP2
+Traffic,SCFD1
+Traffic,CLASP1
+Traffic,ATP13A2
+Traffic,SNAPIN
+Traffic,PTPN23
+Traffic,ERC2
+Traffic,ATP2C1
+Traffic,VPS4A
+Traffic,CHMP2A
+Traffic,STXBP6
+Traffic,SAR1B
+Traffic,DYNC1LI1
+Traffic,BET1L
+Traffic,CHMP3
+Traffic,STX18
+Traffic,WDR44
+Traffic,WDR41
+Traffic,SMPD3
+Traffic,SAR1A
+Traffic,SPHK2
+Traffic,GRIPAP1
+Traffic,SYT13
+Traffic,RINT1
+Traffic,MICAL1
+Traffic,NDRG4
+Traffic,PGAP1
+Traffic,DNAJC5
+Traffic,YIPF5
+Traffic,RAB33B
+Traffic,ANKRD27
+Traffic,SYT3
+Traffic,RAB2B
+Traffic,ZNRF1
+Traffic,FBXL20
+Traffic,SYT12
+Traffic,CADPS2
+Traffic,PRRT2
+Traffic,LYPLAL1
+Traffic,TBC1D20
+Traffic,STXBP5
+Traffic,RIMS4
+Traffic,SMCR8
+Traffic,SYT6
+Traffic,CNST
+Traffic,LGI3
+Traffic,ZNRF2
+Traffic,CBARP
+Traffic,RAB37
+Traffic,CPLX3
+Traffic,RAP2B
+Traffic,RAP2A
+Traffic,RAP2C
+Traffic,SLC35F6
+Traffic,PLIN3
+Traffic,PDIA6
+Traffic,RAB10
+Traffic,RAB8B
+Traffic,RAB8A
+Traffic,NUP155
+Traffic,WLS
+Traffic,NUP214
+Traffic,SRRM1
+Traffic,NXF1
+Traffic,USP8
+Traffic,PCSK2
+Traffic,PCSK1
+Traffic,CALML5
+Traffic,CABP1
+Traffic,EXOC2
+Traffic,TGFB2
+Traffic,GDF10
+Traffic,CFL2
+Traffic,DSTN
+Traffic,CFL1
+Traffic,CLGN
+Traffic,CSNK1A1
+Traffic,ATP2A1
+Traffic,ATP2A2
+Traffic,ITPR1
+Traffic,ITPR2
+Traffic,ITPR3
+Traffic,SRPRA
+Traffic,DENND4A
+Traffic,DENND4C
+Traffic,DENND4B
+Traffic,RANBP2
+Traffic,RGPD6
+Traffic,RGPD8
+Traffic,RGPD5
+Traffic,RANBP1
+Traffic,SEC16A
+Traffic,SEC61A2
+Traffic,SEC61A1
+Traffic,SPOP
+Traffic,PRKACB
+Traffic,PRKACG
+Traffic,XPO1
+Traffic,NUP88
+Traffic,ARHGAP26
+Traffic,GOSR1
+Traffic,NFKB1
+Traffic,RELA
+Traffic,REL
+Traffic,PGLYRP2
+Traffic,RCC1
+Traffic,ZC3H3
+Traffic,STIM1
+Traffic,STIM2
+Signalling,ADRA2A
+Signalling,AGT
+Signalling,AMBP
+Signalling,XIAP
+Signalling,APOE
+Signalling,APP
+Signalling,ARRB1
+Signalling,ARRB2
+Signalling,BRAF
+Signalling,CAV1
+Signalling,CD44
+Signalling,CD81
+Signalling,CHI3L1
+Signalling,ATF2
+Signalling,CRK
+Signalling,CRKL
+Signalling,CRYAB
+Signalling,MAPK14
+Signalling,CSK
+Signalling,CCN2
+Signalling,CTSH
+Signalling,CYLD
+Signalling,DAG1
+Signalling,DAXX
+Signalling,DDT
+Signalling,GSDME
+Signalling,DLG1
+Signalling,DUSP3
+Signalling,DVL3
+Signalling,LPAR1
+Signalling,EGFR
+Signalling,EPHA4
+Signalling,EPHA7
+Signalling,EPHB2
+Signalling,ERBB4
+Signalling,PTK2B
+Signalling,FBLN1
+Signalling,FKTN
+Signalling,FGA
+Signalling,FGB
+Signalling,FGF2
+Signalling,FGF12
+Signalling,FGF13
+Signalling,FGFR3
+Signalling,FGG
+Signalling,FOXM1
+Signalling,FLT1
+Signalling,FN1
+Signalling,GAS6
+Signalling,GBA1
+Signalling,GBP1
+Signalling,GH1
+Signalling,GNAI2
+Signalling,GPR37
+Signalling,GPS1
+Signalling,GPS2
+Signalling,GRB2
+Signalling,GRIK2
+Signalling,GRM1
+Signalling,GRM4
+Signalling,GRM5
+Signalling,GSTP1
+Signalling,HMGB1
+Signalling,HRAS
+Signalling,PRMT1
+Signalling,HSF1
+Signalling,DNAJA1
+Signalling,IGBP1
+Signalling,IKBKB
+Signalling,IL1RAP
+Signalling,IL6ST
+Signalling,INSR
+Signalling,IRAK1
+Signalling,ITGA1
+Signalling,ITGAV
+Signalling,JUN
+Signalling,KARS1
+Signalling,KIT
+Signalling,KRAS
+Signalling,LGALS9
+Signalling,LYN
+Signalling,NBR1
+Signalling,SMAD3
+Signalling,SMAD4
+Signalling,MEF2C
+Signalling,MAP3K4
+Signalling,MAP3K5
+Signalling,MEN1
+Signalling,MIF
+Signalling,MAP3K9
+Signalling,MAP3K10
+Signalling,MT3
+Signalling,NF1
+Signalling,NFKB1
+Signalling,NRAS
+Signalling,NTRK1
+Signalling,NTRK2
+Signalling,NTRK3
+Signalling,P2RX7
+Signalling,P2RY1
+Signalling,PEBP1
+Signalling,PAK1
+Signalling,PAK2
+Signalling,PAK3
+Signalling,PRKN
+Signalling,PDGFRB
+Signalling,PER1
+Signalling,PHB1
+Signalling,PIK3CB
+Signalling,PIK3R2
+Signalling,PIN1
+Signalling,PLCG2
+Signalling,PPIA
+Signalling,PPP1CB
+Signalling,PPP1CC
+Signalling,PPP5C
+Signalling,PRKCA
+Signalling,PRKCD
+Signalling,PRKCZ
+Signalling,MAPK1
+Signalling,MAPK3
+Signalling,MAPK4
+Signalling,MAPK7
+Signalling,MAPK8
+Signalling,MAPK11
+Signalling,MAPK9
+Signalling,MAPK10
+Signalling,MAP2K1
+Signalling,MAP2K2
+Signalling,MAP2K5
+Signalling,MAP2K6
+Signalling,MAP2K7
+Signalling,EIF2AK2
+Signalling,PSMD10
+Signalling,PTPN1
+Signalling,PTPN2
+Signalling,PTPN3
+Signalling,PTPN6
+Signalling,PTPN11
+Signalling,PTPRC
+Signalling,PTPRJ
+Signalling,PTPRR
+Signalling,QARS1
+Signalling,MAP4K2
+Signalling,RAF1
+Signalling,RAP1A
+Signalling,RAP2A
+Signalling,RASGRF1
+Signalling,RIT2
+Signalling,ROBO1
+Signalling,ROCK1
+Signalling,RRAS
+Signalling,S100A7
+Signalling,CX3CL1
+Signalling,SDCBP
+Signalling,MAP2K4
+Signalling,SH3GL2
+Signalling,SMPD1
+Signalling,SOD1
+Signalling,SRC
+Signalling,STK3
+Signalling,STK4
+Signalling,MAP3K7
+Signalling,TGFB2
+Signalling,THBS1
+Signalling,TPD52L1
+Signalling,NR2C2
+Signalling,TRAF2
+Signalling,TRAF6
+Signalling,UCHL1
+Signalling,EZR
+Signalling,YWHAE
+Signalling,YWHAZ
+Signalling,SCG2
+Signalling,NELFE
+Signalling,SHOC2
+Signalling,PABPN1
+Signalling,BRAP
+Signalling,SEMA7A
+Signalling,MAP4K3
+Signalling,MADD
+Signalling,PDE8B
+Signalling,EIF3A
+Signalling,BECN1
+Signalling,PEA15
+Signalling,ADAM9
+Signalling,RIPK2
+Signalling,IQGAP1
+Signalling,NRP1
+Signalling,HDAC3
+Signalling,KSR1
+Signalling,SPAG9
+Signalling,MFHAS1
+Signalling,MAPKAPK2
+Signalling,ITGB1BP1
+Signalling,GPR37L1
+Signalling,TAOK2
+Signalling,NRXN1
+Signalling,MAP4K4
+Signalling,ARHGEF6
+Signalling,ROCK2
+Signalling,MAPK8IP1
+Signalling,AKAP12
+Signalling,CARTPT
+Signalling,NCOR1
+Signalling,RAPGEF2
+Signalling,PJA2
+Signalling,SH2D3C
+Signalling,RANBP9
+Signalling,RASGRP1
+Signalling,NAMPT
+Signalling,ATP6AP2
+Signalling,RNF41
+Signalling,STUB1
+Signalling,PAK4
+Signalling,TNIP1
+Signalling,ABCA7
+Signalling,SEMA3A
+Signalling,PRMT5
+Signalling,TAB1
+Signalling,GPNMB
+Signalling,STK25
+Signalling,ARL6IP5
+Signalling,RGS14
+Signalling,CAMKK2
+Signalling,MAP3K2
+Signalling,ZMYND11
+Signalling,ERP29
+Signalling,FERMT2
+Signalling,COPS5
+Signalling,MAP4K5
+Signalling,AKAP13
+Signalling,PDCD10
+Signalling,PHB2
+Signalling,RNF13
+Signalling,KLHDC10
+Signalling,TNIK
+Signalling,MAPK8IP3
+Signalling,PLCB1
+Signalling,PHLPP1
+Signalling,WWC1
+Signalling,SASH1
+Signalling,ZDHHC17
+Signalling,SIRT3
+Signalling,MAPK8IP2
+Signalling,DSTYK
+Signalling,PDCD4
+Signalling,STK39
+Signalling,SLCO3A1
+Signalling,PYCARD
+Signalling,MINK1
+Signalling,APIP
+Signalling,ZDHHC9
+Signalling,DNAJC27
+Signalling,TAOK3
+Signalling,MBIP
+Signalling,NLK
+Signalling,CDK12
+Signalling,NECAB2
+Signalling,SEMA4C
+Signalling,LAMTOR1
+Signalling,SBNO1
+Signalling,FBXW7
+Signalling,SYNJ2BP
+Signalling,MYDGF
+Signalling,DHX33
+Signalling,PAK6
+Signalling,DUSP22
+Signalling,PRDM11
+Signalling,PAK5
+Signalling,TAOK1
+Signalling,JCAD
+Signalling,SH3RF1
+Signalling,PRDM15
+Signalling,AIDA
+Signalling,NDRG4
+Signalling,WNK2
+Signalling,DUSP26
+Signalling,CDK5RAP3
+Signalling,CCM2
+Signalling,ITCH
+Signalling,TRAF7
+Signalling,MAP1LC3A
+Signalling,ZNF622
+Signalling,LRRK2
+Signalling,TMEM219
+Signalling,SIRPA
+Signalling,GLIPR2
+Signalling,PAQR3
+Signalling,DAB2IP
+Signalling,BMPER
+Signalling,FLCN
+Signalling,TAB3
+Signalling,KSR2
+Signalling,RELL2
+Signalling,CCDC88C
+Signalling,RAP1B
+Signalling,RRAS2
+Signalling,RAP2B
+Signalling,RAP2C
+Signalling,SUMO1
+Signalling,UBE2G2
+Signalling,RSU1
+Signalling,FYN
+Signalling,YES1
+Signalling,TYK2
+Signalling,JAK1
+Signalling,ABL2
+Signalling,CDC42
+Signalling,RHOG
+Signalling,DOCK3
+Signalling,DOCK4
+Signalling,DOCK1
+Signalling,DOCK5
+Signalling,AFDN
+Signalling,STK24
+Signalling,GDF10
+Signalling,STRN3
+Signalling,STRN
+Signalling,STRN4
+Signalling,PPM1A
+Signalling,PPM1B
+Signalling,PPP1CA
+Signalling,CDC37
+Signalling,CDC37L1
+Signalling,JUND
+Signalling,PTPN5
+Signalling,DHX15
+Signalling,DHX16
+Signalling,DHX38
+Signalling,DHX32
+Signalling,DHX8
+Signalling,PPP6C
+Signalling,PPP2CB
+Signalling,GSK3B
+Signalling,GSK3A
+Signalling,SH2B1
+Signalling,SKP1
+Signalling,VAV2
+Signalling,SSH3
+Signalling,SSH2
+Signalling,SSH1
+Signalling,SPOP
+Signalling,MRAS
+Signalling,RALB
+Signalling,RALA
+Signalling,PLCG1
+Signalling,MYO3B
+Signalling,LIMS1
+Signalling,PPP6R3
+Signalling,PPP6R2
+Signalling,PPP6R1
+Signalling,CAPZB
+Signalling,CAPZA1
+Signalling,CAPZA2
+Signalling,ELMO1
+Signalling,ELMO2
+Signalling,CBL
+Signalling,ABR
+Signalling,RHOA
+Signalling,BCR
+Signalling,RAPGEF1
+Signalling,GRN
+Signalling,ITGA6
+Signalling,ITGB1
+Signalling,MMUT
+Signalling,PLXNB1
+Signalling,RANGAP1
+Signalling,RAP1GAP
+Signalling,RGS7
+Signalling,RGS10
+Signalling,THY1
+Signalling,TSC1
+Signalling,RGS6
+Signalling,RGP1
+Signalling,TANK
+Signalling,RASGRP2
+Signalling,APC2
+Signalling,RACK1
+Signalling,SEMA4D
+Signalling,RALBP1
+Signalling,RAB11FIP2
+Signalling,SNX13
+Signalling,DOCK9
+Signalling,SRGAP2
+Signalling,SCRIB
+Signalling,CORO1C
+Signalling,SIPA1L1
+Signalling,PRELID1
+Signalling,SGSM3
+Signalling,TBC1D7
+Signalling,SNX9
+Signalling,ASAP3
+Signalling,DOCK10
+Signalling,ZC3H15
+Signalling,RALGAPB
+Signalling,RALGAPA2
+Signalling,RIC1
+Signalling,ALS2
+Signalling,RTN4R
+Signalling,MTMR9
+Signalling,NDEL1
+Signalling,RGS8
+Signalling,MTSS2
+Signalling,SNX18
+Signalling,EVI5L
+Signalling,ARAP1
+Signalling,TBC1D20
+Signalling,DOCK11
+Signalling,RALGAPA1
+Signalling,SUCLA2
+Signalling,SUCLG2
+Signalling,EIF3M
+Signalling,CUL3
+Signalling,CUL4A
+Signalling,CUL4B
+Signalling,AGAP1
+Signalling,AGAP3
+Signalling,AGAP2
+Signalling,TSC2
+Signalling,HTRA2
+Signalling,HTRA1
+Signalling,ARHGEF7
+Signalling,ARHGAP17
+Signalling,ARHGAP44
+Signalling,PDXP
+Signalling,CASP3
+Signalling,SCG5
+Signalling,DYNLL2
+Signalling,DYNLL1
+Signalling,RABGAP1
+Signalling,RABGAP1L
+Signalling,CASP14
+Signalling,MDH2
+Signalling,RIN1
+Signalling,CYCS
+Signalling,TBK1
+Signalling,CHUK
+Signalling,DHX9
+Signalling,DHX29
+Signalling,DHX36
+Signalling,DHX57
+Signalling,ACTN4
+Signalling,ADCY8
+Signalling,AKT1
+Signalling,ASPH
+Signalling,ATP2A1
+Signalling,BMI1
+Signalling,CACNA1C
+Signalling,CACNB3
+Signalling,CLN5
+Signalling,EEF1A2
+Signalling,FXN
+Signalling,MTOR
+Signalling,NIPSNAP2
+Signalling,GTF2B
+Signalling,H1-0
+Signalling,HNRNPU
+Signalling,DNAJB2
+Signalling,IDE
+Signalling,NVL
+Signalling,PIK3CA
+Signalling,PRKAR1A
+Signalling,PRKAR1B
+Signalling,PRKAR2A
+Signalling,PRKAR2B
+Signalling,RB1
+Signalling,RFC2
+Signalling,RFC3
+Signalling,RFC4
+Signalling,RFC5
+Signalling,RPS2
+Signalling,SCN1B
+Signalling,SETMAR
+Signalling,SSBP1
+Signalling,STIM1
+Signalling,STK11
+Signalling,STX4
+Signalling,TXN
+Signalling,XRCC4
+Signalling,USP9X
+Signalling,EDF1
+Signalling,UNC119
+Signalling,RGN
+Signalling,SYNGR3
+Signalling,TCAF1
+Signalling,RIPOR2
+Signalling,ABI1
+Signalling,TOM1L1
+Signalling,PIBF1
+Signalling,CAP2
+Signalling,CAP1
+Signalling,AHSA1
+Signalling,COPS8
+Signalling,POLG2
+Signalling,CHP1
+Signalling,GABARAPL2
+Signalling,SIRT2
+Signalling,DNAJC9
+Signalling,SIRT1
+Signalling,GPSM1
+Signalling,TOR1AIP1
+Signalling,CHTOP
+Signalling,B3GAT3
+Signalling,MRNIP
+Signalling,FZR1
+Signalling,IP6K2
+Signalling,DNAJB11
+Signalling,BCAS3
+Signalling,TESC
+Signalling,RFK
+Signalling,CCDC88A
+Signalling,TIGAR
+Signalling,STIM2
+Signalling,CHTF18
+Signalling,AKTIP
+Signalling,NIBAN2
+Signalling,WNK3
+Signalling,RIPOR1
+Signalling,NHEJ1
+Signalling,SRCIN1
+Signalling,ZFP91
+Signalling,VMP1
+Signalling,MED25
+Signalling,SESN2
+Signalling,STRADA
+Signalling,SYAP1
+Signalling,TOR1AIP2
+Signalling,DIPK2A
+Signalling,CCNY
+Signalling,STAC2
+Signalling,STIMATE
+Signalling,RHOB
+Signalling,RHOF
+Signalling,E2F4
+Signalling,E2F3
+Signalling,ARHGAP18
+Signalling,ARHGAP28
+Signalling,ATXN2
+Signalling,ATXN2L
+Signalling,RBL2
+Signalling,MYLK
+Signalling,CHD3
+Signalling,CHD5
+Signalling,CHD4
+Signalling,TBC1D4
+Signalling,TBC1D1
+Signalling,CALML5
+Signalling,CABP1
+Signalling,FRYL
+Signalling,FRY
+Signalling,GNAQ
+Signalling,GNA11
+Signalling,GNAZ
+Signalling,ITSN2
+Signalling,ITSN1
+Signalling,GMIP
+Signalling,ARHGAP12
+Signalling,ATP2A2
+Signalling,ATP2C1
+Signalling,PLXNA2
+Signalling,PLXNA4
+Signalling,PLXNA1
+Signalling,PLXNA3
+Signalling,PLXNB3
+Signalling,PLXND1
+Signalling,PLXNB2
+Signalling,DENND4A
+Signalling,DENND4C
+Signalling,DENND4B
+Signalling,RPTOR
+Signalling,ARHGAP39
+Signalling,PIK3CD
+Signalling,UBE2I
+Signalling,ABI2
+Signalling,UBA2
+Signalling,RICTOR
+Signalling,DCP1A
+Signalling,DCP1B
+Signalling,SAE1
+Signalling,MAPKAP1
+Signalling,KAT8
+Signalling,KAT5
+Signalling,KAT7
+Signalling,TBC1D5
+Signalling,CALU
+Signalling,RCN1
+Signalling,RCN2
+Signalling,DHCR24
+Signalling,RASA2
+Signalling,RASGRF2
+Signalling,SOS1
+Signalling,SOS2
+Signalling,LZTR1
+Signalling,PICALM
+Signalling,RASAL1
+Signalling,SYNGAP1
+Signalling,SQSTM1
+Signalling,USP8
+Signalling,RAPGEF5
+Signalling,MFN2
+Signalling,G3BP1
+Signalling,STAMBP
+Signalling,PLK2
+Signalling,PARK7
+Signalling,RASA3
+Signalling,RGL1
+Signalling,NUP62
+Signalling,RAPGEF6
+Signalling,SHTN1
+Signalling,RERG
+Signalling,RASGEF1B
+Signalling,RASGEF1A
+Signalling,RABL3
+Signalling,ARHGDIA
+Signalling,ARHGDIB
+Signalling,SLMAP
+Signalling,CCDC136
+Signalling,PPP1R21
+Signalling,RAB4A
+Signalling,RAB4B
+Signalling,RAB10
+Signalling,RAB8B
+Signalling,RAB8A
+Signalling,GAB2
+Signalling,GAB1
+Signalling,ARHGAP35
+Signalling,ARHGAP5
+Signalling,RAPGEF4
+Signalling,RAPGEFL1
+Signalling,IQSEC1
+Signalling,IQSEC2
+Signalling,IQSEC3
+Signalling,YWHAB
+Signalling,YWHAQ
+Signalling,YWHAH
+Signalling,YWHAG
+Signalling,G3BP2
+Signalling,RAB5B
+Signalling,RAB5C
+Signalling,RAB5A
+Signalling,RAB22A
+Signalling,RAB31
+Signalling,RAB7A
+Signalling,RAB9A
+Signalling,RAB9B
+Signalling,RAB21
+Signalling,RAB3C
+Signalling,RAB3A
+Signalling,RAB3B
+Signalling,RAB3D
+Signalling,SAMD12
+Signalling,ARHGEF40
+Signalling,GBF1
+Signalling,ARHGEF12
+Signalling,ARHGEF11
+Signalling,TRIO
+Signalling,KALRN
+Signalling,ARHGEF25
+Signalling,RPS6KA3
+Signalling,RPS6KA2
+Signalling,RPS6KA1
+Signalling,RPS6KB1
+Signalling,AKT2
+Signalling,RPS6KA5
+Signalling,AKT3
+Signalling,RPS6KA4
+Signalling,RASA1
+Signalling,SBF2
+Signalling,SBF1
+Signalling,STRIP1
+Signalling,STRIP2
+Signalling,RAB35
+Signalling,RAB2A
+Signalling,RAB2B
+Signalling,RAB14
+Signalling,PLXNC1
+Signalling,ARHGEF10L
+Signalling,DENND1C
+Signalling,DENND1A
+Signalling,ARHGAP1
+Signalling,UBA1
+Signalling,UBA6
+Signalling,ARHGAP26
+Signalling,OPHN1
+Signalling,MOB4
+Signalling,RAB11B
+Signalling,ARF4
+Signalling,ARF5
+Signalling,FGFR1OP2
+Signalling,RAB6A
+Signalling,RAB6B
+Signalling,RAB6C
+Signalling,FNTA
+Signalling,RABGEF1
+Signalling,ACTL6A
+Signalling,PARP1
+Signalling,AMFR
+Signalling,ATM
+Signalling,ATR
+Signalling,BAD
+Signalling,BAX
+Signalling,BCL2L1
+Signalling,BCL7A
+Signalling,BOK
+Signalling,C1QBP
+Signalling,CDK9
+Signalling,CDKN2D
+Signalling,CLU
+Signalling,CLN3
+Signalling,CREBBP
+Signalling,ATF6B
+Signalling,CRHBP
+Signalling,CSNK2A1
+Signalling,DDB1
+Signalling,DDX5
+Signalling,DYRK1A
+Signalling,EIF4G1
+Signalling,ENO1
+Signalling,EP300
+Signalling,ERCC1
+Signalling,ERCC4
+Signalling,ERCC6
+Signalling,EYA3
+Signalling,FH
+Signalling,FUS
+Signalling,KAT2A
+Signalling,H2AX
+Signalling,HSPA5
+Signalling,DNAJB1
+Signalling,ING2
+Signalling,LETM1
+Signalling,LIG3
+Signalling,MAPT
+Signalling,DNAJB9
+Signalling,MGMT
+Signalling,ATXN3
+Signalling,MRE11
+Signalling,NBN
+Signalling,NCK1
+Signalling,NFRKB
+Signalling,NPAS2
+Signalling,OPA1
+Signalling,PCNA
+Signalling,PIK3R1
+Signalling,PML
+Signalling,POLB
+Signalling,PPP1R10
+Signalling,PPP4C
+Signalling,PRKCG
+Signalling,PRKDC
+Signalling,PTGS2
+Signalling,PTPRS
+Signalling,DPF2
+Signalling,RPA2
+Signalling,RPL26
+Signalling,RPS3
+Signalling,SGTA
+Signalling,SMARCA2
+Signalling,SMARCA4
+Signalling,SMARCB1
+Signalling,SMARCC1
+Signalling,SMARCC2
+Signalling,SMARCD1
+Signalling,SMARCD3
+Signalling,SMARCE1
+Signalling,STAT3
+Signalling,TAF2
+Signalling,TAF4
+Signalling,TAF5
+Signalling,TAF6
+Signalling,TAF7
+Signalling,TAF9
+Signalling,TAF10
+Signalling,TAF12
+Signalling,VPS72
+Signalling,TERF2
+Signalling,TOP2B
+Signalling,TP53BP1
+Signalling,TPT1
+Signalling,DNAJC7
+Signalling,UBE2N
+Signalling,UBE2V1
+Signalling,UBE2V2
+Signalling,NR1H2
+Signalling,USP1
+Signalling,WFS1
+Signalling,XRCC1
+Signalling,YY1
+Signalling,MANF
+Signalling,DEK
+Signalling,BAG6
+Signalling,YEATS4
+Signalling,DPF3
+Signalling,DPF1
+Signalling,ARID1A
+Signalling,TRRAP
+Signalling,NCK2
+Signalling,CUL1
+Signalling,SUPT3H
+Signalling,PARG
+Signalling,IKBKG
+Signalling,YBX3
+Signalling,COPS3
+Signalling,RUVBL1
+Signalling,RTCA
+Signalling,KAT2B
+Signalling,USP13
+Signalling,NOL3
+Signalling,SLC25A14
+Signalling,RNF8
+Signalling,USP14
+Signalling,ARHGEF2
+Signalling,BCL7B
+Signalling,FADS2
+Signalling,EEF1E1
+Signalling,BABAM2
+Signalling,MORF4L2
+Signalling,TTI1
+Signalling,HERPUD1
+Signalling,KIAA0319
+Signalling,TELO2
+Signalling,SUPT7L
+Signalling,DNAJB6
+Signalling,ACTR2
+Signalling,RAD50
+Signalling,FEM1B
+Signalling,BCAP31
+Signalling,TRIM28
+Signalling,LPCAT3
+Signalling,SIGMAR1
+Signalling,MICU1
+Signalling,CORO2B
+Signalling,MCRS1
+Signalling,ZNHIT1
+Signalling,TADA3
+Signalling,HYOU1
+Signalling,TAF6L
+Signalling,RUVBL2
+Signalling,USP19
+Signalling,BRD8
+Signalling,MORF4L1
+Signalling,PNKP
+Signalling,INPP5F
+Signalling,ZNF365
+Signalling,ATF6
+Signalling,TRIM32
+Signalling,KDM1A
+Signalling,FAM168A
+Signalling,SIK2
+Signalling,USP22
+Signalling,SMCHD1
+Signalling,PUM2
+Signalling,UFL1
+Signalling,SF3B3
+Signalling,BRD4
+Signalling,SPIDR
+Signalling,DDAH1
+Signalling,TFIP11
+Signalling,POT1
+Signalling,ZNF385A
+Signalling,EPC2
+Signalling,SENP3
+Signalling,FBXO4
+Signalling,CHORDC1
+Signalling,DNAJC2
+Signalling,TAF5L
+Signalling,HAPSTR1
+Signalling,SETD2
+Signalling,BABAM1
+Signalling,BRD7
+Signalling,USP25
+Signalling,TFPT
+Signalling,UBQLN2
+Signalling,UBQLN1
+Signalling,PNPLA8
+Signalling,UBXN1
+Signalling,TXNDC12
+Signalling,ING4
+Signalling,MBTPS2
+Signalling,UCHL5
+Signalling,ACTL6B
+Signalling,SIRT6
+Signalling,PIAS4
+Signalling,TAF9B
+Signalling,RTEL1
+Signalling,TERF2IP
+Signalling,SLC38A2
+Signalling,ING3
+Signalling,EGLN1
+Signalling,INO80
+Signalling,MBTD1
+Signalling,APTX
+Signalling,TMEM161A
+Signalling,RADX
+Signalling,WRAP53
+Signalling,TMEM33
+Signalling,RIF1
+Signalling,PBRM1
+Signalling,ATAD3A
+Signalling,MRGBP
+Signalling,PHF10
+Signalling,SUPT20H
+Signalling,OTUB1
+Signalling,RNF126
+Signalling,PPP4R3A
+Signalling,YJU2
+Signalling,SLF2
+Signalling,TDP1
+Signalling,SELENOS
+Signalling,DMAP1
+Signalling,FMN2
+Signalling,UBQLN4
+Signalling,SPIRE1
+Signalling,ENY2
+Signalling,SMYD2
+Signalling,RGMA
+Signalling,PPP4R3B
+Signalling,CBX8
+Signalling,ARID1B
+Signalling,WDR48
+Signalling,EP400
+Signalling,CCAR2
+Signalling,MEAF6
+Signalling,MARCHF7
+Signalling,DDRGK1
+Signalling,SLC25A23
+Signalling,BRCC3
+Signalling,RIOX1
+Signalling,EFHD1
+Signalling,KLHL15
+Signalling,EPC1
+Signalling,DCAF11
+Signalling,SETD7
+Signalling,TMX1
+Signalling,SF3B5
+Signalling,NUDT16L1
+Signalling,SYVN1
+Signalling,SPIRE2
+Signalling,HDGFL2
+Signalling,FBH1
+Signalling,RNFT2
+Signalling,TMEM259
+Signalling,TADA2B
+Signalling,ACTR8
+Signalling,SGF29
+Signalling,TADA1
+Signalling,INO80C
+Signalling,NACC2
+Signalling,RTN4RL1
+Signalling,PPP4R2
+Signalling,CREBRF
+Signalling,UBXN2A
+Signalling,ARID2
+Signalling,APLF
+Signalling,RNF169
+Signalling,SVIP
+Signalling,STAU2
+Signalling,STAU1
+Signalling,MARK3
+Signalling,MARK4
+Signalling,MARK1
+Signalling,MARK2
+Signalling,SIK3
+Signalling,SAR1B
+Signalling,SAR1A
+Signalling,NUP155
+Signalling,NUP214
+Signalling,GPC5
+Signalling,GPC1
+Signalling,GPC6
+Signalling,STX1A
+Signalling,STX1B
+Signalling,NXF1
+Signalling,SYT1
+Signalling,SYT2
+Signalling,SYT5
+Signalling,LMNA
+Signalling,LMNB1
+Signalling,LMNB2
+Signalling,CASK
+Signalling,MPP7
+Signalling,MPP1
+Signalling,MPP2
+Signalling,MPP3
+Signalling,PARD6A
+Signalling,LLGL1
+Signalling,LLGL2
+Signalling,LSM14B
+Signalling,LSM14A
+Signalling,NIPBL
+Signalling,CACNA1B
+Signalling,CACNA1A
+Signalling,CACNA1E
+Signalling,RANBP2
+Signalling,RGPD6
+Signalling,RGPD8
+Signalling,RGPD5
+Signalling,RANBP1
+Signalling,SEC16A
+Signalling,PRKCI
+Signalling,SCFD1
+Signalling,PRKACB
+Signalling,PRKACA
+Signalling,PRKACG
+Signalling,XPO1
+Signalling,NUP88
+Signalling,RBM8A
+Signalling,MYO5A
+Signalling,MYO5B
+Signalling,MYH7
+Signalling,MYH9
+Signalling,MYH10
+Signalling,MYH1
+Signalling,MYH14
+Signalling,MYH2
+Signalling,KIF5B
+Signalling,KIF5C
+Signalling,KIF5A
+Signalling,R3HDM1
+Signalling,ARPP21
+Signalling,R3HDM2
+Signalling,GOSR1
+Signalling,TDRKH
+Signalling,TDRD7
+Signalling,RCC1
+Signalling,ZC3H3
+Signalling,ARL2
+Signalling,FGD1
+Signalling,ARFGEF1
+Signalling,TMED2
+Signalling,ADAP1
+Signalling,RRP1B
+Signalling,RAB3GAP2
+Signalling,NGEF
+Signalling,TBC1D10B
+Signalling,RCC2
+Signalling,TBC1D15
+Signalling,FGD4
+Signalling,ABCE1
+Signalling,ERCC3
+Signalling,RAE1
+Signalling,SCD
+Signalling,SCD5
+Signalling,ANK2
+Signalling,ANK3
+Signalling,ANK1
+Signalling,RRAGA
+Signalling,RRAGB
+Signalling,NIPA1
+Signalling,FAT3
+Signalling,FAT4
+Signalling,FAT2
+Signalling,SPTAN1
+Signalling,SPTA1
+Signalling,SPTBN2
+Signalling,SPTBN1
+Signalling,SPTBN4
+Signalling,KAZN
+Signalling,DYRK1B
+Signalling,DYRK2
+Signalling,NCAM1
+Signalling,NCAM2
+Signalling,CELSR2
+Signalling,SYTL5
+Signalling,SYTL2
+Signalling,ENAH
+Signalling,EVL
+Signalling,VASP
+Signalling,SPTB
+Signalling,PUF60
+Signalling,NRF1
+Signalling,DCUN1D1
+Signalling,DCUN1D2
+Signalling,EXOC4
+Signalling,FXR1
+Signalling,FXR2
+Signalling,FMR1
+Signalling,EIF4E
+Signalling,SYNCRIP
+Signalling,HNRNPR
+Signalling,CDH20
+Signalling,DST
+Signalling,MACF1
+Signalling,PLEC
+Signalling,DSP
+Signalling,FZD3
+Signalling,MAP1A
+Signalling,MAP1B
+Signalling,MAP1S
+Signalling,FCHSD2
+Signalling,DCUN1D3
+Signalling,HSD17B12
+Signalling,HSDL1
+Signalling,CAMK2D
+Signalling,CAMK2A
+Signalling,CAMK2G
+Signalling,CAMK2B
+Signalling,SEMA3C
+Signalling,SEMA4A
+Signalling,SEMA6B
+Signalling,SEMA6D
+Signalling,SEMA5A
+Signalling,SEMA4F
+Signalling,SEMA4B
+Signalling,TARDBP
+Signalling,KCNMA1
+Signalling,CSNK1D
+Signalling,CSNK1E
+Signalling,CSNK1A1
+Signalling,ULK1
+Signalling,ULK2
+Signalling,ULK3
+Signalling,SDC3
+Signalling,SDC4
+Signalling,KIF1B
+Signalling,KIF1A
+Signalling,KIF13B
+Signalling,WBP2
+Signalling,PUM1
+Signalling,DLG4
+Signalling,DLG2
+Signalling,DLG3
+Signalling,PTPRD
+Signalling,PTPRF
+Signalling,PTPRZ1
+Signalling,RHEB
+Signalling,GNAO1
+Signalling,GNAI1
+Signalling,GNAI3
+Signalling,SNX16
+Signalling,TBL1XR1
+Signalling,CLTC
+Signalling,CLTCL1
+Signalling,DVL1
+Signalling,TRIM3
+Signalling,TRIM2
+Signalling,XRN1
+Signalling,XRN2
+Signalling,UBAP2
+Signalling,UBAP2L
+Signalling,MYCBP2
+Signalling,EPS15L1
+Signalling,EPS15
+Signalling,JMJD6
+Signalling,USP34
+Signalling,HCFC2
+Signalling,HCFC1
+Signalling,NCOA3
+Signalling,NCOA1
+Signalling,NCOA2
+Signalling,FBXO45
+Signalling,STK38L
+Signalling,ACVR1B
+Signalling,SMAD2
+Signalling,CDK5
+Signalling,CDK16
+Signalling,CDK18
+Signalling,CDK14
+Signalling,MNT
+Signalling,GIT2
+Signalling,GIT1
+Signalling,FNBP1
+Signalling,FNBP1L
+Signalling,CAPRIN1
+Signalling,CAPRIN2
+Signalling,PPFIA2
+Signalling,PPFIA1
+Signalling,PPFIA3
+Signalling,PPFIA4
+Signalling,TSC22D1
+Signalling,TSC22D2
+Signalling,TSC22D4
+Signalling,TSC22D3
+Signalling,ADAM10
+Signalling,MATK
+Signalling,DCAF7
+Signalling,LAMA5
+Signalling,LAMA4
+Signalling,LAMA2
+Signalling,LAMC1
+Signalling,MKNK1
+Signalling,NF2
+Signalling,RDX
+Signalling,MSN
+Signalling,NEDD4L
+Signalling,WWP2
+Signalling,CUL2
+Signalling,TSG101
+Signalling,UEVLD
+Signalling,KATNAL1
+Signalling,CHD9
+Signalling,CHD6
+Signalling,CHD8
+Signalling,DNM1
+Signalling,DNM2
+Signalling,DNM3
+Signalling,DNM1L
+Signalling,WASL
+Signalling,PACSIN2
+Signalling,PACSIN1
+Signalling,PACSIN3
+Signalling,ARFGAP3
+Signalling,PATL1
+Signalling,FOXO3
+Signalling,ANAPC2
+Signalling,LPP
+Signalling,ZYX
+Signalling,LIN7B
+Signalling,LIN7C
+Signalling,LIN7A
+Signalling,PDZD11
+Signalling,IRS1
+Signalling,IRS2
+Signalling,ACTR3
+Signalling,ACTR3B
+Signalling,RXRA
+Signalling,RXRB
+Signalling,NR2F1
+Signalling,NR2F6
+Signalling,CUL5
+Signalling,CYTH1
+Signalling,CYTH3
+Signalling,CYTH2
+Signalling,PDPK1
+Signalling,PTEN
+Signalling,DCAF1
+Signalling,BMPR2
+Signalling,GNL3L
+Signalling,GNL3
+Signalling,TOR1A
+Signalling,TOR1B
+Signalling,TOR3A
+Signalling,PIP4K2A
+Signalling,PIP4K2B
+Signalling,PIP4K2C
+Signalling,PIP5K1A
+Signalling,PIP5K1C
+Signalling,DBNL
+Signalling,DBN1
+Signalling,CIC
+Signalling,UBE3A
+Signalling,ARFIP2
+Signalling,ARFIP1
+Signalling,PTPN23
+Signalling,PDCD6IP
+Signalling,ECM1
+Signalling,SERPINB1
+Signalling,TIMP2
+Signalling,EPM2A
+Signalling,URI1
+Signalling,ATP5IF1
+Signalling,TBC1D23
+Signalling,ADAR
+Signalling,ADARB1
+Signalling,APC
+Signalling,CCNT1
+Signalling,CCNT2
+Signalling,CDC25A
+Signalling,CDKN1B
+Signalling,DAPK1
+Signalling,GTF2H1
+Signalling,TARBP2
+Signalling,TFAP4
+Signalling,UVRAG
+Signalling,CCNK
+Signalling,CDK5R1
+Signalling,LDB1
+Signalling,CDK5R2
+Signalling,LDB2
+Signalling,HGS
+Signalling,NOLC1
+Signalling,NPRL2
+Signalling,PRDX3
+Signalling,CEP43
+Signalling,PPM1E
+Signalling,GSKIP
+Signalling,RTRAF
+Signalling,SMG8
+Signalling,BCCIP
+Signalling,ZFYVE28
+Signalling,SNX6
+Signalling,TSPYL2
+Signalling,CEP85
+Signalling,DEPTOR
+Signalling,CHMP6
+Signalling,VPS25
+Signalling,AKT1S1
+Signalling,ZGPAT
+Signalling,NEK7
+Signalling,LAMTOR4
+Signalling,SEH1L
+Signalling,ATG2A
+Signalling,ATG2B
+Signalling,ATG9A
+Signalling,ABCB6
+Signalling,AKAP1
+Signalling,WIPI2
+Signalling,WIPI1
+Signalling,RAP1GAP2
+Signalling,SIPA1L3
+Signalling,ADCY1
+Signalling,ADCY3
+Signalling,ADCY4
+Signalling,ADCY2
+Signalling,ADCY5
+Signalling,GRK5
+Signalling,GRK6
+Signalling,E2F2
+Signalling,CARMIL1
+Signalling,CARMIL3
+Signalling,CARMIL2
+Signalling,EPS8L2
+Signalling,EPS8
+Signalling,LPIN1
+Signalling,LPIN2
+Signalling,NEMF
+Signalling,NPRL3
+Signalling,PPP2R5E
+Signalling,PPP2R5A
+Signalling,PPP2R5B
+Signalling,PPP2R5C
+Signalling,PPP2R5D
+Signalling,KIRREL3
+Signalling,MALT1
+Signalling,SEC13
+Signalling,MIOS
+Signalling,FARP2
+Signalling,FARP1
+Signalling,GARNL3
+Signalling,DOCK7
+Signalling,PPP2R1A
+Signalling,RELA
+Signalling,REL
+Signalling,MLST8
+Signalling,TNK2
+Signalling,RRAGC
+Signalling,RRAGD
+Signalling,RALGPS2
+Signalling,RALGPS1
+Signalling,WDR24
+Signalling,LEMD3
+Signalling,LEMD2
+Signalling,WAC
+Signalling,SHC2
+Signalling,SHC3
+Signalling,EIF4A2
+Signalling,MAD2L1
+Signalling,BANF1
+Signalling,PUM3
+Signalling,HPF1
+Signalling,PPP1R3F
+Signalling,SPINDOC
+Signalling,JMJD8
+Signalling,ATL2
+Signalling,ATL1
+Signalling,ATL3
+Signalling,RNF112
+Signalling,SPAST
+Signalling,A1BG
+Signalling,AARS1
+Signalling,ABAT
+Signalling,ACTN2
+Signalling,ADA
+Signalling,ADCY9
+Signalling,GRK2
+Signalling,GRK3
+Signalling,TLE5
+Signalling,AHSG
+Signalling,AIF1
+Signalling,ALCAM
+Signalling,SLC25A5
+Signalling,ANXA1
+Signalling,ANXA4
+Signalling,ANXA5
+Signalling,ANXA6
+Signalling,APBB1
+Signalling,BIRC2
+Signalling,APLP1
+Signalling,APLP2
+Signalling,APOA1
+Signalling,APOB
+Signalling,APOC3
+Signalling,APOD
+Signalling,ARF6
+Signalling,ARL3
+Signalling,BMAL1
+Signalling,ATP1A1
+Signalling,ATP1A2
+Signalling,ATP1B1
+Signalling,ATP2B4
+Signalling,ATRX
+Signalling,AXL
+Signalling,BAG1
+Signalling,ADGRB1
+Signalling,ADGRB2
+Signalling,ADGRB3
+Signalling,BBS2
+Signalling,BBS4
+Signalling,BCL2L2
+Signalling,BCL9
+Signalling,OPN1SW
+Signalling,BICD1
+Signalling,BID
+Signalling,BLVRB
+Signalling,BNIP1
+Signalling,BNIP3
+Signalling,BSG
+Signalling,C3
+Signalling,CAPN5
+Signalling,C5
+Signalling,CA2
+Signalling,CA3
+Signalling,DDR1
+Signalling,CALR
+Signalling,CAMK4
+Signalling,CAMLG
+Signalling,CAPN1
+Signalling,CCK
+Signalling,KRIT1
+Signalling,CCNC
+Signalling,SCARB1
+Signalling,CD38
+Signalling,CD47
+Signalling,CD59
+Signalling,CD63
+Signalling,CDC5L
+Signalling,CDH13
+Signalling,CDKN1C
+Signalling,CDS1
+Signalling,CFL1
+Signalling,CHGA
+Signalling,CHGB
+Signalling,CHM
+Signalling,CHML
+Signalling,CHN1
+Signalling,CHN2
+Signalling,CHRM1
+Signalling,CHRNA4
+Signalling,CHRNB2
+Signalling,AP3S1
+Signalling,CLCN6
+Signalling,CLIC1
+Signalling,CLIC2
+Signalling,CNR1
+Signalling,CNTFR
+Signalling,CNTN1
+Signalling,COL1A1
+Signalling,COL1A2
+Signalling,COL3A1
+Signalling,COL4A2
+Signalling,COPA
+Signalling,CPE
+Signalling,CRABP1
+Signalling,CRABP2
+Signalling,CREB1
+Signalling,CREBL2
+Signalling,CRH
+Signalling,CRMP1
+Signalling,CRY2
+Signalling,CSNK1G2
+Signalling,CSNK1G3
+Signalling,CSNK2A2
+Signalling,CSNK2B
+Signalling,CSPG4
+Signalling,CTBP2
+Signalling,CTH
+Signalling,CTNNB1
+Signalling,CTNND1
+Signalling,CTNND2
+Signalling,CTSD
+Signalling,DAB1
+Signalling,DGKA
+Signalling,DGKB
+Signalling,DGKG
+Signalling,DGKQ
+Signalling,DAPK3
+Signalling,DCN
+Signalling,ACE
+Signalling,DCX
+Signalling,AKR1C2
+Signalling,DDX1
+Signalling,DDX3X
+Signalling,DLX1
+Signalling,DMD
+Signalling,DYNC1H1
+Signalling,DYNC1I1
+Signalling,DYNC1I2
+Signalling,DPYSL2
+Signalling,DRG2
+Signalling,RCAN1
+Signalling,DTNA
+Signalling,ECE1
+Signalling,TYMP
+Signalling,S1PR1
+Signalling,EFNB2
+Signalling,EFNB3
+Signalling,MEGF8
+Signalling,EGR1
+Signalling,EIF2S1
+Signalling,EIF2B1
+Signalling,EIF5A
+Signalling,EMD
+Signalling,CTTN
+Signalling,ENDOG
+Signalling,SLC29A1
+Signalling,EPHA5
+Signalling,EPHB3
+Signalling,ESRRA
+Signalling,EXTL3
+Signalling,F2
+Signalling,F3
+Signalling,FABP5
+Signalling,EFEMP1
+Signalling,FHIT
+Signalling,FHL2
+Signalling,FKBP1A
+Signalling,FKBP1B
+Signalling,FKBP5
+Signalling,FLNA
+Signalling,FLNB
+Signalling,FLOT2
+Signalling,FRZB
+Signalling,GABBR1
+Signalling,GABPA
+Signalling,GABRA5
+Signalling,GABRB1
+Signalling,GABRB3
+Signalling,GABRD
+Signalling,GALNT3
+Signalling,GAP43
+Signalling,GAPDH
+Signalling,GDI1
+Signalling,GDI2
+Signalling,GFER
+Signalling,GFRA2
+Signalling,GJA1
+Signalling,GLG1
+Signalling,GLRB
+Signalling,GMDS
+Signalling,GMFB
+Signalling,GNA12
+Signalling,GNAL
+Signalling,GNG3
+Signalling,GNG5
+Signalling,GNG10
+Signalling,GNL1
+Signalling,GOT1
+Signalling,GPI
+Signalling,GPX1
+Signalling,GRB10
+Signalling,GRB14
+Signalling,GRIA1
+Signalling,GRIA2
+Signalling,GRIA3
+Signalling,GRIA4
+Signalling,GRID1
+Signalling,GRIK3
+Signalling,GRIN1
+Signalling,GRIN2A
+Signalling,GRIN2B
+Signalling,NR3C1
+Signalling,GRM2
+Signalling,GRM3
+Signalling,GRM6
+Signalling,GRM7
+Signalling,GSTM2
+Signalling,MSH6
+Signalling,GUCY1A2
+Signalling,GUCY1A1
+Signalling,GUCY1B1
+Signalling,HCLS1
+Signalling,HTT
+Signalling,HDAC1
+Signalling,HDAC2
+Signalling,HDGF
+Signalling,HIP1
+Signalling,UBE2K
+Signalling,HINT1
+Signalling,HIVEP1
+Signalling,HLA-A
+Signalling,HLA-G
+Signalling,HMGA1
+Signalling,HNRNPK
+Signalling,HPCA
+Signalling,HPCAL1
+Signalling,HRH1
+Signalling,HRG
+Signalling,PRMT2
+Signalling,HSPA8
+Signalling,HSPB1
+Signalling,HSP90AB1
+Signalling,HSPD1
+Signalling,HSPE1
+Signalling,IFI16
+Signalling,IGF2R
+Signalling,IGFBP7
+Signalling,IGHA1
+Signalling,IGHA2
+Signalling,IGHG1
+Signalling,IGHG2
+Signalling,IGHM
+Signalling,IGSF1
+Signalling,IK
+Signalling,ILK
+Signalling,IMPA1
+Signalling,ING1
+Signalling,INPP1
+Signalling,INPP4A
+Signalling,INPP5A
+Signalling,INPP5B
+Signalling,INPPL1
+Signalling,ITGA3
+Signalling,ITGA4
+Signalling,ITGA7
+Signalling,ITGAM
+Signalling,ITGB2
+Signalling,ITGB4
+Signalling,ITGB8
+Signalling,ITPK1
+Signalling,ITPKA
+Signalling,ITPR1
+Signalling,ITPR2
+Signalling,ITPR3
+Signalling,JUP
+Signalling,KCNA1
+Signalling,KCNB1
+Signalling,KCNC2
+Signalling,KNG1
+Signalling,KPNA1
+Signalling,IPO5
+Signalling,LAMB1
+Signalling,LAMB2
+Signalling,LAMP1
+Signalling,LAMP2
+Signalling,STMN1
+Signalling,LGALS1
+Signalling,LGALS3
+Signalling,LGALS3BP
+Signalling,LIFR
+Signalling,LIMK1
+Signalling,LRP1
+Signalling,LRP4
+Signalling,LRPAP1
+Signalling,LTF
+Signalling,BCAM
+Signalling,LY6H
+Signalling,MAT2A
+Signalling,ADAM11
+Signalling,MDM4
+Signalling,MECP2
+Signalling,MEST
+Signalling,MKLN1
+Signalling,MLLT3
+Signalling,NR3C2
+Signalling,MNDA
+Signalling,MOG
+Signalling,CD200
+Signalling,MX1
+Signalling,MYO1C
+Signalling,MYO6
+Signalling,MYO9A
+Signalling,PPP1R12A
+Signalling,PPP1R12B
+Signalling,NDUFC2
+Signalling,SEPTIN2
+Signalling,NEUROD2
+Signalling,NFIA
+Signalling,NFE2L1
+Signalling,NFKBIB
+Signalling,NFKBIL1
+Signalling,NID1
+Signalling,NME2
+Signalling,NMT1
+Signalling,NOP2
+Signalling,NONO
+Signalling,NOS1
+Signalling,CNOT2
+Signalling,CCN3
+Signalling,NPC1
+Signalling,NPM1
+Signalling,NRDC
+Signalling,NRGN
+Signalling,NUCB1
+Signalling,NUCB2
+Signalling,NUMA1
+Signalling,OAS3
+Signalling,OCRL
+Signalling,OGN
+Signalling,P4HB
+Signalling,PAFAH1B1
+Signalling,PALM
+Signalling,PDCL
+Signalling,PCBP2
+Signalling,PCNT
+Signalling,PCP4
+Signalling,PDE1A
+Signalling,PDE1C
+Signalling,PDE2A
+Signalling,PDE4A
+Signalling,PDE4B
+Signalling,PDE4D
+Signalling,PDE1B
+Signalling,PDK1
+Signalling,PDK2
+Signalling,PDK3
+Signalling,PFDN5
+Signalling,PGR
+Signalling,PHKG1
+Signalling,PHKG2
+Signalling,PIGR
+Signalling,PIK3C2A
+Signalling,PIK3C2B
+Signalling,PIK3C3
+Signalling,PI4KA
+Signalling,PI4KB
+Signalling,PLCB4
+Signalling,PLCD1
+Signalling,PLCL1
+Signalling,PLEK
+Signalling,PLP2
+Signalling,SEPTIN4
+Signalling,POR
+Signalling,PPARD
+Signalling,MED1
+Signalling,PPEF1
+Signalling,PPM1G
+Signalling,PPP1R1A
+Signalling,PPP1R2
+Signalling,PPP3CA
+Signalling,PPP3CB
+Signalling,PPP3CC
+Signalling,PPP3R1
+Signalling,PPT1
+Signalling,PRKAA1
+Signalling,PRKAA2
+Signalling,PRKAB1
+Signalling,PRKAB2
+Signalling,PRKAG1
+Signalling,PRKCB
+Signalling,PRKCE
+Signalling,PKN1
+Signalling,PKN2
+Signalling,PRKCQ
+Signalling,PRKCSH
+Signalling,PRKG1
+Signalling,DNAJC3
+Signalling,THAP12
+Signalling,PRNP
+Signalling,PRODH
+Signalling,PROX1
+Signalling,LGMN
+Signalling,KLK6
+Signalling,PSAP
+Signalling,PSD
+Signalling,PSEN2
+Signalling,PSMA6
+Signalling,PTBP1
+Signalling,PTK2
+Signalling,PTK7
+Signalling,PTPN9
+Signalling,PTPN13
+Signalling,PTPRA
+Signalling,PTPRE
+Signalling,PTPRG
+Signalling,PTPRK
+Signalling,PTPRM
+Signalling,PTPRO
+Signalling,NECTIN2
+Signalling,PYCR1
+Signalling,RABIF
+Signalling,RAD9A
+Signalling,RAD17
+Signalling,ARID4A
+Signalling,RBBP4
+Signalling,RBBP7
+Signalling,TRIM27
+Signalling,RGS3
+Signalling,RGS4
+Signalling,RGS12
+Signalling,RLN1
+Signalling,RNF6
+Signalling,ROBO2
+Signalling,RORA
+Signalling,RORB
+Signalling,RPL5
+Signalling,RPL10
+Signalling,RPL11
+Signalling,RPS6
+Signalling,RPS7
+Signalling,RPS12
+Signalling,RPS15
+Signalling,RPS20
+Signalling,RYR1
+Signalling,RYR2
+Signalling,RYR3
+Signalling,S100A1
+Signalling,SORT1
+Signalling,S100A6
+Signalling,S100A8
+Signalling,S100A9
+Signalling,S100A11
+Signalling,S100A13
+Signalling,S100B
+Signalling,SAFB
+Signalling,SCN2A
+Signalling,SEL1L
+Signalling,SFPQ
+Signalling,SRSF1
+Signalling,SH3GL1
+Signalling,SH3GL3
+Signalling,SIPA1
+Signalling,SLC1A1
+Signalling,SLC8A2
+Signalling,SLC8A1
+Signalling,SLC8A3
+Signalling,SLC9A1
+Signalling,SLC20A1
+Signalling,SLIT3
+Signalling,SNCA
+Signalling,SNTA1
+Signalling,SOD2
+Signalling,SORL1
+Signalling,SRI
+Signalling,SREBF2
+Signalling,SRPK1
+Signalling,SRPK2
+Signalling,SSTR2
+Signalling,STAT1
+Signalling,STAT2
+Signalling,STAT4
+Signalling,STAT5B
+Signalling,STAT6
+Signalling,ELOVL4
+Signalling,CDKL5
+Signalling,SYP
+Signalling,TAC1
+Signalling,TAF1
+Signalling,TBX2
+Signalling,DYNLT1
+Signalling,TF
+Signalling,TFRC
+Signalling,TGM2
+Signalling,THRA
+Signalling,THRB
+Signalling,TIAL1
+Signalling,TIAM1
+Signalling,ICAM5
+Signalling,TLE1
+Signalling,TLE2
+Signalling,TLE3
+Signalling,TLE4
+Signalling,TLN1
+Signalling,NR2E1
+Signalling,TMF1
+Signalling,TMSB4X
+Signalling,TPBG
+Signalling,TPR
+Signalling,NR2C1
+Signalling,HSP90B1
+Signalling,TRAF3
+Signalling,TRPM2
+Signalling,TTC1
+Signalling,TTN
+Signalling,TTR
+Signalling,TXNRD1
+Signalling,TYRO3
+Signalling,UBE2D3
+Signalling,UFD1
+Signalling,UGCG
+Signalling,USP4
+Signalling,USF2
+Signalling,VCP
+Signalling,VDAC2
+Signalling,VGF
+Signalling,VLDLR
+Signalling,VRK1
+Signalling,VSNL1
+Signalling,VTN
+Signalling,VWF
+Signalling,WARS1
+Signalling,CORO2A
+Signalling,TRIM25
+Signalling,TRIM26
+Signalling,ZNF207
+Signalling,LRP8
+Signalling,DAP3
+Signalling,USP7
+Signalling,KAT6A
+Signalling,NR4A3
+Signalling,STAM
+Signalling,KMT2D
+Signalling,GPR68
+Signalling,ANP32A
+Signalling,AKAP17A
+Signalling,USP9Y
+Signalling,MAD1L1
+Signalling,PLA2G6
+Signalling,SPARCL1
+Signalling,UXT
+Signalling,EEA1
+Signalling,SORBS2
+Signalling,OGT
+Signalling,PKP4
+Signalling,CNTNAP1
+Signalling,DGKZ
+Signalling,DGKE
+Signalling,DGKD
+Signalling,CAMK1
+Signalling,AP3B1
+Signalling,PIAS1
+Signalling,RGS20
+Signalling,FAM193A
+Signalling,PLA2G4C
+Signalling,PLPP3
+Signalling,CDK13
+Signalling,JRK
+Signalling,AKR1C3
+Signalling,CHRD
+Signalling,LAMTOR3
+Signalling,SNX3
+Signalling,MYOM1
+Signalling,CRADD
+Signalling,PEX11B
+Signalling,SAP30
+Signalling,INPP4B
+Signalling,NRP2
+Signalling,SGPL1
+Signalling,ZPR1
+Signalling,NAE1
+Signalling,TAX1BP1
+Signalling,EIF2B4
+Signalling,EIF2B3
+Signalling,EIF2B2
+Signalling,EIF2B5
+Signalling,CPNE3
+Signalling,MTMR2
+Signalling,CPNE1
+Signalling,CACNA1I
+Signalling,RAB29
+Signalling,WASF1
+Signalling,BAIAP3
+Signalling,BTRC
+Signalling,MPZL1
+Signalling,BRSK2
+Signalling,HIP1R
+Signalling,PIAS2
+Signalling,DNAJA3
+Signalling,USP10
+Signalling,MTA1
+Signalling,CNOT9
+Signalling,AIFM1
+Signalling,RABEP1
+Signalling,CBFA2T2
+Signalling,PDCD5
+Signalling,NEURL1
+Signalling,FIBP
+Signalling,DGKI
+Signalling,ZW10
+Signalling,BUB3
+Signalling,REPS2
+Signalling,DDX21
+Signalling,DEDD
+Signalling,DCLK1
+Signalling,LRRFIP2
+Signalling,LGI1
+Signalling,LARGE1
+Signalling,VAPB
+Signalling,VAPA
+Signalling,MAGI1
+Signalling,DLG5
+Signalling,NUMBL
+Signalling,AIMP1
+Signalling,ADGRG1
+Signalling,COPS2
+Signalling,RPL23
+Signalling,SLIT2
+Signalling,RAB33A
+Signalling,NRXN3
+Signalling,ZFYVE9
+Signalling,PLAA
+Signalling,NRXN2
+Signalling,TGFBRAP1
+Signalling,NMT2
+Signalling,GSTO1
+Signalling,HOMER3
+Signalling,HOMER2
+Signalling,HOMER1
+Signalling,RASAL2
+Signalling,SH3BP5
+Signalling,EIF4E2
+Signalling,AKAP6
+Signalling,AKAP5
+Signalling,BAG5
+Signalling,BAG4
+Signalling,BAG3
+Signalling,BCAR1
+Signalling,GTPBP1
+Signalling,GABBR2
+Signalling,CLOCK
+Signalling,CDC42BPB
+Signalling,MAD2L1BP
+Signalling,RNF14
+Signalling,NCOR2
+Signalling,FEZ2
+Signalling,CTR9
+Signalling,PPM1F
+Signalling,PLCH2
+Signalling,MDC1
+Signalling,SAFB2
+Signalling,PHF14
+Signalling,DEPDC5
+Signalling,LRRC14
+Signalling,NUP93
+Signalling,RIMS2
+Signalling,CEP57
+Signalling,GPRASP1
+Signalling,ARHGAP32
+Signalling,SLK
+Signalling,HDAC4
+Signalling,ZFYVE16
+Signalling,BCLAF1
+Signalling,EIF4A3
+Signalling,SNX17
+Signalling,MTSS1
+Signalling,URB2
+Signalling,CUL7
+Signalling,SPATA2
+Signalling,ARHGEF17
+Signalling,ZEB2
+Signalling,TESPA1
+Signalling,C2CD5
+Signalling,MAGI2
+Signalling,TLK1
+Signalling,PLPPR4
+Signalling,NUAK1
+Signalling,SRGAP3
+Signalling,RNF10
+Signalling,ARHGAP25
+Signalling,OXSR1
+Signalling,USP15
+Signalling,MVP
+Signalling,THOC1
+Signalling,PPP4R1
+Signalling,ZBTB33
+Signalling,HDAC6
+Signalling,PDCD6
+Signalling,HMGXB4
+Signalling,TOM1
+Signalling,HUWE1
+Signalling,PTPRU
+Signalling,PPIF
+Signalling,TRAP1
+Signalling,OPTN
+Signalling,ARFRP1
+Signalling,AKAP9
+Signalling,FAM13A
+Signalling,WASF2
+Signalling,PSME3
+Signalling,TOPORS
+Signalling,FLOT1
+Signalling,RCAN2
+Signalling,STAM2
+Signalling,AKAP8
+Signalling,UBE4B
+Signalling,LANCL1
+Signalling,TFG
+Signalling,CACNG2
+Signalling,IRF9
+Signalling,TUBB3
+Signalling,BTN3A3
+Signalling,NDRG1
+Signalling,PIAS3
+Signalling,PGRMC2
+Signalling,OLFM1
+Signalling,LRRN2
+Signalling,FAM3C
+Signalling,ACAA2
+Signalling,HAX1
+Signalling,BAIAP2
+Signalling,UNC13B
+Signalling,CARM1
+Signalling,MYBBP1A
+Signalling,DDX17
+Signalling,CHERP
+Signalling,IPO8
+Signalling,PRDX4
+Signalling,AGPAT1
+Signalling,AGPAT2
+Signalling,ARFGEF2
+Signalling,SORBS1
+Signalling,ERLIN1
+Signalling,HEXIM1
+Signalling,RBCK1
+Signalling,RASL10A
+Signalling,KHDRBS1
+Signalling,GNA13
+Signalling,CSPG5
+Signalling,GNB5
+Signalling,NFAT5
+Signalling,PTGES3
+Signalling,CHL1
+Signalling,GIPC1
+Signalling,HBS1L
+Signalling,AHCYL1
+Signalling,NCKAP1
+Signalling,IQGAP2
+Signalling,FRS3
+Signalling,NEU3
+Signalling,PDE10A
+Signalling,SRCAP
+Signalling,POLR1G
+Signalling,USP20
+Signalling,RUNDC3A
+Signalling,SPIN1
+Signalling,OS9
+Signalling,MLLT11
+Signalling,RAB40B
+Signalling,MAPRE2
+Signalling,GCN1
+Signalling,SLC27A4
+Signalling,IL24
+Signalling,TLK2
+Signalling,TMED1
+Signalling,IFT27
+Signalling,TOPBP1
+Signalling,DIDO1
+Signalling,CIT
+Signalling,BTN3A1
+Signalling,BTN2A1
+Signalling,PTPRT
+Signalling,FAF1
+Signalling,KPTN
+Signalling,GLMN
+Signalling,PTP4A3
+Signalling,ERLIN2
+Signalling,NUDT4
+Signalling,STRAP
+Signalling,NISCH
+Signalling,AKAP11
+Signalling,AKAP10
+Signalling,PADI2
+Signalling,NXPH4
+Signalling,NXPH3
+Signalling,TREX1
+Signalling,PDAP1
+Signalling,MGLL
+Signalling,ITGA11
+Signalling,AAK1
+Signalling,ADGRL1
+Signalling,ATG14
+Signalling,CNKSR2
+Signalling,NLGN1
+Signalling,EPN2
+Signalling,KIFAP3
+Signalling,RAB3GAP1
+Signalling,RAB18
+Signalling,SCAP
+Signalling,SNW1
+Signalling,SHANK2
+Signalling,MAST1
+Signalling,SORCS3
+Signalling,RIMS1
+Signalling,DAAM1
+Signalling,PLCH1
+Signalling,SPEN
+Signalling,CNOT1
+Signalling,MAST3
+Signalling,USP33
+Signalling,PHLPP2
+Signalling,HECW1
+Signalling,SWAP70
+Signalling,ERC1
+Signalling,PEG10
+Signalling,SARM1
+Signalling,FSTL4
+Signalling,SPART
+Signalling,CLASP2
+Signalling,FCHO1
+Signalling,GRAMD4
+Signalling,RTF1
+Signalling,TTLL12
+Signalling,RFTN1
+Signalling,MESD
+Signalling,CYFIP1
+Signalling,RRS1
+Signalling,PLCL2
+Signalling,ARHGEF9
+Signalling,BOP1
+Signalling,CAMTA1
+Signalling,MCF2L
+Signalling,ADGRL2
+Signalling,DNMBP
+Signalling,CLEC16A
+Signalling,ADGRL3
+Signalling,FBXW11
+Signalling,MGRN1
+Signalling,UBR2
+Signalling,ICOSLG
+Signalling,CUX2
+Signalling,SZT2
+Signalling,UBR4
+Signalling,PSD3
+Signalling,LARP1
+Signalling,PPP1R13B
+Signalling,ARHGEF18
+Signalling,TNS2
+Signalling,RRP8
+Signalling,NCSTN
+Signalling,ADNP
+Signalling,DICER1
+Signalling,NCS1
+Signalling,NOMO1
+Signalling,GRIP1
+Signalling,DAAM2
+Signalling,POFUT1
+Signalling,SLC39A14
+Signalling,CABIN1
+Signalling,RBFOX2
+Signalling,TSPAN15
+Signalling,ARL2BP
+Signalling,CDC42EP4
+Signalling,RIGI
+Signalling,CARHSP1
+Signalling,CD2AP
+Signalling,MKRN2
+Signalling,PHLDA3
+Signalling,ZMYND8
+Signalling,FAM89B
+Signalling,PLD3
+Signalling,FRRS1L
+Signalling,FLRT3
+Signalling,FLRT2
+Signalling,FKBP8
+Signalling,MTCH1
+Signalling,IFIT5
+Signalling,SLC24A2
+Signalling,FBXO7
+Signalling,SLC39A6
+Signalling,ARIH1
+Signalling,INTS7
+Signalling,ZDHHC5
+Signalling,CNRIP1
+Signalling,SAMHD1
+Signalling,SIN3A
+Signalling,KANK2
+Signalling,HINFP
+Signalling,RNF167
+Signalling,TKFC
+Signalling,TENM4
+Signalling,SUSD5
+Signalling,GLCE
+Signalling,ZNF451
+Signalling,CNTNAP2
+Signalling,PPP1R16B
+Signalling,AUTS2
+Signalling,ANKRD17
+Signalling,GIGYF2
+Signalling,APPL1
+Signalling,HERC4
+Signalling,TCTN3
+Signalling,NOC2L
+Signalling,IFT172
+Signalling,PITPNC1
+Signalling,TIAM2
+Signalling,FBXO6
+Signalling,SERGEF
+Signalling,FAM162A
+Signalling,AGO1
+Signalling,AATF
+Signalling,RGS17
+Signalling,OSTF1
+Signalling,TBL2
+Signalling,RPS6KC1
+Signalling,CYFIP2
+Signalling,NPTN
+Signalling,GHITM
+Signalling,FOXP1
+Signalling,DKK3
+Signalling,SNX5
+Signalling,INTU
+Signalling,VPS4A
+Signalling,GPR162
+Signalling,TNFRSF21
+Signalling,SESN1
+Signalling,RNF115
+Signalling,ERLEC1
+Signalling,CNTN6
+Signalling,RAB30
+Signalling,PRPF19
+Signalling,PCSK1N
+Signalling,NKIRAS2
+Signalling,NKIRAS1
+Signalling,CCDC22
+Signalling,LAMTOR2
+Signalling,WDR91
+Signalling,PHPT1
+Signalling,CNOT7
+Signalling,NENF
+Signalling,TRHDE
+Signalling,NRBP1
+Signalling,CDIP1
+Signalling,LRP12
+Signalling,LMCD1
+Signalling,NOP53
+Signalling,ERO1A
+Signalling,KCNIP1
+Signalling,PIK3R4
+Signalling,STOML2
+Signalling,ARHGEF4
+Signalling,ARHGEF3
+Signalling,HDGFL3
+Signalling,F11R
+Signalling,STMN3
+Signalling,SHANK1
+Signalling,FIS1
+Signalling,GOLT1B
+Signalling,RPS27L
+Signalling,MRPL4
+Signalling,APH1A
+Signalling,ASB3
+Signalling,DYNC1LI1
+Signalling,CRBN
+Signalling,DDX47
+Signalling,VRK3
+Signalling,ECSIT
+Signalling,ZDHHC3
+Signalling,SPG21
+Signalling,ZBTB7A
+Signalling,UBR5
+Signalling,CRLF3
+Signalling,RWDD1
+Signalling,PRKAG2
+Signalling,DDX41
+Signalling,HPCAL4
+Signalling,YTHDF2
+Signalling,LCMT1
+Signalling,RTCB
+Signalling,HACD3
+Signalling,LARS1
+Signalling,CXXC5
+Signalling,TDP2
+Signalling,UFM1
+Signalling,CYRIB
+Signalling,TRIM33
+Signalling,ASB1
+Signalling,RAB23
+Signalling,CAB39
+Signalling,WWOX
+Signalling,ARID4B
+Signalling,INPP5K
+Signalling,GNG13
+Signalling,TPCN1
+Signalling,S1PR5
+Signalling,CSNK1G1
+Signalling,GNG2
+Signalling,NLGN3
+Signalling,DNAJC10
+Signalling,TOLLIP
+Signalling,NLE1
+Signalling,TMCO1
+Signalling,ZDHHC13
+Signalling,APBB1IP
+Signalling,RC3H2
+Signalling,GNB1L
+Signalling,PAF1
+Signalling,MARCHF5
+Signalling,OTUD4
+Signalling,TRIM44
+Signalling,DIRAS2
+Signalling,PPP1R12C
+Signalling,KCTD9
+Signalling,CC2D1A
+Signalling,QRICH1
+Signalling,NSUN2
+Signalling,COMMD4
+Signalling,OCIAD1
+Signalling,SDHAF2
+Signalling,COMMD8
+Signalling,TMEM132A
+Signalling,SLC35F6
+Signalling,GID8
+Signalling,PAK1IP1
+Signalling,PIH1D1
+Signalling,PID1
+Signalling,PHIP
+Signalling,USP47
+Signalling,RNF31
+Signalling,RNF220
+Signalling,APPL2
+Signalling,MACO1
+Signalling,TRIM62
+Signalling,ASXL2
+Signalling,RHOT1
+Signalling,UFSP2
+Signalling,TCP11L1
+Signalling,IMPACT
+Signalling,LRRC59
+Signalling,YOD1
+Signalling,PARL
+Signalling,NAGK
+Signalling,OTUD5
+Signalling,CDKN2AIP
+Signalling,PPP1R9A
+Signalling,AMBRA1
+Signalling,LRRC40
+Signalling,NLRP2
+Signalling,HIF1AN
+Signalling,NPLOC4
+Signalling,SCYL2
+Signalling,VAC14
+Signalling,TENM3
+Signalling,WDR11
+Signalling,VPS35
+Signalling,ARFGAP1
+Signalling,EDEM2
+Signalling,CHFR
+Signalling,INTS9
+Signalling,IFT122
+Signalling,NGLY1
+Signalling,MBD5
+Signalling,PAG1
+Signalling,BRK1
+Signalling,TEX2
+Signalling,WSB2
+Signalling,ERBIN
+Signalling,LANCL2
+Signalling,GNG12
+Signalling,METTL3
+Signalling,DIABLO
+Signalling,INPP5E
+Signalling,TRIM39
+Signalling,TMEM9B
+Signalling,JPH1
+Signalling,ZC3HAV1
+Signalling,GPR137
+Signalling,SPHK2
+Signalling,KCMF1
+Signalling,DPYSL5
+Signalling,ANKS1B
+Signalling,NCLN
+Signalling,GPR108
+Signalling,SPPL2B
+Signalling,OLFML3
+Signalling,OTUD7B
+Signalling,POGLUT1
+Signalling,SLC17A7
+Signalling,CAMK1D
+Signalling,RTN4
+Signalling,SLC44A2
+Signalling,CAMK1G
+Signalling,ZMIZ1
+Signalling,MCOLN1
+Signalling,ARFGEF3
+Signalling,JPH3
+Signalling,RHBDD2
+Signalling,NDRG3
+Signalling,NDRG2
+Signalling,BIRC6
+Signalling,PLEKHG5
+Signalling,TENM2
+Signalling,TBC1D24
+Signalling,NLN
+Signalling,KIDINS220
+Signalling,NLGN4X
+Signalling,AARS2
+Signalling,MAVS
+Signalling,GPR158
+Signalling,CASKIN1
+Signalling,KCTD16
+Signalling,HACE1
+Signalling,MIB1
+Signalling,SORCS2
+Signalling,NLGN2
+Signalling,STAMBPL1
+Signalling,SIPA1L2
+Signalling,ARHGAP20
+Signalling,PREX1
+Signalling,ARHGAP21
+Signalling,WDFY1
+Signalling,BEGAIN
+Signalling,FNIP2
+Signalling,VPS18
+Signalling,NYAP2
+Signalling,ARHGAP23
+Signalling,CALCOCO1
+Signalling,CAMSAP3
+Signalling,RNF213
+Signalling,MEAK7
+Signalling,MIER1
+Signalling,EPG5
+Signalling,NCOA5
+Signalling,RAB40C
+Signalling,PLEKHB1
+Signalling,INIP
+Signalling,CACTIN
+Signalling,SELENOK
+Signalling,IL21
+Signalling,CACNG8
+Signalling,PLEKHA1
+Signalling,SENP2
+Signalling,KLHL12
+Signalling,RXFP1
+Signalling,AFAP1
+Signalling,FAM3A
+Signalling,RINT1
+Signalling,RIC8A
+Signalling,UBE2O
+Signalling,GALNT11
+Signalling,PBLD
+Signalling,GOLPH3
+Signalling,MOAP1
+Signalling,HERPUD2
+Signalling,ARHGEF28
+Signalling,LMBR1
+Signalling,AZI2
+Signalling,NXN
+Signalling,PALS1
+Signalling,SUDS3
+Signalling,ZDHHC6
+Signalling,GIGYF1
+Signalling,NUCKS1
+Signalling,TNS3
+Signalling,MICAL1
+Signalling,RBM15
+Signalling,P2RY12
+Signalling,FBXL17
+Signalling,PORCN
+Signalling,USP46
+Signalling,RAPH1
+Signalling,INTS3
+Signalling,WNK1
+Signalling,CAMKV
+Signalling,GGCT
+Signalling,NABP2
+Signalling,DDX54
+Signalling,TMEM109
+Signalling,DERL1
+Signalling,FBXL15
+Signalling,NKAP
+Signalling,CDC73
+Signalling,TMEM231
+Signalling,CORO7
+Signalling,MUL1
+Signalling,SAP130
+Signalling,TMEM53
+Signalling,NLRX1
+Signalling,RTL10
+Signalling,SAP30L
+Signalling,LRRK1
+Signalling,WDR59
+Signalling,SNIP1
+Signalling,TXNDC15
+Signalling,MCTP1
+Signalling,FBXO31
+Signalling,CAMKMT
+Signalling,RPAP2
+Signalling,RABEP2
+Signalling,UBA5
+Signalling,CCDC134
+Signalling,CNTNAP3
+Signalling,PLPPR3
+Signalling,ERMP1
+Signalling,JADE1
+Signalling,WLS
+Signalling,RNF34
+Signalling,ARMC9
+Signalling,TM2D3
+Signalling,EDEM3
+Signalling,CPEB4
+Signalling,GKAP1
+Signalling,KCNIP4
+Signalling,SKIC8
+Signalling,NDFIP1
+Signalling,CPTP
+Signalling,SH3BP5L
+Signalling,PRRT1
+Signalling,ILKAP
+Signalling,MOB2
+Signalling,TRIM11
+Signalling,CLPB
+Signalling,TRIM8
+Signalling,SNX27
+Signalling,CAB39L
+Signalling,ITM2C
+Signalling,RNF170
+Signalling,RNF146
+Signalling,ABHD17A
+Signalling,RAB33B
+Signalling,RASSF5
+Signalling,DYNLRB1
+Signalling,ARMC10
+Signalling,TAF3
+Signalling,RAB34
+Signalling,SNX25
+Signalling,NCALD
+Signalling,WDR54
+Signalling,KBTBD7
+Signalling,ARL6
+Signalling,PPP1R1B
+Signalling,RPF2
+Signalling,ANTXR1
+Signalling,PSD2
+Signalling,CAMKK1
+Signalling,CARD19
+Signalling,SLC25A33
+Signalling,BTBD10
+Signalling,ING5
+Signalling,BRMS1L
+Signalling,BRSK1
+Signalling,FAM120B
+Signalling,JPH4
+Signalling,JAGN1
+Signalling,TTBK1
+Signalling,AFAP1L2
+Signalling,USP32
+Signalling,PPP1R9B
+Signalling,TXNDC17
+Signalling,KLHL22
+Signalling,TMEM25
+Signalling,SPPL2A
+Signalling,TMTC4
+Signalling,ZFYVE19
+Signalling,ZNRF1
+Signalling,UBASH3B
+Signalling,ZCCHC3
+Signalling,NKD2
+Signalling,KNDC1
+Signalling,CNTNAP4
+Signalling,TSPYL5
+Signalling,DISP2
+Signalling,DIXDC1
+Signalling,MVB12B
+Signalling,KBTBD6
+Signalling,RHOT2
+Signalling,UNC5A
+Signalling,OTULIN
+Signalling,MCU
+Signalling,STARD13
+Signalling,PYGO2
+Signalling,PIP4P1
+Signalling,JPT2
+Signalling,TRIM41
+Signalling,ZNF830
+Signalling,MYADM
+Signalling,WDR20
+Signalling,MTDH
+Signalling,LMBRD2
+Signalling,TIMM50
+Signalling,ARRDC1
+Signalling,DNER
+Signalling,OLFM2
+Signalling,TBCK
+Signalling,FNIP1
+Signalling,TP53RK
+Signalling,PLCD3
+Signalling,PIK3IP1
+Signalling,SORCS1
+Signalling,RHPN1
+Signalling,OSBPL8
+Signalling,C1QTNF4
+Signalling,PTPMT1
+Signalling,VASN
+Signalling,KCTD12
+Signalling,ARHGAP33
+Signalling,ZNF653
+Signalling,CMTM5
+Signalling,PABIR1
+Signalling,RAB39B
+Signalling,ARAP2
+Signalling,THEM4
+Signalling,OLFM3
+Signalling,ZFYVE27
+Signalling,LEO1
+Signalling,LRRC28
+Signalling,CANT1
+Signalling,MOB3A
+Signalling,LYPLAL1
+Signalling,PIGU
+Signalling,CNTNAP5
+Signalling,DCBLD2
+Signalling,OCIAD2
+Signalling,JMY
+Signalling,CD109
+Signalling,CIBAR1
+Signalling,PIP5KL1
+Signalling,PNCK
+Signalling,ASB6
+Signalling,ASB7
+Signalling,SMCR8
+Signalling,MIB2
+Signalling,SESN3
+Signalling,PRICKLE1
+Signalling,LACC1
+Signalling,TTBK2
+Signalling,TOM1L2
+Signalling,DACT3
+Signalling,DIRAS1
+Signalling,RC3H1
+Signalling,COMMD7
+Signalling,ZNF385B
+Signalling,GPR155
+Signalling,PPM1L
+Signalling,PPM1K
+Signalling,AMOT
+Signalling,PRAG1
+Signalling,TAMALIN
+Signalling,DGKH
+Signalling,GPR180
+Signalling,SDE2
+Signalling,PRICKLE2
+Signalling,DCLK2
+Signalling,COMMD6
+Signalling,SYNPO2
+Signalling,AGO3
+Signalling,DTX3
+Signalling,UBR1
+Signalling,NLRC3
+Signalling,CADM4
+Signalling,PIKFYVE
+Signalling,TMEM17
+Signalling,KCTD6
+Signalling,SAMD14
+Signalling,TRIM65
+Signalling,TAPT1
+Signalling,AMER3
+Signalling,AMER2
+Signalling,SPATA13
+Signalling,TMED4
+Signalling,ELAPOR2
+Signalling,NYAP1
+Signalling,TMEM9
+Signalling,YTHDF3
+Signalling,KCTD13
+Signalling,CNIH2
+Signalling,PLCXD2
+Signalling,MAGI3
+Signalling,TIPRL
+Signalling,STK32C
+Signalling,BLOC1S2
+Signalling,BCL9L
+Signalling,KCTD21
+Signalling,GPR137C
+Signalling,SCAI
+Signalling,UBAC2
+Signalling,LRRC30
+Signalling,STING1
+Signalling,NRBP2
+Signalling,ZDHHC21
+Signalling,PALM3
+Signalling,PLCXD3
+Signalling,SLC35B2
+Signalling,RTN4RL2
+Signalling,RILPL1
+Signalling,YJEFN3
+Signalling,MAST4
+Signalling,AGRN
+Signalling,RAB15
+Signalling,KCTD8
+Signalling,THEMIS
+Signalling,MYO18A
+Signalling,RGS7BP
+Signalling,EIF2AK4
+Signalling,LURAP1
+Signalling,CASTOR2
+Signalling,SHISA7
+Signalling,ISY1
+Synaptic transmission,ABCA2
+Synaptic transmission,ABCA3
+Synaptic transmission,AIF1
+Synaptic transmission,ABCD2
+Synaptic transmission,BIN1
+Synaptic transmission,ANK2
+Synaptic transmission,ANK3
+Synaptic transmission,ANXA1
+Synaptic transmission,ANXA2
+Synaptic transmission,ANXA7
+Synaptic transmission,APOE
+Synaptic transmission,RHOA
+Synaptic transmission,GET3
+Synaptic transmission,ATP1B1
+Synaptic transmission,ATR
+Synaptic transmission,ADGRB1
+Synaptic transmission,BCS1L
+Synaptic transmission,BNIP1
+Synaptic transmission,C3
+Synaptic transmission,MYRF
+Synaptic transmission,CAMLG
+Synaptic transmission,CAV1
+Synaptic transmission,CD9
+Synaptic transmission,CDC42
+Synaptic transmission,CDH2
+Synaptic transmission,RCC1
+Synaptic transmission,AP2M1
+Synaptic transmission,AP3S1
+Synaptic transmission,CLU
+Synaptic transmission,CLN3
+Synaptic transmission,CSNK1D
+Synaptic transmission,DAG1
+Synaptic transmission,DCTN1
+Synaptic transmission,DES
+Synaptic transmission,TIMM8A
+Synaptic transmission,DLG4
+Synaptic transmission,DNM1
+Synaptic transmission,DNM2
+Synaptic transmission,DOCK1
+Synaptic transmission,TOR1A
+Synaptic transmission,EGFR
+Synaptic transmission,EMD
+Synaptic transmission,EPHB2
+Synaptic transmission,FABP1
+Synaptic transmission,FNTA
+Synaptic transmission,GAS6
+Synaptic transmission,GSN
+Synaptic transmission,HSPA8
+Synaptic transmission,HSPA9
+Synaptic transmission,ICA1
+Synaptic transmission,ILK
+Synaptic transmission,ITGAM
+Synaptic transmission,ITGB2
+Synaptic transmission,KCNB1
+Synaptic transmission,LAMB1
+Synaptic transmission,LAMC1
+Synaptic transmission,LETM1
+Synaptic transmission,LMNA
+Synaptic transmission,LMNB1
+Synaptic transmission,IRAG2
+Synaptic transmission,LRP4
+Synaptic transmission,MBP
+Synaptic transmission,RAB8A
+Synaptic transmission,ABCC1
+Synaptic transmission,MTTP
+Synaptic transmission,MTX1
+Synaptic transmission,MX1
+Synaptic transmission,MYH9
+Synaptic transmission,NME3
+Synaptic transmission,NPC1
+Synaptic transmission,NRCAM
+Synaptic transmission,NSF
+Synaptic transmission,OCRL
+Synaptic transmission,OPA1
+Synaptic transmission,OSBP
+Synaptic transmission,OXA1L
+Synaptic transmission,P2RX7
+Synaptic transmission,PRKN
+Synaptic transmission,CHMP1A
+Synaptic transmission,ABCB1
+Synaptic transmission,PIK3C2A
+Synaptic transmission,PIP4K2A
+Synaptic transmission,PITPNA
+Synaptic transmission,PLCG2
+Synaptic transmission,PLEC
+Synaptic transmission,PLTP
+Synaptic transmission,PMP2
+Synaptic transmission,PPP6C
+Synaptic transmission,PPT1
+Synaptic transmission,PRKCA
+Synaptic transmission,PRKCB
+Synaptic transmission,PRKCI
+Synaptic transmission,PTEN
+Synaptic transmission,PTPRC
+Synaptic transmission,PTPRD
+Synaptic transmission,NECTIN2
+Synaptic transmission,RAB1A
+Synaptic transmission,RAB2A
+Synaptic transmission,RAB3A
+Synaptic transmission,RAB5A
+Synaptic transmission,RABIF
+Synaptic transmission,RTN1
+Synaptic transmission,SCP2
+Synaptic transmission,SEC13
+Synaptic transmission,SGTA
+Synaptic transmission,SH3GL1
+Synaptic transmission,SH3GL2
+Synaptic transmission,SH3GL3
+Synaptic transmission,SMPD1
+Synaptic transmission,SNAP25
+Synaptic transmission,SNCA
+Synaptic transmission,SNX1
+Synaptic transmission,SOD1
+Synaptic transmission,SPAST
+Synaptic transmission,SPTBN1
+Synaptic transmission,STX1A
+Synaptic transmission,STX4
+Synaptic transmission,STX5
+Synaptic transmission,STXBP1
+Synaptic transmission,SURF4
+Synaptic transmission,VAMP1
+Synaptic transmission,VAMP2
+Synaptic transmission,VAMP7
+Synaptic transmission,SYP
+Synaptic transmission,SYT1
+Synaptic transmission,SYT4
+Synaptic transmission,SYT5
+Synaptic transmission,CNTN2
+Synaptic transmission,TGFB2
+Synaptic transmission,THBS1
+Synaptic transmission,TRAPPC10
+Synaptic transmission,TSG101
+Synaptic transmission,UBE2I
+Synaptic transmission,UGCG
+Synaptic transmission,UVRAG
+Synaptic transmission,VDAC2
+Synaptic transmission,VRK1
+Synaptic transmission,GET1
+Synaptic transmission,XRCC4
+Synaptic transmission,SLC30A1
+Synaptic transmission,RAB7A
+Synaptic transmission,REEP5
+Synaptic transmission,BAG6
+Synaptic transmission,STAM
+Synaptic transmission,AP3B2
+Synaptic transmission,UBL4A
+Synaptic transmission,PICALM
+Synaptic transmission,PIP4K2B
+Synaptic transmission,EEA1
+Synaptic transmission,STX7
+Synaptic transmission,DOC2B
+Synaptic transmission,DOC2A
+Synaptic transmission,CUL3
+Synaptic transmission,DEGS1
+Synaptic transmission,USO1
+Synaptic transmission,VAMP4
+Synaptic transmission,STX16
+Synaptic transmission,STX10
+Synaptic transmission,BECN1
+Synaptic transmission,SNX3
+Synaptic transmission,GBF1
+Synaptic transmission,SNAP23
+Synaptic transmission,NAPG
+Synaptic transmission,NAPA
+Synaptic transmission,BANF1
+Synaptic transmission,IQGAP1
+Synaptic transmission,TMEM11
+Synaptic transmission,HDAC3
+Synaptic transmission,SYNJ1
+Synaptic transmission,MTMR3
+Synaptic transmission,AP3D1
+Synaptic transmission,WASL
+Synaptic transmission,HIP1R
+Synaptic transmission,SYT7
+Synaptic transmission,DNAJA3
+Synaptic transmission,RABEP1
+Synaptic transmission,SYNGR2
+Synaptic transmission,SYNGR1
+Synaptic transmission,HGS
+Synaptic transmission,LARGE1
+Synaptic transmission,VAPB
+Synaptic transmission,VAPA
+Synaptic transmission,SNAP29
+Synaptic transmission,NRXN1
+Synaptic transmission,NRXN2
+Synaptic transmission,TGFBRAP1
+Synaptic transmission,PICK1
+Synaptic transmission,STX8
+Synaptic transmission,VPS4B
+Synaptic transmission,GOSR1
+Synaptic transmission,SEC22B
+Synaptic transmission,GOSR2
+Synaptic transmission,PITPNM1
+Synaptic transmission,NUP155
+Synaptic transmission,SEC24C
+Synaptic transmission,NUP93
+Synaptic transmission,EMC2
+Synaptic transmission,MTSS1
+Synaptic transmission,IST1
+Synaptic transmission,TOMM20
+Synaptic transmission,ELMO1
+Synaptic transmission,C2CD5
+Synaptic transmission,C2CD2L
+Synaptic transmission,TOMM70
+Synaptic transmission,SEC24D
+Synaptic transmission,FCHSD2
+Synaptic transmission,OSBPL2
+Synaptic transmission,SNAP91
+Synaptic transmission,SEC16A
+Synaptic transmission,MFN2
+Synaptic transmission,ARHGAP25
+Synaptic transmission,PDCD6IP
+Synaptic transmission,PDCD6
+Synaptic transmission,TOM1
+Synaptic transmission,DNM1L
+Synaptic transmission,HUWE1
+Synaptic transmission,ATP9A
+Synaptic transmission,CERT1
+Synaptic transmission,PREB
+Synaptic transmission,LPCAT3
+Synaptic transmission,FLOT1
+Synaptic transmission,STX6
+Synaptic transmission,AP3S2
+Synaptic transmission,GPHN
+Synaptic transmission,STAM2
+Synaptic transmission,ZMPSTE24
+Synaptic transmission,BET1
+Synaptic transmission,RTN3
+Synaptic transmission,EMC8
+Synaptic transmission,TFG
+Synaptic transmission,ABCA7
+Synaptic transmission,MICU1
+Synaptic transmission,ATP8A1
+Synaptic transmission,NDRG1
+Synaptic transmission,SEC24B
+Synaptic transmission,TMEM147
+Synaptic transmission,TOMM40
+Synaptic transmission,BAIAP2
+Synaptic transmission,SEC23B
+Synaptic transmission,SEC23A
+Synaptic transmission,VTI1B
+Synaptic transmission,VAT1
+Synaptic transmission,EXOC5
+Synaptic transmission,PRELID3A
+Synaptic transmission,MTX2
+Synaptic transmission,YKT6
+Synaptic transmission,SEC24A
+Synaptic transmission,CPLX2
+Synaptic transmission,CPLX1
+Synaptic transmission,AP3M2
+Synaptic transmission,TMED2
+Synaptic transmission,TMED10
+Synaptic transmission,IMMT
+Synaptic transmission,RAB31
+Synaptic transmission,PLAAT3
+Synaptic transmission,PACSIN2
+Synaptic transmission,CHP1
+Synaptic transmission,SNF8
+Synaptic transmission,EXOC3
+Synaptic transmission,AAK1
+Synaptic transmission,NLGN1
+Synaptic transmission,SEC31A
+Synaptic transmission,TRAPPC8
+Synaptic transmission,RPH3A
+Synaptic transmission,SIRT2
+Synaptic transmission,SCAP
+Synaptic transmission,RIMS1
+Synaptic transmission,TMCC1
+Synaptic transmission,EMC1
+Synaptic transmission,BLTP3B
+Synaptic transmission,SPART
+Synaptic transmission,ATG2A
+Synaptic transmission,EPB41L3
+Synaptic transmission,ANKLE2
+Synaptic transmission,LPIN1
+Synaptic transmission,SEPTIN8
+Synaptic transmission,RFTN1
+Synaptic transmission,MESD
+Synaptic transmission,ATP11B
+Synaptic transmission,ARL6IP1
+Synaptic transmission,SYT11
+Synaptic transmission,VPS13A
+Synaptic transmission,EXOC6B
+Synaptic transmission,ATP11A
+Synaptic transmission,EXOC7
+Synaptic transmission,NEMP1
+Synaptic transmission,VPS39
+Synaptic transmission,ESYT1
+Synaptic transmission,VPS8
+Synaptic transmission,PIP5K1C
+Synaptic transmission,CTDNEP1
+Synaptic transmission,ATP13A2
+Synaptic transmission,NOMO1
+Synaptic transmission,TARDBP
+Synaptic transmission,TRAM1
+Synaptic transmission,ZFYVE26
+Synaptic transmission,CORO1C
+Synaptic transmission,ZMYND8
+Synaptic transmission,PLD3
+Synaptic transmission,STX12
+Synaptic transmission,PITPNB
+Synaptic transmission,MTCH1
+Synaptic transmission,MTCH2
+Synaptic transmission,GCA
+Synaptic transmission,SAMM50
+Synaptic transmission,ATL3
+Synaptic transmission,CHMP2B
+Synaptic transmission,CNTNAP2
+Synaptic transmission,DNM3
+Synaptic transmission,ERC2
+Synaptic transmission,TOR1AIP1
+Synaptic transmission,PITPNC1
+Synaptic transmission,VPS33B
+Synaptic transmission,ARFGAP3
+Synaptic transmission,MYOF
+Synaptic transmission,TIMM10B
+Synaptic transmission,TIMM13
+Synaptic transmission,TIMM10
+Synaptic transmission,TIMM9
+Synaptic transmission,SEC22A
+Synaptic transmission,AKAP8L
+Synaptic transmission,ATP2C1
+Synaptic transmission,GHITM
+Synaptic transmission,VPS41
+Synaptic transmission,TRAPPC3
+Synaptic transmission,SNX5
+Synaptic transmission,PRELID1
+Synaptic transmission,VPS4A
+Synaptic transmission,CHMP2A
+Synaptic transmission,TOR1B
+Synaptic transmission,GIT1
+Synaptic transmission,DBNL
+Synaptic transmission,CHMP4A
+Synaptic transmission,STXBP6
+Synaptic transmission,PACSIN3
+Synaptic transmission,SEC61A1
+Synaptic transmission,TIMM22
+Synaptic transmission,PACSIN1
+Synaptic transmission,EHD2
+Synaptic transmission,ASAP1
+Synaptic transmission,EMC9
+Synaptic transmission,VPS36
+Synaptic transmission,ATL1
+Synaptic transmission,NDUFA13
+Synaptic transmission,SH3GLB1
+Synaptic transmission,TRAPPC12
+Synaptic transmission,SAR1B
+Synaptic transmission,VPS28
+Synaptic transmission,GLTP
+Synaptic transmission,EMC4
+Synaptic transmission,UBAP1
+Synaptic transmission,BET1L
+Synaptic transmission,TRAPPC4
+Synaptic transmission,SNX9
+Synaptic transmission,ANKFY1
+Synaptic transmission,RAB14
+Synaptic transmission,GET4
+Synaptic transmission,CHMP3
+Synaptic transmission,TRAPPC2L
+Synaptic transmission,ATP8A2
+Synaptic transmission,STX18
+Synaptic transmission,RAB4B
+Synaptic transmission,NLGN3
+Synaptic transmission,SSH1
+Synaptic transmission,TMCO1
+Synaptic transmission,EXOC6
+Synaptic transmission,TOMM7
+Synaptic transmission,TMED9
+Synaptic transmission,ALKBH4
+Synaptic transmission,VPS13C
+Synaptic transmission,FNBP1L
+Synaptic transmission,CHCHD3
+Synaptic transmission,LPCAT2
+Synaptic transmission,STX17
+Synaptic transmission,VPS37C
+Synaptic transmission,ATG2B
+Synaptic transmission,TMEM33
+Synaptic transmission,VPS13D
+Synaptic transmission,APPL2
+Synaptic transmission,GOLPH3L
+Synaptic transmission,ARL8B
+Synaptic transmission,TMEM63B
+Synaptic transmission,CCDC88A
+Synaptic transmission,DNAJC11
+Synaptic transmission,AGK
+Synaptic transmission,EXOC1
+Synaptic transmission,EXOC2
+Synaptic transmission,EMC3
+Synaptic transmission,USE1
+Synaptic transmission,NSFL1C
+Synaptic transmission,SAR1A
+Synaptic transmission,EMC7
+Synaptic transmission,SH3GLB2
+Synaptic transmission,SPIRE1
+Synaptic transmission,STARD7
+Synaptic transmission,NCLN
+Synaptic transmission,TOMM22
+Synaptic transmission,CCDC47
+Synaptic transmission,PLSCR4
+Synaptic transmission,RTN4
+Synaptic transmission,ADCK1
+Synaptic transmission,NLGN4X
+Synaptic transmission,HACE1
+Synaptic transmission,NLGN2
+Synaptic transmission,SYT13
+Synaptic transmission,PITPNM2
+Synaptic transmission,VPS18
+Synaptic transmission,GBA2
+Synaptic transmission,SPTBN4
+Synaptic transmission,TRAPPC1
+Synaptic transmission,KLHL12
+Synaptic transmission,EXOC4
+Synaptic transmission,TRAPPC11
+Synaptic transmission,VIPAS39
+Synaptic transmission,STEEP1
+Synaptic transmission,GOLPH3
+Synaptic transmission,MOAP1
+Synaptic transmission,ATL2
+Synaptic transmission,PALS1
+Synaptic transmission,VPS16
+Synaptic transmission,NDRG4
+Synaptic transmission,REEP1
+Synaptic transmission,VPS33A
+Synaptic transmission,WNK1
+Synaptic transmission,AHNAK
+Synaptic transmission,ATG9A
+Synaptic transmission,APOO
+Synaptic transmission,TMEM43
+Synaptic transmission,MAIP1
+Synaptic transmission,CHMP6
+Synaptic transmission,VPS37B
+Synaptic transmission,TRAPPC13
+Synaptic transmission,BAIAP2L2
+Synaptic transmission,VCPIP1
+Synaptic transmission,SPG11
+Synaptic transmission,RUFY1
+Synaptic transmission,CPTP
+Synaptic transmission,CLPTM1L
+Synaptic transmission,YIPF5
+Synaptic transmission,VMP1
+Synaptic transmission,PITPNM3
+Synaptic transmission,EMC6
+Synaptic transmission,TRAPPC9
+Synaptic transmission,RAB34
+Synaptic transmission,WDR54
+Synaptic transmission,ANKRD27
+Synaptic transmission,BLTP1
+Synaptic transmission,TMEM126A
+Synaptic transmission,SYT3
+Synaptic transmission,YIPF4
+Synaptic transmission,CHCHD6
+Synaptic transmission,VPS25
+Synaptic transmission,ARFGAP2
+Synaptic transmission,SPIRE2
+Synaptic transmission,PLEKHA8
+Synaptic transmission,LMNB2
+Synaptic transmission,ZFYVE19
+Synaptic transmission,ZNRF1
+Synaptic transmission,NKD2
+Synaptic transmission,MVB12B
+Synaptic transmission,TIMM29
+Synaptic transmission,SLC25A46
+Synaptic transmission,MYADM
+Synaptic transmission,CHMP7
+Synaptic transmission,RFT1
+Synaptic transmission,MTSS2
+Synaptic transmission,TIMM50
+Synaptic transmission,MMGT1
+Synaptic transmission,ARHGAP12
+Synaptic transmission,PRRT2
+Synaptic transmission,SNX18
+Synaptic transmission,STX1B
+Synaptic transmission,XKR4
+Synaptic transmission,OSBPL5
+Synaptic transmission,OSBPL6
+Synaptic transmission,OSBPL8
+Synaptic transmission,OSBPL9
+Synaptic transmission,OSBPL10
+Synaptic transmission,OSBPL11
+Synaptic transmission,FCHO2
+Synaptic transmission,SNAP47
+Synaptic transmission,LRRK2
+Synaptic transmission,TRAPPC6B
+Synaptic transmission,MICOS13
+Synaptic transmission,TRAPPC5
+Synaptic transmission,SYT2
+Synaptic transmission,NAXE
+Synaptic transmission,TBC1D20
+Synaptic transmission,CHMP4B
+Synaptic transmission,ICA1L
+Synaptic transmission,RTP1
+Synaptic transmission,CIBAR1
+Synaptic transmission,VPS37A
+Synaptic transmission,UBXN2B
+Synaptic transmission,APOOL
+Synaptic transmission,VTI1A
+Synaptic transmission,BROX
+Synaptic transmission,EXOC8
+Synaptic transmission,VPS37D
+Synaptic transmission,TOR1AIP2
+Synaptic transmission,UBXN2A
+Synaptic transmission,TMEM201
+Synaptic transmission,PIKFYVE
+Synaptic transmission,LEMD2
+Synaptic transmission,ZNRF2
+Synaptic transmission,EMC10
+Synaptic transmission,BTBD8
+Synaptic transmission,COX18
+Synaptic transmission,HSD17B13
+Synaptic transmission,MTX3
+Synaptic transmission,RILPL1
+Synaptic transmission,YJEFN3
+Synaptic transmission,MIA3
+Synaptic transmission,AGRN
+Synaptic transmission,MYO18A
+Synaptic transmission,TOMM5
+Synaptic transmission,TMEM41B
+Synaptic transmission,TRIM72
+Synaptic transmission,PEF1
+Synaptic transmission,CPLX3
+Synaptic transmission,SHISA7
+Synaptic transmission,TOMM6
+Synaptic transmission,HSPA2
+Synaptic transmission,HSPA1L
+Synaptic transmission,HSPA5
+Synaptic transmission,CRK
+Synaptic transmission,CRKL
+Synaptic transmission,MAP2K7
+Synaptic transmission,SPTAN1
+Synaptic transmission,SPTA1
+Synaptic transmission,SPTBN2
+Synaptic transmission,NRXN3
+Synaptic transmission,VPS45
+Synaptic transmission,SPTB
+Synaptic transmission,TNFAIP2
+Synaptic transmission,RBSN
+Synaptic transmission,TENM2
+Synaptic transmission,TENM4
+Synaptic transmission,TENM3
+Synaptic transmission,RAB5B
+Synaptic transmission,RAB5C
+Synaptic transmission,RAB22A
+Synaptic transmission,RAB9A
+Synaptic transmission,RAB9B
+Synaptic transmission,DIAPH2
+Synaptic transmission,DIAPH1
+Synaptic transmission,ZW10
+Synaptic transmission,RAB3C
+Synaptic transmission,RAB3B
+Synaptic transmission,RAB3D
+Synaptic transmission,NAPB
+Synaptic transmission,RNF112
+Synaptic transmission,SNX6
+Synaptic transmission,SNX32
+Synaptic transmission,NR1H2
+Synaptic transmission,ACTN1
+Synaptic transmission,ACTN2
+Synaptic transmission,BNIP3
+Synaptic transmission,RAB35
+Synaptic transmission,FNBP1
+Synaptic transmission,TOPORS
+Synaptic transmission,MAPK8
+Synaptic transmission,MAPK10
+Synaptic transmission,MAPK9
+Synaptic transmission,RAB11B
+Synaptic transmission,ARF4
+Synaptic transmission,ARF5
+Synaptic transmission,RAB8B
+Synaptic transmission,RAB10
+Synaptic transmission,CHRM1
+Synaptic transmission,CHRNA4
+Synaptic transmission,CHRNB2
+Synaptic transmission,DTNA
+Synaptic transmission,KIF1B
+Synaptic transmission,RIMBP2
+Synaptic transmission,PLCB1
+Synaptic transmission,PLCB4
+Synaptic transmission,PLCD1
+Synaptic transmission,RHOG
+Synaptic transmission,FXR1
+Synaptic transmission,FXR2
+Synaptic transmission,FMR1
+Synaptic transmission,ARHGAP17
+Synaptic transmission,ARHGAP44
+Synaptic transmission,PDXP
+Synaptic transmission,DMD
+Synaptic transmission,UTRN
+Synaptic transmission,KCNMA1
+Synaptic transmission,PXK
+Synaptic transmission,TBC1D24
+Synaptic transmission,PRKAR1A
+Synaptic transmission,PRKAR1B
+Synaptic transmission,PRKAR2B
+Synaptic transmission,PRKAR2A
+Synaptic transmission,NETO1
+Synaptic transmission,ACVR1B
+Synaptic transmission,IK
+Synaptic transmission,WDR55
+Synaptic transmission,BMPR2
+Synaptic transmission,BLOC1S1
+Synaptic transmission,AP2B1
+Synaptic transmission,CACNA1B
+Synaptic transmission,CACNB4
+Synaptic transmission,CAMK2A
+Synaptic transmission,CDK5
+Synaptic transmission,CRH
+Synaptic transmission,DVL1
+Synaptic transmission,GGCX
+Synaptic transmission,GRM4
+Synaptic transmission,MEF2C
+Synaptic transmission,P2RY1
+Synaptic transmission,SEPTIN5
+Synaptic transmission,PPP3CA
+Synaptic transmission,PRKCG
+Synaptic transmission,PTPRN2
+Synaptic transmission,RAP1A
+Synaptic transmission,RAP1B
+Synaptic transmission,STXBP3
+Synaptic transmission,SYN1
+Synaptic transmission,SYN2
+Synaptic transmission,SYN3
+Synaptic transmission,PPFIA2
+Synaptic transmission,PPFIA3
+Synaptic transmission,CASK
+Synaptic transmission,CADPS
+Synaptic transmission,LIN7A
+Synaptic transmission,BAIAP3
+Synaptic transmission,SYNGR3
+Synaptic transmission,TSPOAP1
+Synaptic transmission,SLC4A8
+Synaptic transmission,PREPL
+Synaptic transmission,RIMS2
+Synaptic transmission,SNPH
+Synaptic transmission,RIMS3
+Synaptic transmission,SV2B
+Synaptic transmission,SV2A
+Synaptic transmission,UNC13B
+Synaptic transmission,CSPG5
+Synaptic transmission,RAB3GAP1
+Synaptic transmission,SV2C
+Synaptic transmission,UNC13A
+Synaptic transmission,EFR3A
+Synaptic transmission,SCRIB
+Synaptic transmission,SNAPIN
+Synaptic transmission,PNKD
+Synaptic transmission,BLOC1S6
+Synaptic transmission,KCNMB4
+Synaptic transmission,PCLO
+Synaptic transmission,PDZD11
+Synaptic transmission,SLC38A2
+Synaptic transmission,LIN7C
+Synaptic transmission,GPR158
+Synaptic transmission,LIN7B
+Synaptic transmission,MCTP1
+Synaptic transmission,DNAJC5
+Synaptic transmission,BRSK1
+Synaptic transmission,FBXL20
+Synaptic transmission,SYT12
+Synaptic transmission,CADPS2
+Synaptic transmission,STXBP5
+Synaptic transmission,SLC32A1
+Synaptic transmission,RIMS4
+Synaptic transmission,FBXO45
+Synaptic transmission,MICU3
+Synaptic transmission,ARF6
+Synaptic transmission,GDI1
+Synaptic transmission,GDI2
+Synaptic transmission,MPP1
+Synaptic transmission,MPP7
+Synaptic transmission,MPP2
+Synaptic transmission,MPP3
+Synaptic transmission,ARL8A
+Synaptic transmission,PPP3R1
+Synaptic transmission,CLTC
+Synaptic transmission,CLTCL1
+Synaptic transmission,BICD2
+Synaptic transmission,BICD1
+Synaptic transmission,APP
+Synaptic transmission,ATP1A2
+Synaptic transmission,SLC29A1
+Synaptic transmission,GPM6B
+Synaptic transmission,SLC29A2
+Synaptic transmission,ITGB1
+Synaptic transmission,NOS1
+Synaptic transmission,SLC1A1
+Synaptic transmission,SLC1A2
+Synaptic transmission,SLC1A3
+Synaptic transmission,SLC1A6
+Synaptic transmission,SLC6A1
+Synaptic transmission,SLC6A7
+Synaptic transmission,SLC6A9
+Synaptic transmission,SLC6A11
+Synaptic transmission,SLC17A5
+Synaptic transmission,SLC6A15
+Synaptic transmission,SLC17A7
+Synaptic transmission,SLC17A6
+Synaptic transmission,SLC25A22
+Synaptic transmission,SLC38A1
+Synaptic transmission,SLC25A18
+Synaptic transmission,SLC18B1
+Synaptic transmission,SLC6A17
+Synaptic transmission,MYCBP2
+Synaptic transmission,STAU2
+Synaptic transmission,STAU1
+Synaptic transmission,RAE1
+Synaptic transmission,ANK1
+Synaptic transmission,SRC
+Synaptic transmission,FYN
+Synaptic transmission,YES1
+Synaptic transmission,LYN
+Synaptic transmission,TYK2
+Synaptic transmission,JAK1
+Synaptic transmission,ABL2
+Synaptic transmission,NIPA1
+Synaptic transmission,KAZN
+Synaptic transmission,DYRK1A
+Synaptic transmission,DYRK1B
+Synaptic transmission,DYRK2
+Synaptic transmission,NCAM1
+Synaptic transmission,NCAM2
+Synaptic transmission,PAK1
+Synaptic transmission,PAK3
+Synaptic transmission,PAK2
+Synaptic transmission,ENAH
+Synaptic transmission,EVL
+Synaptic transmission,VASP
+Synaptic transmission,PAPLN
+Synaptic transmission,IGSF9B
+Synaptic transmission,KIRREL3
+Synaptic transmission,NRF1
+Synaptic transmission,TSC2
+Synaptic transmission,SYNCRIP
+Synaptic transmission,HNRNPR
+Synaptic transmission,MAP1A
+Synaptic transmission,MAP1B
+Synaptic transmission,MAP1S
+Synaptic transmission,CAMK2D
+Synaptic transmission,CAMK2G
+Synaptic transmission,CAMK2B
+Synaptic transmission,CACNA1A
+Synaptic transmission,CACNA1E
+Synaptic transmission,CACNA1C
+Synaptic transmission,GSK3B
+Synaptic transmission,GSK3A
+Synaptic transmission,KIF1A
+Synaptic transmission,KIF13B
+Synaptic transmission,PUM2
+Synaptic transmission,PUM1
+Synaptic transmission,DLG1
+Synaptic transmission,DLG2
+Synaptic transmission,DLG3
+Synaptic transmission,TRIO
+Synaptic transmission,KALRN
+Synaptic transmission,ARHGEF25
+Synaptic transmission,SKP1
+Synaptic transmission,RHEB
+Synaptic transmission,GNAO1
+Synaptic transmission,GNAI2
+Synaptic transmission,GNAI1
+Synaptic transmission,GNAI3
+Synaptic transmission,GNAZ
+Synaptic transmission,SNX16
+Synaptic transmission,RPS6KA3
+Synaptic transmission,RPS6KA2
+Synaptic transmission,RPS6KA1
+Synaptic transmission,RPS6KB1
+Synaptic transmission,AKT1
+Synaptic transmission,AKT2
+Synaptic transmission,RPS6KA5
+Synaptic transmission,AKT3
+Synaptic transmission,RPS6KA4
+Synaptic transmission,TRIM3
+Synaptic transmission,TRIM2
+Synaptic transmission,SMAD4
+Synaptic transmission,MTOR
+Synaptic transmission,RPTOR
+Synaptic transmission,EPS15L1
+Synaptic transmission,EPS15
+Synaptic transmission,STRIP1
+Synaptic transmission,STRIP2
+Synaptic transmission,IGLON5
+Synaptic transmission,OPCML
+Synaptic transmission,NTM
+Synaptic transmission,NEGR1
+Synaptic transmission,LSAMP
+Synaptic transmission,SMAD3
+Synaptic transmission,SMAD2
+Synaptic transmission,ACTR2
+Synaptic transmission,CDK16
+Synaptic transmission,CDK18
+Synaptic transmission,CDK14
+Synaptic transmission,LAMA5
+Synaptic transmission,LAMA4
+Synaptic transmission,LAMA2
+Synaptic transmission,PIK3CD
+Synaptic transmission,PIK3CB
+Synaptic transmission,PIK3CA
+Synaptic transmission,CHD9
+Synaptic transmission,CHD6
+Synaptic transmission,CHD8
+Synaptic transmission,CAPZB
+Synaptic transmission,RICTOR
+Synaptic transmission,MOB4
+Synaptic transmission,ANAPC2
+Synaptic transmission,MAPKAP1
+Synaptic transmission,ACTR3
+Synaptic transmission,ACTR3B
+Synaptic transmission,DBN1
+Synaptic transmission,UBE3A
+Synaptic transmission,ABAT
+Synaptic transmission,ADCY5
+Synaptic transmission,ADCY8
+Synaptic transmission,ADRA2A
+Synaptic transmission,AGT
+Synaptic transmission,ALDOA
+Synaptic transmission,BMAL1
+Synaptic transmission,BAD
+Synaptic transmission,TSPO
+Synaptic transmission,CACNA2D1
+Synaptic transmission,CD38
+Synaptic transmission,CHGA
+Synaptic transmission,CPT1A
+Synaptic transmission,CRHBP
+Synaptic transmission,CRY2
+Synaptic transmission,ENSA
+Synaptic transmission,EPHA5
+Synaptic transmission,ACSL4
+Synaptic transmission,FGA
+Synaptic transmission,FGB
+Synaptic transmission,FGG
+Synaptic transmission,GABBR1
+Synaptic transmission,GJA1
+Synaptic transmission,GLUD1
+Synaptic transmission,GNAQ
+Synaptic transmission,GRM2
+Synaptic transmission,GRM5
+Synaptic transmission,HADH
+Synaptic transmission,IL6ST
+Synaptic transmission,IRS1
+Synaptic transmission,KCNA2
+Synaptic transmission,KCNJ11
+Synaptic transmission,CCN3
+Synaptic transmission,OXCT1
+Synaptic transmission,PDE1C
+Synaptic transmission,PPARD
+Synaptic transmission,PPP3CB
+Synaptic transmission,PRKACA
+Synaptic transmission,PRKACB
+Synaptic transmission,PRKACG
+Synaptic transmission,PSMD9
+Synaptic transmission,PTPRN
+Synaptic transmission,RBP4
+Synaptic transmission,RFX3
+Synaptic transmission,SCG5
+Synaptic transmission,ITSN1
+Synaptic transmission,SLC16A1
+Synaptic transmission,SRI
+Synaptic transmission,ABCC8
+Synaptic transmission,TAC1
+Synaptic transmission,EIPR1
+Synaptic transmission,PLA2G6
+Synaptic transmission,PDE8B
+Synaptic transmission,DYNLL1
+Synaptic transmission,IRS2
+Synaptic transmission,SNX4
+Synaptic transmission,BRSK2
+Synaptic transmission,AIMP1
+Synaptic transmission,CLOCK
+Synaptic transmission,CARTPT
+Synaptic transmission,RAPGEF4
+Synaptic transmission,PARK7
+Synaptic transmission,RAB11FIP2
+Synaptic transmission,SIRT3
+Synaptic transmission,MYRIP
+Synaptic transmission,PTPN23
+Synaptic transmission,RAB11FIP5
+Synaptic transmission,PHPT1
+Synaptic transmission,SIRT6
+Synaptic transmission,SELENOT
+Synaptic transmission,TM7SF3
+Synaptic transmission,VPS35
+Synaptic transmission,LRRC8A
+Synaptic transmission,PORCN
+Synaptic transmission,NIBAN2
+Synaptic transmission,NADK
+Synaptic transmission,AACS
+Synaptic transmission,WLS
+Synaptic transmission,UQCC2
+Synaptic transmission,JAGN1
+Synaptic transmission,MCU
+Synaptic transmission,SLC9B2
+Synaptic transmission,SNX19
+Synaptic transmission,FLOT2
+Synaptic transmission,SNX12
+Synaptic transmission,AP2A1
+Synaptic transmission,AP2A2
+Synaptic transmission,AMPH
+Synaptic transmission,ARHGDIA
+Synaptic transmission,ATP6V1A
+Synaptic transmission,ATP6V1B1
+Synaptic transmission,ATP6V1B2
+Synaptic transmission,ATP6V1C1
+Synaptic transmission,ATP6V1E1
+Synaptic transmission,ATP6V1G2
+Synaptic transmission,ATP6V0A1
+Synaptic transmission,ATP6AP1
+Synaptic transmission,CANX
+Synaptic transmission,CAPN2
+Synaptic transmission,CASP3
+Synaptic transmission,AP2S1
+Synaptic transmission,CLCN3
+Synaptic transmission,CLTA
+Synaptic transmission,CLTB
+Synaptic transmission,CTBP1
+Synaptic transmission,CTNNB1
+Synaptic transmission,DGKQ
+Synaptic transmission,LPAR1
+Synaptic transmission,GAK
+Synaptic transmission,MYLK
+Synaptic transmission,OPHN1
+Synaptic transmission,PIK3C3
+Synaptic transmission,PLS3
+Synaptic transmission,PPP3CC
+Synaptic transmission,RAB27B
+Synaptic transmission,ROCK1
+Synaptic transmission,SNCB
+Synaptic transmission,SNCG
+Synaptic transmission,BSN
+Synaptic transmission,ATP6V0D1
+Synaptic transmission,ATP6V1F
+Synaptic transmission,PLAA
+Synaptic transmission,ATP6V1G1
+Synaptic transmission,SCRN1
+Synaptic transmission,GIT2
+Synaptic transmission,DNAJC6
+Synaptic transmission,ARPC3
+Synaptic transmission,ATP6AP2
+Synaptic transmission,ITSN2
+Synaptic transmission,ATP6V1D
+Synaptic transmission,ATP6V1H
+Synaptic transmission,GRIPAP1
+Synaptic transmission,SYNDIG1
+Synaptic transmission,SGIP1
+Synaptic transmission,STON2
+Synaptic transmission,RRAS2
+Synaptic transmission,RRAS
+Synaptic transmission,KRAS
+Synaptic transmission,HRAS
+Synaptic transmission,RAP2B
+Synaptic transmission,RAP2A
+Synaptic transmission,RAP2C
+Synaptic transmission,EPN1
+Synaptic transmission,EPN2
+Synaptic transmission,EPN3
+Synaptic transmission,CLINT1
+Synaptic transmission,GTF2A1
+Synaptic transmission,LRRK1
+Synaptic transmission,EFNB2
+Synaptic transmission,HIP1
+Synaptic transmission,HPCA
+Synaptic transmission,RALA
+Synaptic transmission,NUMB
+Synaptic transmission,IQSEC1
+Synaptic transmission,IQSEC2
+Synaptic transmission,NCDN
+Synaptic transmission,ARC
+Synaptic transmission,NECAP1
+Synaptic transmission,AP3M1
+Synaptic transmission,CALY
+Synaptic transmission,SYT17
+Synaptic transmission,RNF220
+Synaptic transmission,VAC14
+Synaptic transmission,USP46
+Synaptic transmission,ATAD1
+Synaptic transmission,TAMALIN
+Synaptic transmission,IQSEC3
+Stress,MSH6
+Stress,COQ7
+Stress,SIRT6
+Stress,LRRK2
+Stress,HSPB1
+Stress,CRYAB
+Stress,HSPB2
+Stress,HSPB8
+Stress,HSPB6
+Stress,ATG7
+Stress,MAT2A
+Stress,PRDX1
+Stress,PRDX2
+Stress,PRDX3
+Stress,PRDX4
+Stress,HSPA1L
+Stress,HSPA8
+Stress,HSPA2
+Stress,HSPA5
+Stress,ERBB4
+Stress,EGFR
+Stress,GABARAPL1
+Stress,GABARAPL2
+Stress,MAPK1
+Stress,MAPK3
+Stress,MAPK7
+Stress,MAPK11
+Stress,MAPK14
+Stress,FLNA
+Stress,FLNC
+Stress,FLNB
+Stress,VPS18
+Stress,SIN3A
+Stress,SIN3B
+Stress,ATP1A3
+Stress,ATP1A1
+Stress,ATP1A2
+Stress,ATP4A
+Stress,TSC2
+Stress,CDK5R1
+Stress,CDK5R2
+Stress,YWHAE
+Stress,YWHAB
+Stress,YWHAZ
+Stress,YWHAQ
+Stress,YWHAH
+Stress,YWHAG
+Stress,LYN
+Stress,SRC
+Stress,ABL2
+Stress,FYN
+Stress,TXNRD2
+Stress,GSR
+Stress,TXNRD1
+Stress,JUN
+Stress,JUND
+Stress,SLC25A4
+Stress,SLC25A5
+Stress,SLC25A6
+Stress,VPS33A
+Stress,ATP6V1H
+Stress,CAT
+Stress,NR1H2
+Stress,RPS6KA3
+Stress,RPS6KA2
+Stress,RPS6KA1
+Stress,RPS6KB1
+Stress,AKT1
+Stress,AKT2
+Stress,RPS6KA5
+Stress,AKT3
+Stress,RPS6KA4
+Stress,PYGM
+Stress,PYGL
+Stress,PYGB
+Stress,MTOR
+Stress,RPTOR
+Stress,LIN54
+Stress,TBC1D25
+Stress,SOD1
+Stress,SOD3
+Stress,SSH3
+Stress,SSH2
+Stress,SSH1
+Stress,DUSP3
+Stress,CDK5
+Stress,CDK16
+Stress,CDK18
+Stress,CDK14
+Stress,HDAC1
+Stress,HDAC2
+Stress,HDAC3
+Stress,CHD9
+Stress,CHD6
+Stress,CHD8
+Stress,FOXO3
+Stress,IRS1
+Stress,IRS2
+Stress,TSC1
+Stress,SIRT1
+Stress,CCS
+Stress,HADHA
+Stress,EHHADH
+Stress,TXN
+Stress,PGLYRP2
+Stress,DHX9
+Stress,DHX29
+Stress,DHX36
+Stress,DHX57
+Stress,HOOK3
+Stress,HOOK1
+Stress,HOOK2
+Stress,STK11
+Stress,DAXX
+Stress,ADGRL2
+Stress,SLC29A1
+Stress,GRIA1
+Stress,GRM5
+Stress,HSP90AA1
+Stress,JAK1
+Stress,MEF2C
+Stress,SLC9A1
+Stress,KDM5B
+Stress,KAT7
+Stress,EHMT1
+Stress,ZC3H8
+Stress,ROGDI
+Stress,ARF6
+Stress,SHMT1
+Stress,SHMT2
+Stress,NCAM1
+Stress,NCAM2
+Stress,ADCY1
+Stress,ADCY3
+Stress,ADCY8
+Stress,ADCY4
+Stress,ADCY2
+Stress,ADCY5
+Stress,CALML5
+Stress,CABP1
+Stress,EPS8L2
+Stress,EPS8
+Stress,PUM2
+Stress,PUM1
+Stress,DLG1
+Stress,DLG4
+Stress,DLG2
+Stress,DLG3
+Stress,RASA1
+Stress,PRKACB
+Stress,PRKACA
+Stress,PRKACG
+Stress,PRKAR2A
+Stress,PRKAR2B
+Stress,PRKAR1B
+Stress,PRKAR1A
+Stress,ALDH2
+Stress,ALDH1B1
+Stress,ALDH1A1
+Stress,ALDH1A2
+Stress,ALDH1A3
+Stress,ALDH16A1
+Stress,ALDH1L2
+Stress,ALDH1L1
+Stress,ALDH9A1
+Stress,ARFIP2
+Stress,ARFIP1
+Stress,A1BG
+Stress,SERPINA3
+Stress,ABAT
+Stress,ABCA2
+Stress,ABCA3
+Stress,ACAA1
+Stress,ACAT1
+Stress,ASIC2
+Stress,ACO1
+Stress,ACTG2
+Stress,ACTN4
+Stress,ACTN2
+Stress,ADA
+Stress,ADAM10
+Stress,ADAR
+Stress,ADCY9
+Stress,ADD1
+Stress,ADD3
+Stress,ADH4
+Stress,ADH5
+Stress,ADK
+Stress,PARP1
+Stress,ADRA2A
+Stress,GRK2
+Stress,ADSL
+Stress,ADSS2
+Stress,TLE5
+Stress,AGL
+Stress,AGT
+Stress,AHSG
+Stress,AIF1
+Stress,AK4
+Stress,ALAD
+Stress,ALAS1
+Stress,ALB
+Stress,ALDOA
+Stress,AKR1B1
+Stress,ALOX5AP
+Stress,ALPL
+Stress,AMBP
+Stress,AMFR
+Stress,ANK2
+Stress,ANK3
+Stress,ANXA1
+Stress,ANXA4
+Stress,ANXA7
+Stress,ANXA11
+Stress,NUDT2
+Stress,APC
+Stress,BIRC2
+Stress,XIAP
+Stress,APLP1
+Stress,APOA1
+Stress,APOA4
+Stress,APOD
+Stress,APOE
+Stress,APP
+Stress,AQP4
+Stress,RHOA
+Stress,RHOB
+Stress,RHOG
+Stress,BMAL1
+Stress,ARRB2
+Stress,ARSB
+Stress,ASAH1
+Stress,ASPH
+Stress,ASS1
+Stress,ATM
+Stress,ATP2B1
+Stress,ATP2B4
+Stress,ATP5F1A
+Stress,ATP5F1D
+Stress,ATP6V1A
+Stress,ATP6AP1
+Stress,ATP5PO
+Stress,ATR
+Stress,ATRX
+Stress,AUH
+Stress,AUP1
+Stress,AXL
+Stress,AZGP1
+Stress,B2M
+Stress,BAD
+Stress,BAX
+Stress,BBS2
+Stress,BBS4
+Stress,BCKDHB
+Stress,BCL2L1
+Stress,HCN2
+Stress,BLMH
+Stress,BLVRB
+Stress,BMPR2
+Stress,BNIP3
+Stress,BNIP3L
+Stress,BOK
+Stress,BPHL
+Stress,BRAF
+Stress,BSG
+Stress,TSPO
+Stress,C1QBP
+Stress,C3
+Stress,C4B
+Stress,C5
+Stress,MYRF
+Stress,DAGLA
+Stress,CA1
+Stress,CA2
+Stress,CA3
+Stress,CACNA1A
+Stress,CACNA1B
+Stress,CACNA2D1
+Stress,CACNB1
+Stress,CAD
+Stress,CALR
+Stress,CAMK2A
+Stress,CAMK2D
+Stress,CANX
+Stress,CAPN2
+Stress,CASP3
+Stress,CAV1
+Stress,CBL
+Stress,CBR1
+Stress,CBR3
+Stress,CBS
+Stress,CD9
+Stress,SCARB1
+Stress,CD38
+Stress,ENTPD6
+Stress,CD44
+Stress,CD47
+Stress,CD58
+Stress,CD81
+Stress,CDC34
+Stress,CDH13
+Stress,CDK9
+Stress,CDKN1B
+Stress,CDKN2D
+Stress,CLGN
+Stress,CES1
+Stress,CFL1
+Stress,CHGA
+Stress,CHI3L1
+Stress,CHRM1
+Stress,LYST
+Stress,CHRNA4
+Stress,CHRNB2
+Stress,CHUK
+Stress,AP3S1
+Stress,CLIC1
+Stress,CLIC2
+Stress,CLN3
+Stress,CNTFR
+Stress,COL1A1
+Stress,COL3A1
+Stress,COL6A3
+Stress,COX4I1
+Stress,CP
+Stress,CPOX
+Stress,CPS1
+Stress,CPT1A
+Stress,CREB1
+Stress,ATF2
+Stress,CRH
+Stress,CRHBP
+Stress,CRK
+Stress,CRY2
+Stress,CRYZ
+Stress,CSK
+Stress,CSNK1A1
+Stress,CSNK2B
+Stress,CST2
+Stress,CTBP2
+Stress,CTNNA1
+Stress,CTNNB1
+Stress,CTPS1
+Stress,CTSB
+Stress,CTSD
+Stress,CTSH
+Stress,CXADR
+Stress,CYC1
+Stress,CYLD
+Stress,DAG1
+Stress,DGKQ
+Stress,DAPK1
+Stress,DAPK3
+Stress,BRINP1
+Stress,ACE
+Stress,AKR1C2
+Stress,DDOST
+Stress,DDT
+Stress,DDX3X
+Stress,DDX5
+Stress,DHX15
+Stress,GSDME
+Stress,DHCR24
+Stress,NQO1
+Stress,DIAPH1
+Stress,DPYSL3
+Stress,RCAN1
+Stress,TOR1A
+Stress,TYMP
+Stress,S1PR1
+Stress,LPAR1
+Stress,EEF1B2
+Stress,EEF2
+Stress,EFNB2
+Stress,MEGF8
+Stress,EGR1
+Stress,EIF2S1
+Stress,EIF2B1
+Stress,EIF5A
+Stress,ELAVL1
+Stress,CTTN
+Stress,ENDOG
+Stress,ENO1
+Stress,ENO2
+Stress,ENSA
+Stress,EP300
+Stress,DMTN
+Stress,EPHA4
+Stress,EPHA5
+Stress,EPHA7
+Stress,EPHB2
+Stress,EPHX1
+Stress,EPHX2
+Stress,EPRS1
+Stress,ESD
+Stress,ESRRA
+Stress,F3
+Stress,FAAH
+Stress,FABP1
+Stress,FABP3
+Stress,ACSL1
+Stress,PTK2B
+Stress,FASN
+Stress,FGA
+Stress,FGB
+Stress,FGF2
+Stress,FGG
+Stress,FHL2
+Stress,FLT1
+Stress,FOSB
+Stress,FXN
+Stress,G6PD
+Stress,XRCC6
+Stress,GAB1
+Stress,GABBR1
+Stress,GABRB1
+Stress,GABRB2
+Stress,GABRB3
+Stress,GABRG2
+Stress,GAPDH
+Stress,GAS6
+Stress,GBA1
+Stress,GBP1
+Stress,KAT2A
+Stress,GDF10
+Stress,GDI1
+Stress,GFAP
+Stress,GH1
+Stress,GJA1
+Stress,GLB1
+Stress,GCLC
+Stress,GCLM
+Stress,GLDC
+Stress,GNA11
+Stress,GNA12
+Stress,GNAI1
+Stress,GNAI2
+Stress,GNAL
+Stress,GNAO1
+Stress,GNAQ
+Stress,GOT1
+Stress,GOT2
+Stress,GPI
+Stress,GPR37
+Stress,GPS2
+Stress,GPX1
+Stress,GPX3
+Stress,GPX4
+Stress,GRB2
+Stress,GRB10
+Stress,GRB14
+Stress,RAPGEF1
+Stress,GRIN1
+Stress,GRIN2A
+Stress,GRIN2B
+Stress,NR3C1
+Stress,GRM2
+Stress,GSK3A
+Stress,GSK3B
+Stress,GSTA4
+Stress,GSTM2
+Stress,GSTM3
+Stress,GSTM4
+Stress,GSTP1
+Stress,GSTZ1
+Stress,GTF2H1
+Stress,GUCY1B1
+Stress,GUK1
+Stress,HAGH
+Stress,HADHB
+Stress,HADH
+Stress,HBA1
+Stress,HBA2
+Stress,HBB
+Stress,SERPIND1
+Stress,HCLS1
+Stress,UBE2K
+Stress,HLCS
+Stress,HMGB1
+Stress,HMGB2
+Stress,HNRNPA1
+Stress,HNRNPAB
+Stress,HNRNPD
+Stress,HNRNPU
+Stress,HPCA
+Stress,HP
+Stress,HRAS
+Stress,HRH1
+Stress,HRG
+Stress,PRMT2
+Stress,PRMT1
+Stress,HSF1
+Stress,DNAJB2
+Stress,DNAJA1
+Stress,IDE
+Stress,IDH1
+Stress,IDI1
+Stress,IFI16
+Stress,IFIT1
+Stress,IFIT3
+Stress,IGBP1
+Stress,IGF2R
+Stress,IGFBP7
+Stress,IKBKB
+Stress,IL1RAP
+Stress,IL6ST
+Stress,ILK
+Stress,INSR
+Stress,IRAK1
+Stress,ITGA1
+Stress,ITGA4
+Stress,ITGAM
+Stress,ITGAV
+Stress,ITGB1
+Stress,ITGB2
+Stress,EIF6
+Stress,ITIH4
+Stress,ITPKA
+Stress,ITPR1
+Stress,ITPR2
+Stress,ITPR3
+Stress,JUP
+Stress,KCNA1
+Stress,KCNB1
+Stress,KCNC1
+Stress,KCNC2
+Stress,KCND2
+Stress,KCNH1
+Stress,KCNJ10
+Stress,KCNJ11
+Stress,KCNK1
+Stress,KCNMA1
+Stress,KHK
+Stress,KIT
+Stress,IPO5
+Stress,KRAS
+Stress,KRT19
+Stress,L1CAM
+Stress,AFF3
+Stress,LETM1
+Stress,LGALS3
+Stress,LGALS9
+Stress,LIFR
+Stress,LIMS1
+Stress,LMNA
+Stress,LRP1
+Stress,LTA4H
+Stress,LTF
+Stress,LY6H
+Stress,SMAD2
+Stress,SMAD3
+Stress,SMAD4
+Stress,MAN1A1
+Stress,MAP1B
+Stress,MAPT
+Stress,MB
+Stress,MCM7
+Stress,ADAM11
+Stress,DNAJB9
+Stress,MDM4
+Stress,ME1
+Stress,MEF2A
+Stress,MAP3K5
+Stress,RAB8A
+Stress,MEST
+Stress,MGAT3
+Stress,MGST1
+Stress,MGST2
+Stress,MGST3
+Stress,MIF
+Stress,ATXN3
+Stress,KMT2A
+Stress,NR3C2
+Stress,MNDA
+Stress,CD200
+Stress,MPP1
+Stress,MPST
+Stress,ABCC1
+Stress,MT3
+Stress,MT-CO2
+Stress,MT-CYB
+Stress,MTHFR
+Stress,MT-ND1
+Stress,MT-ND4
+Stress,MT-ND5
+Stress,MTTP
+Stress,MTR
+Stress,MX1
+Stress,MYLK
+Stress,MYO5A
+Stress,NASP
+Stress,NCK1
+Stress,NDUFS2
+Stress,NDUFS4
+Stress,RPL10A
+Stress,NEDD8
+Stress,NEFL
+Stress,NEUROD2
+Stress,NFE2L1
+Stress,NFKB1
+Stress,NFKBIB
+Stress,NFKBIL1
+Stress,NONO
+Stress,NOS1
+Stress,CNOT2
+Stress,CCN3
+Stress,NOVA2
+Stress,PNP
+Stress,NPAS2
+Stress,NPC1
+Stress,NPTX1
+Stress,NRDC
+Stress,NT5E
+Stress,NTRK1
+Stress,NTRK3
+Stress,OAS3
+Stress,OSBP
+Stress,OXCT1
+Stress,P2RX7
+Stress,P2RY1
+Stress,P4HB
+Stress,PAK1
+Stress,PALM
+Stress,PAM
+Stress,PRKN
+Stress,PCK2
+Stress,PCNA
+Stress,PDE2A
+Stress,PDE4B
+Stress,PDE4D
+Stress,PDE1B
+Stress,PDGFRB
+Stress,PDK1
+Stress,PDK2
+Stress,PDK3
+Stress,PDPK1
+Stress,SERPINF1
+Stress,PER1
+Stress,PEX13
+Stress,PEX14
+Stress,PFAS
+Stress,PFKL
+Stress,PGK1
+Stress,PGR
+Stress,ABCB1
+Stress,PHB1
+Stress,SERPINB6
+Stress,SERPINB9
+Stress,PIGR
+Stress,PIK3C2A
+Stress,PIK3C3
+Stress,PIK3CA
+Stress,PIK3CB
+Stress,PIK3CD
+Stress,PIK3R1
+Stress,PIK3R2
+Stress,PIN1
+Stress,PIP
+Stress,PIP4K2A
+Stress,PKLR
+Stress,PKM
+Stress,PLCG2
+Stress,PLEC
+Stress,PLP2
+Stress,PLXNB3
+Stress,PML
+Stress,PMS1
+Stress,POLB
+Stress,PON1
+Stress,PON2
+Stress,POR
+Stress,PPARD
+Stress,MED1
+Stress,PPIA
+Stress,PPIB
+Stress,PPOX
+Stress,PPP1CA
+Stress,PPP2CB
+Stress,PPP3CA
+Stress,PPP3CB
+Stress,PPP5C
+Stress,PRKAA1
+Stress,PRKAA2
+Stress,PRKCA
+Stress,PRKCB
+Stress,PRKCD
+Stress,PRKCE
+Stress,PRKCG
+Stress,PRKCI
+Stress,PKN1
+Stress,PRKCQ
+Stress,PRKCZ
+Stress,PRKDC
+Stress,MAPK8
+Stress,MAPK9
+Stress,MAP2K1
+Stress,MAP2K5
+Stress,MAP2K7
+Stress,EIF2AK2
+Stress,PRNP
+Stress,LGMN
+Stress,PSMA1
+Stress,PSMA2
+Stress,PSMA3
+Stress,PSMA4
+Stress,PSMA5
+Stress,PSMA6
+Stress,PSMA7
+Stress,PSMB1
+Stress,PSMB2
+Stress,PSMB3
+Stress,PSMB4
+Stress,PSMB5
+Stress,PSMB6
+Stress,PSMB7
+Stress,PSMB8
+Stress,PSMB9
+Stress,PSMC1
+Stress,PSMC2
+Stress,PSMC3
+Stress,PSMC4
+Stress,PSMC5
+Stress,PSMC6
+Stress,PSMD1
+Stress,PSMD2
+Stress,PSMD3
+Stress,PSMD4
+Stress,PSMD7
+Stress,PSMD8
+Stress,PSMD11
+Stress,PSMD12
+Stress,PSMD13
+Stress,PSME1
+Stress,PSME2
+Stress,PSPH
+Stress,PTGDS
+Stress,PTGS2
+Stress,PTK2
+Stress,PTK7
+Stress,PTPN1
+Stress,PTPN2
+Stress,PTPN6
+Stress,PTPN11
+Stress,PTPN13
+Stress,PTPRC
+Stress,PTPRE
+Stress,PTPRJ
+Stress,PTPRK
+Stress,PTPRM
+Stress,PTPRN
+Stress,PTPRN2
+Stress,PTPRO
+Stress,ABCD3
+Stress,PEX2
+Stress,PEX5
+Stress,PYCR1
+Stress,RAF1
+Stress,RALA
+Stress,RAN
+Stress,RANBP2
+Stress,RAP1A
+Stress,RAP1B
+Stress,RB1
+Stress,RBBP5
+Stress,RBBP7
+Stress,RBM4
+Stress,RBP4
+Stress,RDX
+Stress,REL
+Stress,RELA
+Stress,UPF1
+Stress,TRIM27
+Stress,RGS4
+Stress,RGS10
+Stress,RNF6
+Stress,ROBO1
+Stress,ROBO2
+Stress,ROCK1
+Stress,RORA
+Stress,RORB
+Stress,RPS3
+Stress,RPS6
+Stress,RPS19
+Stress,RXRA
+Stress,RXRB
+Stress,RYR1
+Stress,RYR2
+Stress,RYR3
+Stress,SORT1
+Stress,S100A7
+Stress,S100A8
+Stress,S100A9
+Stress,S100B
+Stress,SAFB
+Stress,SCN2A
+Stress,SCN2B
+Stress,CX3CL1
+Stress,SEL1L
+Stress,SELENOW
+Stress,MAP2K4
+Stress,SRSF1
+Stress,SRSF4
+Stress,SRSF5
+Stress,SRSF6
+Stress,TRA2B
+Stress,SGTA
+Stress,SIPA1
+Stress,SLC1A1
+Stress,SLC1A2
+Stress,SLC1A3
+Stress,SLC2A1
+Stress,SLC3A2
+Stress,SLC6A11
+Stress,SLC8A1
+Stress,SLC8A3
+Stress,SLC12A2
+Stress,SLC16A1
+Stress,SLIT1
+Stress,SLIT3
+Stress,SMARCA4
+Stress,SMARCB1
+Stress,SMARCD1
+Stress,SMPD1
+Stress,SNCA
+Stress,SNRNP70
+Stress,SOD2
+Stress,SORL1
+Stress,SOS1
+Stress,SOS2
+Stress,SRI
+Stress,SREBF2
+Stress,SRP54
+Stress,SRP68
+Stress,RO60
+Stress,SSTR2
+Stress,STAT1
+Stress,STAT2
+Stress,STAT3
+Stress,STAT4
+Stress,STAT5B
+Stress,STAT6
+Stress,STAU1
+Stress,STIM1
+Stress,STX4
+Stress,STXBP1
+Stress,SULT2A1
+Stress,ABCC8
+Stress,VAMP2
+Stress,SYT1
+Stress,TAC1
+Stress,TAF1
+Stress,TAF2
+Stress,TAF9
+Stress,MAP3K7
+Stress,TBX2
+Stress,TERF1
+Stress,TF
+Stress,TFAM
+Stress,TFAP4
+Stress,TFRC
+Stress,TGFB2
+Stress,TGM2
+Stress,THBS1
+Stress,THRA
+Stress,THRB
+Stress,TIMP2
+Stress,NR2E1
+Stress,TMF1
+Stress,TMSB4X
+Stress,TOP1
+Stress,TOP2B
+Stress,TPM1
+Stress,TPMT
+Stress,TPR
+Stress,NR2C1
+Stress,NR2C2
+Stress,HSP90B1
+Stress,TRAF2
+Stress,TRAF3
+Stress,TRAF6
+Stress,TRPM2
+Stress,TTC1
+Stress,TTN
+Stress,TYK2
+Stress,UBE2G2
+Stress,UBE2L3
+Stress,UBE3A
+Stress,SUMO1
+Stress,UCHL1
+Stress,UFD1
+Stress,UGCG
+Stress,UCK2
+Stress,UQCRC1
+Stress,UROS
+Stress,USF2
+Stress,VAV2
+Stress,VCP
+Stress,VGF
+Stress,EZR
+Stress,VIM
+Stress,WFS1
+Stress,XPC
+Stress,XPO1
+Stress,XRCC1
+Stress,YY1
+Stress,TRIM25
+Stress,RNF112
+Stress,SLC30A1
+Stress,SLC30A3
+Stress,LRP8
+Stress,SCG2
+Stress,USP7
+Stress,BAG6
+Stress,FZD3
+Stress,UBXN8
+Stress,NR4A3
+Stress,SHOC2
+Stress,KMT2D
+Stress,IFT88
+Stress,PABPN1
+Stress,SLC7A5
+Stress,NCOA3
+Stress,NRIP1
+Stress,SNN
+Stress,PIP5K1A
+Stress,PIP4K2B
+Stress,PLA2G6
+Stress,ULK1
+Stress,STK24
+Stress,RASAL1
+Stress,CUL3
+Stress,CUL1
+Stress,OGT
+Stress,SEMA7A
+Stress,MAP4K3
+Stress,YBX3
+Stress,KHSRP
+Stress,AKR7A2
+Stress,SLC25A12
+Stress,PDE8B
+Stress,AKR1C3
+Stress,NCOA1
+Stress,LAMTOR3
+Stress,DYNLL1
+Stress,BECN1
+Stress,URI1
+Stress,GBF1
+Stress,ADAM9
+Stress,RIPK2
+Stress,SUCLG1
+Stress,SUCLA2
+Stress,TRIM24
+Stress,CES2
+Stress,IQGAP1
+Stress,NRP1
+Stress,KAT2B
+Stress,DDX18
+Stress,TAX1BP1
+Stress,EIF2B4
+Stress,EIF2B3
+Stress,EIF2B2
+Stress,EIF2B5
+Stress,CPNE3
+Stress,CPNE1
+Stress,MBD4
+Stress,MBD2
+Stress,RAB29
+Stress,BAIAP3
+Stress,USP13
+Stress,NOL3
+Stress,SLC25A14
+Stress,BRSK2
+Stress,SEMA5A
+Stress,PIAS2
+Stress,ASH2L
+Stress,DNAJA3
+Stress,USP14
+Stress,USP10
+Stress,USP8
+Stress,ATP6V0D1
+Stress,CNOT9
+Stress,AIFM1
+Stress,NEURL1
+Stress,ARHGEF2
+Stress,RAB11B
+Stress,NUMBL
+Stress,MAPKAPK2
+Stress,GPR37L1
+Stress,EFTUD2
+Stress,SLIT2
+Stress,UBE4A
+Stress,LONP1
+Stress,CPNE6
+Stress,PLAA
+Stress,NRXN1
+Stress,SELENOF
+Stress,FADS2
+Stress,CYP7B1
+Stress,ABCG2
+Stress,GSTO1
+Stress,HOMER1
+Stress,RASAL2
+Stress,PICK1
+Stress,EIF4E2
+Stress,AKAP6
+Stress,ATG5
+Stress,ROCK2
+Stress,NPEPPS
+Stress,VPS4B
+Stress,BAG4
+Stress,ATP6V1G1
+Stress,H6PD
+Stress,BCAR1
+Stress,CLOCK
+Stress,BABAM2
+Stress,PRDX6
+Stress,AKAP12
+Stress,RNF14
+Stress,CARTPT
+Stress,NCOR1
+Stress,NCOR2
+Stress,CTR9
+Stress,PPM1F
+Stress,LPIN2
+Stress,SAFB2
+Stress,RAPGEF2
+Stress,HERPUD1
+Stress,DOCK4
+Stress,HDAC9
+Stress,RIPOR2
+Stress,HDAC4
+Stress,EIF4A3
+Stress,KEAP1
+Stress,CUL7
+Stress,SPATA2
+Stress,C2CD5
+Stress,C2CD2L
+Stress,PSMD6
+Stress,TOMM70
+Stress,TBC1D4
+Stress,ARNT2
+Stress,OXSR1
+Stress,SLC23A2
+Stress,SLC23A1
+Stress,SLC12A6
+Stress,TANK
+Stress,HDAC6
+Stress,HDAC5
+Stress,PDCD6
+Stress,HCN4
+Stress,ABCC5
+Stress,ABCB6
+Stress,DNM1L
+Stress,PTPRU
+Stress,PDCD7
+Stress,PQBP1
+Stress,ARPC1B
+Stress,PPIF
+Stress,TRAP1
+Stress,BCAP31
+Stress,AKAP9
+Stress,SLC25A13
+Stress,PSMD14
+Stress,RASGRP2
+Stress,GPHN
+Stress,AKAP8
+Stress,STUB1
+Stress,UBE4B
+Stress,SIGMAR1
+Stress,MARCHF6
+Stress,LANCL1
+Stress,TNIP1
+Stress,RRAGB
+Stress,AKR1A1
+Stress,MICU1
+Stress,CACNG2
+Stress,SEMA3A
+Stress,NDRG1
+Stress,RACK1
+Stress,ST3GAL6
+Stress,PRMT5
+Stress,PGRMC2
+Stress,RBM14
+Stress,ACAA2
+Stress,HAX1
+Stress,GPNMB
+Stress,BAIAP2
+Stress,TADA3
+Stress,SYNCRIP
+Stress,STK25
+Stress,UNC13B
+Stress,CARM1
+Stress,NCOA2
+Stress,SEMA6B
+Stress,SEMA4F
+Stress,SEMA4D
+Stress,SEMA4B
+Stress,SEMA3C
+Stress,DDX17
+Stress,KAT5
+Stress,HYOU1
+Stress,AGPAT1
+Stress,AGPAT2
+Stress,SORBS1
+Stress,PRPF8
+Stress,ERLIN1
+Stress,CAMKK2
+Stress,PMVK
+Stress,RRAGA
+Stress,GNB5
+Stress,CERS1
+Stress,NFAT5
+Stress,NUDC
+Stress,RBBP9
+Stress,AHCYL1
+Stress,RUVBL2
+Stress,CYP46A1
+Stress,USP19
+Stress,RAB10
+Stress,MALT1
+Stress,BRD8
+Stress,MAN1A2
+Stress,RALBP1
+Stress,AFG3L2
+Stress,HNRNPA0
+Stress,SEC61B
+Stress,OS9
+Stress,RAB40B
+Stress,SLC27A4
+Stress,IL24
+Stress,LIAS
+Stress,RAB31
+Stress,ADRM1
+Stress,PTPRT
+Stress,FAF1
+Stress,CDC37
+Stress,CORO1A
+Stress,ERLIN2
+Stress,PDCD10
+Stress,RNF139
+Stress,PADI2
+Stress,MAN1B1
+Stress,PARK7
+Stress,CBX3
+Stress,TWF2
+Stress,RAB11FIP2
+Stress,PPM1E
+Stress,CPEB3
+Stress,NLGN1
+Stress,SEC31A
+Stress,MAPRE3
+Stress,ATF6
+Stress,SIRT2
+Stress,SCAP
+Stress,SNW1
+Stress,TRIM32
+Stress,AKR7A3
+Stress,CNOT1
+Stress,KDM1A
+Stress,NCOA6
+Stress,SETX
+Stress,SWAP70
+Stress,MYCBP2
+Stress,CDK19
+Stress,TTLL12
+Stress,ABRAXAS2
+Stress,LPIN1
+Stress,RFTN1
+Stress,UBXN4
+Stress,FAF2
+Stress,SIK2
+Stress,PLCB1
+Stress,SCFD1
+Stress,MGRN1
+Stress,UBR2
+Stress,SASH1
+Stress,LARP1
+Stress,TNS2
+Stress,CRTC1
+Stress,UFL1
+Stress,ECPAS
+Stress,ADNP
+Stress,PIP5K1C
+Stress,ATP13A2
+Stress,DICER1
+Stress,MLYCD
+Stress,HAAO
+Stress,SCRIB
+Stress,SPIDR
+Stress,SLC39A14
+Stress,RPL13A
+Stress,NNT
+Stress,RBFOX2
+Stress,ATP6V0A2
+Stress,WBP2
+Stress,DDAH1
+Stress,RIGI
+Stress,CORO1C
+Stress,BACE1
+Stress,SLC7A11
+Stress,SHPK
+Stress,FLRT3
+Stress,FLRT2
+Stress,IFIT5
+Stress,NOCT
+Stress,PRDX5
+Stress,CLIC4
+Stress,SAMHD1
+Stress,KBTBD2
+Stress,PNKD
+Stress,KANK2
+Stress,NSMF
+Stress,RAB11FIP5
+Stress,GIGYF2
+Stress,APPL1
+Stress,ZBTB20
+Stress,FBXO2
+Stress,FBXO6
+Stress,FBXO3
+Stress,FAM162A
+Stress,RGS17
+Stress,TBL2
+Stress,PELP1
+Stress,STAU2
+Stress,FOXP1
+Stress,CACYBP
+Stress,SNX5
+Stress,CPNE7
+Stress,TNFRSF21
+Stress,SESN1
+Stress,ERLEC1
+Stress,PDCD4
+Stress,RBMX
+Stress,KCNMB4
+Stress,STK39
+Stress,HTRA2
+Stress,LAMTOR2
+Stress,GIT1
+Stress,SETD2
+Stress,PHPT1
+Stress,BABAM1
+Stress,PYCARD
+Stress,TBK1
+Stress,USP25
+Stress,CYP2S1
+Stress,CNOT7
+Stress,PYCR2
+Stress,SEC61A1
+Stress,NENF
+Stress,SLC25A24
+Stress,STRN3
+Stress,UBQLN2
+Stress,UBQLN1
+Stress,NOP53
+Stress,ERO1A
+Stress,TBX21
+Stress,RRM2B
+Stress,PNPLA8
+Stress,HP1BP3
+Stress,SHANK1
+Stress,FIS1
+Stress,UBXN1
+Stress,NDUFA13
+Stress,RDH11
+Stress,SBDS
+Stress,ZBTB7A
+Stress,UBR5
+Stress,RWDD1
+Stress,FAM8A1
+Stress,YTHDF2
+Stress,IP6K2
+Stress,UBE2J1
+Stress,RTF2
+Stress,LARS1
+Stress,UFM1
+Stress,CYRIB
+Stress,SRRT
+Stress,CUTA
+Stress,GET4
+Stress,NUB1
+Stress,NLK
+Stress,SELENOT
+Stress,CAB39
+Stress,CDK12
+Stress,INPP5K
+Stress,BCL11A
+Stress,MBD3
+Stress,RBM11
+Stress,GNG2
+Stress,GDAP1
+Stress,SLC38A2
+Stress,DNAJC10
+Stress,XRN1
+Stress,TOLLIP
+Stress,EGLN1
+Stress,PAF1
+Stress,OTUD4
+Stress,TRIM44
+Stress,DNAJB12
+Stress,BCAS3
+Stress,SEMA4C
+Stress,YTHDF1
+Stress,TMEM161A
+Stress,ADPRS
+Stress,MTARC2
+Stress,TESC
+Stress,LAMTOR1
+Stress,PIH1D1
+Stress,PID1
+Stress,PHIP
+Stress,ANKZF1
+Stress,LRRC8D
+Stress,RNF220
+Stress,APPL2
+Stress,MACO1
+Stress,BRF2
+Stress,RNF121
+Stress,UFSP2
+Stress,RNLS
+Stress,SHFL
+Stress,ABHD10
+Stress,YOD1
+Stress,PLXNA3
+Stress,NAGK
+Stress,OTUD5
+Stress,KIF21A
+Stress,SMPD4
+Stress,NPLOC4
+Stress,DENND4C
+Stress,RBM22
+Stress,VPS35
+Stress,EDEM2
+Stress,PARVA
+Stress,MBD5
+Stress,CACNA2D3
+Stress,SELENOS
+Stress,PLGRKT
+Stress,ERBIN
+Stress,LANCL2
+Stress,DMAP1
+Stress,NSMCE3
+Stress,METTL3
+Stress,FMN2
+Stress,SPHK2
+Stress,SPPL2B
+Stress,CCDC47
+Stress,CIAPIN1
+Stress,PDXP
+Stress,PLSCR4
+Stress,TIGAR
+Stress,CAMK1D
+Stress,MAN1C1
+Stress,RTN4
+Stress,CORO1B
+Stress,ZMIZ1
+Stress,MCOLN1
+Stress,CBX8
+Stress,RHBDD2
+Stress,PLEKHG5
+Stress,AMIGO1
+Stress,TBC1D24
+Stress,MAVS
+Stress,STAMBPL1
+Stress,SH3RF1
+Stress,CALCOCO1
+Stress,CPNE5
+Stress,MEAK7
+Stress,EPG5
+Stress,BRINP2
+Stress,NGB
+Stress,CACTIN
+Stress,RRAGD
+Stress,SNX6
+Stress,PLEKHA1
+Stress,RXFP1
+Stress,SRR
+Stress,ELMO2
+Stress,GOLPH3
+Stress,RRAGC
+Stress,SEMA4A
+Stress,MLST8
+Stress,AZI2
+Stress,NXN
+Stress,CPEB1
+Stress,NUCKS1
+Stress,MTARC1
+Stress,RBM15
+Stress,P2RY12
+Stress,YTHDC2
+Stress,SLC30A5
+Stress,WNK1
+Stress,NADK
+Stress,WNK3
+Stress,DDRGK1
+Stress,DDX54
+Stress,SLC25A23
+Stress,TMUB2
+Stress,MAPKAP1
+Stress,DERL1
+Stress,BRCC3
+Stress,RIPOR1
+Stress,CDC73
+Stress,MUL1
+Stress,ZFAND1
+Stress,FBXO31
+Stress,PIP4K2C
+Stress,UBA5
+Stress,PYROXD1
+Stress,ERMP1
+Stress,FOXRED2
+Stress,SEMA6D
+Stress,EDEM3
+Stress,EFHD1
+Stress,CPEB4
+Stress,GKAP1
+Stress,UBXN6
+Stress,CYB5B
+Stress,COL18A1
+Stress,HM13
+Stress,TMX1
+Stress,NDEL1
+Stress,TMUB1
+Stress,SESN2
+Stress,JAM3
+Stress,RAB6C
+Stress,LRRC8C
+Stress,RHBDD1
+Stress,SLC25A33
+Stress,PRXL2A
+Stress,DDI2
+Stress,HVCN1
+Stress,SYVN1
+Stress,JAGN1
+Stress,MAP1LC3A
+Stress,PPP1R9B
+Stress,TXNDC17
+Stress,KLHL22
+Stress,SPPL2A
+Stress,ADO
+Stress,RNFT2
+Stress,LRP11
+Stress,RERG
+Stress,ZCCHC3
+Stress,RGS8
+Stress,PNPT1
+Stress,OTULIN
+Stress,MCU
+Stress,TRIM41
+Stress,TMEM259
+Stress,PLXNA4
+Stress,MTDH
+Stress,RCSD1
+Stress,FBXO44
+Stress,SYAP1
+Stress,GLCCI1
+Stress,CYGB
+Stress,OSBPL7
+Stress,OSBPL8
+Stress,C1QTNF4
+Stress,CMTM5
+Stress,ACSM1
+Stress,AGAP3
+Stress,UBE2J2
+Stress,FBXO27
+Stress,OSCP1
+Stress,UBXN10
+Stress,CPNE4
+Stress,RTP1
+Stress,CPEB2
+Stress,SLC9B2
+Stress,CMBL
+Stress,UPRT
+Stress,NEK7
+Stress,SRXN1
+Stress,SIRPA
+Stress,MIB2
+Stress,SESN3
+Stress,PRICKLE1
+Stress,CPNE8
+Stress,RDH12
+Stress,RC3H1
+Stress,COMMD7
+Stress,GPR155
+Stress,CPNE9
+Stress,DAB2IP
+Stress,VKORC1L1
+Stress,MOSPD2
+Stress,GPR180
+Stress,UBXN2A
+Stress,CLYBL
+Stress,UBR1
+Stress,PIKFYVE
+Stress,TRIM65
+Stress,STT3B
+Stress,PDE12
+Stress,MICU2
+Stress,CPNE2
+Stress,NAPEPLD
+Stress,YTHDF3
+Stress,SVIP
+Stress,STEAP2
+Stress,SLC46A3
+Stress,PGP
+Stress,SLC13A5
+Stress,RNF175
+Stress,MICU3
+Stress,UBAC2
+Stress,BRINP3
+Stress,STING1
+Stress,PALM3
+Stress,TUBB2B
+Stress,GATD1
+Stress,HCN1
+Stress,NMNAT3
+Stress,GSTK1
+Stress,MIA3
+Stress,AGRN
+Stress,SLC27A1
+Stress,LAMTOR4
+Stress,PEF1
+Stress,D2HGDH
+Stress,CASTOR2
+Stress,MAP4K5
+Stress,MAP4K2
+Stress,GNAZ
+Stress,ABCB8
+Stress,CSNK1D
+Stress,CSNK1E
+Stress,SYT4
+Stress,SYT11
+Stress,SLC52A2
+Stress,KCNA2
+Stress,KCNA6
+Stress,HOMER2
+Stress,HOMER3
+Stress,CYP27A1
+Stress,ABCC10
+Stress,FTH1
+Stress,SLC39A7
+Cytoskeleton,ABL2
+Cytoskeleton,ACTN2
+Cytoskeleton,ADD1
+Cytoskeleton,ADD2
+Cytoskeleton,ADD3
+Cytoskeleton,BIN1
+Cytoskeleton,APOA1
+Cytoskeleton,ARF6
+Cytoskeleton,RHOA
+Cytoskeleton,RHOG
+Cytoskeleton,CAPG
+Cytoskeleton,CAPZA1
+Cytoskeleton,CAPZA2
+Cytoskeleton,CAPZB
+Cytoskeleton,CD47
+Cytoskeleton,CDC42
+Cytoskeleton,CFL1
+Cytoskeleton,CFL2
+Cytoskeleton,CRK
+Cytoskeleton,CCN2
+Cytoskeleton,CTNNA2
+Cytoskeleton,DAPK3
+Cytoskeleton,DVL3
+Cytoskeleton,S1PR1
+Cytoskeleton,LPAR1
+Cytoskeleton,CTTN
+Cytoskeleton,DMTN
+Cytoskeleton,EPS8
+Cytoskeleton,PTK2B
+Cytoskeleton,FLII
+Cytoskeleton,FLNA
+Cytoskeleton,MTOR
+Cytoskeleton,GMFB
+Cytoskeleton,GPM6B
+Cytoskeleton,ARHGAP35
+Cytoskeleton,GSN
+Cytoskeleton,HCLS1
+Cytoskeleton,HRAS
+Cytoskeleton,HRG
+Cytoskeleton,INPPL1
+Cytoskeleton,LIMK1
+Cytoskeleton,LRP1
+Cytoskeleton,TACSTD2
+Cytoskeleton,SMAD3
+Cytoskeleton,SMAD4
+Cytoskeleton,NCK1
+Cytoskeleton,NF2
+Cytoskeleton,PAK1
+Cytoskeleton,PAK2
+Cytoskeleton,PAK3
+Cytoskeleton,PRKN
+Cytoskeleton,PDGFRB
+Cytoskeleton,PFN1
+Cytoskeleton,PFN2
+Cytoskeleton,PIK3CA
+Cytoskeleton,PIK3R1
+Cytoskeleton,PLEK
+Cytoskeleton,PRKCD
+Cytoskeleton,PRKCE
+Cytoskeleton,PROX1
+Cytoskeleton,TWF1
+Cytoskeleton,RALA
+Cytoskeleton,RASA1
+Cytoskeleton,RDX
+Cytoskeleton,RGS4
+Cytoskeleton,RNH1
+Cytoskeleton,ROCK1
+Cytoskeleton,CX3CL1
+Cytoskeleton,SDC4
+Cytoskeleton,SLC9A1
+Cytoskeleton,FSCN1
+Cytoskeleton,SPTA1
+Cytoskeleton,SPTAN1
+Cytoskeleton,SPTB
+Cytoskeleton,SPTBN1
+Cytoskeleton,SPTBN2
+Cytoskeleton,TAC1
+Cytoskeleton,TESK1
+Cytoskeleton,TGFB2
+Cytoskeleton,TJP1
+Cytoskeleton,TMOD1
+Cytoskeleton,TMSB4X
+Cytoskeleton,TPM1
+Cytoskeleton,TRPM2
+Cytoskeleton,TSC1
+Cytoskeleton,VASP
+Cytoskeleton,NCK2
+Cytoskeleton,PPFIA1
+Cytoskeleton,CDK10
+Cytoskeleton,IQGAP1
+Cytoskeleton,NRP1
+Cytoskeleton,CDK5R1
+Cytoskeleton,WASF1
+Cytoskeleton,HIP1R
+Cytoskeleton,SEMA5A
+Cytoskeleton,ITGB1BP1
+Cytoskeleton,TAOK2
+Cytoskeleton,SLIT2
+Cytoskeleton,PICK1
+Cytoskeleton,ROCK2
+Cytoskeleton,BAG4
+Cytoskeleton,PPM1F
+Cytoskeleton,MTSS1
+Cytoskeleton,FCHSD2
+Cytoskeleton,WASHC5
+Cytoskeleton,ARHGAP44
+Cytoskeleton,WDR1
+Cytoskeleton,ARPC5
+Cytoskeleton,ARPC3
+Cytoskeleton,ABI2
+Cytoskeleton,WASF2
+Cytoskeleton,SORBS3
+Cytoskeleton,CORO2B
+Cytoskeleton,HAX1
+Cytoskeleton,BAIAP2
+Cytoskeleton,ARFGEF1
+Cytoskeleton,AVIL
+Cytoskeleton,NCKAP1
+Cytoskeleton,IQGAP2
+Cytoskeleton,WASF3
+Cytoskeleton,RAB40B
+Cytoskeleton,FERMT2
+Cytoskeleton,CIT
+Cytoskeleton,CORO1A
+Cytoskeleton,AKAP13
+Cytoskeleton,TWF2
+Cytoskeleton,SYNPO
+Cytoskeleton,PPM1E
+Cytoskeleton,LIMCH1
+Cytoskeleton,SWAP70
+Cytoskeleton,CLASP2
+Cytoskeleton,CYFIP1
+Cytoskeleton,WASHC4
+Cytoskeleton,CLASP1
+Cytoskeleton,ARHGEF18
+Cytoskeleton,COTL1
+Cytoskeleton,DAAM2
+Cytoskeleton,CDC42EP4
+Cytoskeleton,ARFIP2
+Cytoskeleton,NAA80
+Cytoskeleton,NGEF
+Cytoskeleton,KANK2
+Cytoskeleton,CYFIP2
+Cytoskeleton,STAU2
+Cytoskeleton,ARFIP1
+Cytoskeleton,PYCARD
+Cytoskeleton,TMOD3
+Cytoskeleton,TMOD2
+Cytoskeleton,F11R
+Cytoskeleton,SHANK1
+Cytoskeleton,WASHC3
+Cytoskeleton,NAA20
+Cytoskeleton,SNX9
+Cytoskeleton,EVL
+Cytoskeleton,LIMA1
+Cytoskeleton,CYRIB
+Cytoskeleton,INPP5K
+Cytoskeleton,SSH1
+Cytoskeleton,RHOF
+Cytoskeleton,BCAS3
+Cytoskeleton,SSH3
+Cytoskeleton,ARHGAP17
+Cytoskeleton,ARHGEF10L
+Cytoskeleton,AP1AR
+Cytoskeleton,CARMIL1
+Cytoskeleton,ASAP3
+Cytoskeleton,CCDC88A
+Cytoskeleton,BRK1
+Cytoskeleton,PDXP
+Cytoskeleton,CORO1B
+Cytoskeleton,CRACD
+Cytoskeleton,TAOK1
+Cytoskeleton,PREX1
+Cytoskeleton,GBA2
+Cytoskeleton,SPTBN4
+Cytoskeleton,MLST8
+Cytoskeleton,ARHGAP28
+Cytoskeleton,BAIAP2L2
+Cytoskeleton,FHOD3
+Cytoskeleton,CYRIA
+Cytoskeleton,ARPC5L
+Cytoskeleton,DIXDC1
+Cytoskeleton,SSH2
+Cytoskeleton,CARMIL3
+Cytoskeleton,ESAM
+Cytoskeleton,MYADM
+Cytoskeleton,ARHGAP18
+Cytoskeleton,RHPN1
+Cytoskeleton,ARAP2
+Cytoskeleton,ARAP1
+Cytoskeleton,PLEKHH2
+Cytoskeleton,MTPN
+Cytoskeleton,MYO3B
+Cytoskeleton,CARMIL2
+Cytoskeleton,AMOT
+Cytoskeleton,SYNPO2
+Cytoskeleton,RICTOR
+Cytoskeleton,WASHC2C
+Cytoskeleton,ARPIN
+Cytoskeleton,VAMP2
+Cytoskeleton,VAMP1
+Cytoskeleton,VAMP4
+Cytoskeleton,STX12
+Cytoskeleton,STX7
+Cytoskeleton,STX5
+Cytoskeleton,STX1A
+Cytoskeleton,STX1B
+Cytoskeleton,STX4
+Cytoskeleton,VPS45
+Cytoskeleton,SYT1
+Cytoskeleton,SYT2
+Cytoskeleton,SYT5
+Cytoskeleton,EXOC3
+Cytoskeleton,TNFAIP2
+Cytoskeleton,CPLX1
+Cytoskeleton,CPLX2
+Cytoskeleton,EXOC4
+Cytoskeleton,NAPG
+Cytoskeleton,NSF
+Cytoskeleton,SNAP25
+Cytoskeleton,SNAP23
+Cytoskeleton,STX16
+Cytoskeleton,NAPA
+Cytoskeleton,NAPB
+Cytoskeleton,EXOC2
+Cytoskeleton,SYT4
+Cytoskeleton,SYT11
+Cytoskeleton,CLTC
+Cytoskeleton,CLTCL1
+Cytoskeleton,STX8
+Cytoskeleton,BICD2
+Cytoskeleton,BICD1
+Cytoskeleton,SNAP29
+Cytoskeleton,STXBP1
+Cytoskeleton,STXBP3
+Cytoskeleton,UNC13B
+Cytoskeleton,UNC13A
+Cytoskeleton,EXOC8
+Cytoskeleton,EXOC5
+Cytoskeleton,STX17
+Cytoskeleton,STX6
+Cytoskeleton,STX10
+Cytoskeleton,EXOC6
+Cytoskeleton,EXOC6B
+Cytoskeleton,ANK2
+Cytoskeleton,ATP1A2
+Cytoskeleton,ATP2A1
+Cytoskeleton,ATP2A2
+Cytoskeleton,CACNA1C
+Cytoskeleton,CAMK2D
+Cytoskeleton,CAV1
+Cytoskeleton,DLG1
+Cytoskeleton,DSP
+Cytoskeleton,FGF13
+Cytoskeleton,JUP
+Cytoskeleton,MYH9
+Cytoskeleton,PDE4B
+Cytoskeleton,PDE4D
+Cytoskeleton,PKP2
+Cytoskeleton,RYR2
+Cytoskeleton,SRI
+Cytoskeleton,SUMO1
+Cytoskeleton,ZEB2
+Cytoskeleton,HCN4
+Cytoskeleton,AKAP9
+Cytoskeleton,RHOB
+Cytoskeleton,SRC
+Cytoskeleton,FYN
+Cytoskeleton,YES1
+Cytoskeleton,LYN
+Cytoskeleton,TYK2
+Cytoskeleton,JAK1
+Cytoskeleton,CRKL
+Cytoskeleton,LMNA
+Cytoskeleton,LMNB1
+Cytoskeleton,LMNB2
+Cytoskeleton,DAAM1
+Cytoskeleton,ATXN2
+Cytoskeleton,ATXN2L
+Cytoskeleton,SPIRE1
+Cytoskeleton,SPIRE2
+Cytoskeleton,MYH7
+Cytoskeleton,MYH2
+Cytoskeleton,MYH1
+Cytoskeleton,MYO5B
+Cytoskeleton,MYH10
+Cytoskeleton,MYH14
+Cytoskeleton,MYO5A
+Cytoskeleton,MSN
+Cytoskeleton,EZR
+Cytoskeleton,ENAH
+Cytoskeleton,WIPF1
+Cytoskeleton,WIPF2
+Cytoskeleton,PPP1CB
+Cytoskeleton,PPP1CA
+Cytoskeleton,PPP1CC
+Cytoskeleton,DIAPH2
+Cytoskeleton,DIAPH1
+Cytoskeleton,TPM3
+Cytoskeleton,TPM2
+Cytoskeleton,TPM4
+Cytoskeleton,FZD3
+Cytoskeleton,CPD
+Cytoskeleton,CPM
+Cytoskeleton,CPE
+Cytoskeleton,RACK1
+Cytoskeleton,FMN2
+Cytoskeleton,ARHGEF12
+Cytoskeleton,ARHGEF11
+Cytoskeleton,MYL9
+Cytoskeleton,MYL2
+Cytoskeleton,DVL1
+Cytoskeleton,KIRREL3
+Cytoskeleton,MALT1
+Cytoskeleton,ARPC1A
+Cytoskeleton,ARPC1B
+Cytoskeleton,PRKACB
+Cytoskeleton,PRKACA
+Cytoskeleton,PRKACG
+Cytoskeleton,ACTR2
+Cytoskeleton,FNBP1
+Cytoskeleton,FNBP1L
+Cytoskeleton,ZBTB10
+Cytoskeleton,ABI1
+Cytoskeleton,DNM1
+Cytoskeleton,DNM2
+Cytoskeleton,DNM3
+Cytoskeleton,DNM1L
+Cytoskeleton,WASL
+Cytoskeleton,MYO6
+Cytoskeleton,ACTR3
+Cytoskeleton,ACTR3B
+Cytoskeleton,CDC42BPA
+Cytoskeleton,CDC42BPB
+Cytoskeleton,CYTH1
+Cytoskeleton,CYTH3
+Cytoskeleton,CYTH2
+Cytoskeleton,ARPC2
+Cytoskeleton,DBNL
+Cytoskeleton,DBN1
+Cytoskeleton,APC
+Cytoskeleton,APOE
+Cytoskeleton,APP
+Cytoskeleton,ARL2
+Cytoskeleton,CLU
+Cytoskeleton,CRYAB
+Cytoskeleton,DCTN1
+Cytoskeleton,DYRK1A
+Cytoskeleton,FKBP4
+Cytoskeleton,GPX1
+Cytoskeleton,HSPA8
+Cytoskeleton,HSPG2
+Cytoskeleton,MAP1A
+Cytoskeleton,MAP1B
+Cytoskeleton,MAP2
+Cytoskeleton,MAPT
+Cytoskeleton,MECP2
+Cytoskeleton,DRG1
+Cytoskeleton,NUMA1
+Cytoskeleton,PFDN1
+Cytoskeleton,PFDN2
+Cytoskeleton,PFDN4
+Cytoskeleton,PFDN5
+Cytoskeleton,PPP2CB
+Cytoskeleton,RPS3
+Cytoskeleton,CLIP1
+Cytoskeleton,SNCA
+Cytoskeleton,SPAST
+Cytoskeleton,TBCD
+Cytoskeleton,VBP1
+Cytoskeleton,ARHGEF7
+Cytoskeleton,USP8
+Cytoskeleton,ARHGEF2
+Cytoskeleton,PDE4DIP
+Cytoskeleton,CKAP5
+Cytoskeleton,APC2
+Cytoskeleton,KATNB1
+Cytoskeleton,TUBB4A
+Cytoskeleton,PFDN6
+Cytoskeleton,GAS2L1
+Cytoskeleton,STMN2
+Cytoskeleton,PARK7
+Cytoskeleton,MAPRE1
+Cytoskeleton,MAPRE3
+Cytoskeleton,TOGARAM1
+Cytoskeleton,CAMSAP2
+Cytoskeleton,EML2
+Cytoskeleton,CLIP3
+Cytoskeleton,INPP5J
+Cytoskeleton,GIT1
+Cytoskeleton,NME7
+Cytoskeleton,HDGFL3
+Cytoskeleton,MAP1S
+Cytoskeleton,KIF21A
+Cytoskeleton,SLAIN2
+Cytoskeleton,CAMSAP3
+Cytoskeleton,PRUNE1
+Cytoskeleton,PSRC1
+Cytoskeleton,NAV3
+Cytoskeleton,BMERB1
+Cytoskeleton,TTBK2
+Cytoskeleton,CAMSAP1
+Cytoskeleton,EIF4A1
+Cytoskeleton,EIF4A2
+Cytoskeleton,EIF4A3
+Cytoskeleton,ERCC3
+Cytoskeleton,TRA2A
+Cytoskeleton,TRA2B
+Cytoskeleton,DAZAP1
+Cytoskeleton,HNRNPA3
+Cytoskeleton,HNRNPA1
+Cytoskeleton,MSI2
+Cytoskeleton,HNRNPA2B1
+Cytoskeleton,MBNL2
+Cytoskeleton,MBNL1
+Cytoskeleton,DIDO1
+Cytoskeleton,PHF3
+Cytoskeleton,WTAP
+Cytoskeleton,SRSF6
+Cytoskeleton,SRSF4
+Cytoskeleton,SRSF5
+Cytoskeleton,SRSF9
+Cytoskeleton,SNRNP70
+Cytoskeleton,RBM12B
+Cytoskeleton,RBM12
+Cytoskeleton,PRPF39
+Cytoskeleton,FUBP1
+Cytoskeleton,FUBP3
+Cytoskeleton,KHSRP
+Cytoskeleton,SRSF2
+Cytoskeleton,SRSF10
+Cytoskeleton,KHDRBS3
+Cytoskeleton,KHDRBS2
+Cytoskeleton,KHDRBS1
+Cytoskeleton,QKI
+Cytoskeleton,PUF60
+Cytoskeleton,SRSF3
+Cytoskeleton,SRSF7
+Cytoskeleton,SRSF11
+Cytoskeleton,SREK1
+Cytoskeleton,DDX17
+Cytoskeleton,DDX5
+Cytoskeleton,SNRPC
+Cytoskeleton,NOVA2
+Cytoskeleton,NOVA1
+Cytoskeleton,TIAL1
+Cytoskeleton,TIA1
+Cytoskeleton,RBM4B
+Cytoskeleton,RBM4
+Cytoskeleton,RBM14
+Cytoskeleton,TARDBP
+Cytoskeleton,RBFOX3
+Cytoskeleton,RBFOX2
+Cytoskeleton,RBFOX1
+Cytoskeleton,PCBP3
+Cytoskeleton,PCBP2
+Cytoskeleton,PCBP1
+Cytoskeleton,PCBP4
+Cytoskeleton,HNRNPK
+Cytoskeleton,CELF2
+Cytoskeleton,CELF1
+Cytoskeleton,CELF6
+Cytoskeleton,CELF4
+Cytoskeleton,CELF3
+Cytoskeleton,CELF5
+Cytoskeleton,ELAVL3
+Cytoskeleton,ELAVL2
+Cytoskeleton,ELAVL1
+Cytoskeleton,ELAVL4
+Cytoskeleton,CIZ1
+Cytoskeleton,RBM15B
+Cytoskeleton,RBM15
+Cytoskeleton,U2AF2
+Cytoskeleton,CPSF6
+Cytoskeleton,CPSF7
+Cytoskeleton,SON
+Cytoskeleton,HNRNPA0
+Cytoskeleton,HNRNPAB
+Cytoskeleton,HNRNPD
+Cytoskeleton,PARP1
+Cytoskeleton,PARP2
+Cytoskeleton,HNRNPDL
+Cytoskeleton,RBM39
+Cytoskeleton,RBM23
+Cytoskeleton,CLK2
+Cytoskeleton,CLK4
+Cytoskeleton,CLK3
+Cytoskeleton,TNPO3
+Cytoskeleton,RBM25
+Cytoskeleton,U2AF1
+Cytoskeleton,ZRSR2
+Cytoskeleton,METTL14
+Cytoskeleton,METTL3
+Cytoskeleton,SRRM1
+Cytoskeleton,SF3A1
+Cytoskeleton,SNRPA
+Cytoskeleton,SNRPB2
+Cytoskeleton,PARG
+Cytoskeleton,BPHL
+NMJ,DCTN1
+NMJ,LIN7A
+NMJ,MYCBP2
+NMJ,PDZD11
+NMJ,LIN7C
+NMJ,LIN7B
+NMJ,AGRN
+NMJ,GOLGA2
+NMJ,RAP1A
+NMJ,RAP1B
+NMJ,RRAS2
+NMJ,RRAS
+NMJ,KRAS
+NMJ,HRAS
+NMJ,RAP2B
+NMJ,RAP2A
+NMJ,RAP2C
+NMJ,STAU2
+NMJ,STAU1
+NMJ,RHOA
+NMJ,RHOB
+NMJ,RHOF
+NMJ,PABPC1
+NMJ,PABPC4
+NMJ,PABPC1L2B
+NMJ,PABPC1L2A
+NMJ,UBE2D3
+NMJ,UBE2E2
+NMJ,RAE1
+NMJ,TGFB2
+NMJ,DNAJB11
+NMJ,ANK2
+NMJ,ANK3
+NMJ,ANK1
+NMJ,NUDC
+NMJ,NUDCD3
+NMJ,SRC
+NMJ,FYN
+NMJ,YES1
+NMJ,LYN
+NMJ,TYK2
+NMJ,JAK1
+NMJ,ABL2
+NMJ,CDC42
+NMJ,RHOG
+NMJ,STK3
+NMJ,STK4
+NMJ,NIPA1
+NMJ,MAPK1
+NMJ,MAPK3
+NMJ,MAPK7
+NMJ,MAPK11
+NMJ,MAPK14
+NMJ,CTR9
+NMJ,FAT3
+NMJ,FAT4
+NMJ,FAT2
+NMJ,DAAM1
+NMJ,DAAM2
+NMJ,DOCK3
+NMJ,DOCK4
+NMJ,DOCK1
+NMJ,DOCK5
+NMJ,ITGB1
+NMJ,ITGB2
+NMJ,ITGB4
+NMJ,ITGB8
+NMJ,SPTAN1
+NMJ,SPTA1
+NMJ,SPTBN2
+NMJ,SPTBN1
+NMJ,SPTBN4
+NMJ,KAZN
+NMJ,ARHGAP35
+NMJ,ARHGAP5
+NMJ,CASK
+NMJ,MPP1
+NMJ,MPP7
+NMJ,MPP2
+NMJ,MPP3
+NMJ,STK38L
+NMJ,DYRK1A
+NMJ,DYRK1B
+NMJ,DYRK2
+NMJ,NCAM1
+NMJ,NCAM2
+NMJ,TIAM1
+NMJ,TIAM2
+NMJ,CELSR2
+NMJ,PAK1
+NMJ,PAK3
+NMJ,PAK2
+NMJ,SHANK1
+NMJ,SHANK2
+NMJ,ENAH
+NMJ,EVL
+NMJ,VASP
+NMJ,CUL1
+NMJ,GATAD2B
+NMJ,GATAD2A
+NMJ,SPTB
+NMJ,PAK4
+NMJ,PAK5
+NMJ,PAK6
+NMJ,NEO1
+NMJ,DCC
+NMJ,ARID1A
+NMJ,ARID1B
+NMJ,DYNC1LI2
+NMJ,DYNC1LI1
+NMJ,NRF1
+NMJ,TSC2
+NMJ,PAFAH1B1
+NMJ,DAB1
+NMJ,EXOC4
+NMJ,FXR1
+NMJ,FXR2
+NMJ,FMR1
+NMJ,MED6
+NMJ,SYNCRIP
+NMJ,HNRNPR
+NMJ,NSF
+NMJ,DST
+NMJ,MACF1
+NMJ,PLEC
+NMJ,DSP
+NMJ,MOB2
+NMJ,FRYL
+NMJ,FRY
+NMJ,ARHGAP17
+NMJ,ARHGAP44
+NMJ,PDXP
+NMJ,FZD3
+NMJ,ZFP1
+NMJ,BCL11B
+NMJ,ZNF143
+NMJ,ZBTB7A
+NMJ,REPIN1
+NMJ,ZBTB47
+NMJ,ZBTB48
+NMJ,ZBTB16
+NMJ,PATZ1
+NMJ,ZBTB11
+NMJ,ITSN2
+NMJ,ITSN1
+NMJ,MAP1A
+NMJ,MAP1B
+NMJ,MAP1S
+NMJ,DLST
+NMJ,FCHSD2
+NMJ,LLGL1
+NMJ,LLGL2
+NMJ,WWC1
+NMJ,ATL2
+NMJ,ATL1
+NMJ,ATL3
+NMJ,RNF112
+NMJ,ROCK2
+NMJ,ROCK1
+NMJ,SMARCA2
+NMJ,SMARCA4
+NMJ,CAMK2D
+NMJ,CAMK2A
+NMJ,CAMK2G
+NMJ,CAMK2B
+NMJ,SEMA3A
+NMJ,SEMA3C
+NMJ,SEMA4C
+NMJ,SEMA4A
+NMJ,SEMA4D
+NMJ,SEMA6B
+NMJ,SEMA6D
+NMJ,SEMA5A
+NMJ,SEMA7A
+NMJ,SEMA4F
+NMJ,SEMA4B
+NMJ,TARDBP
+NMJ,COX4I1
+NMJ,PPP2R2D
+NMJ,PPP2R2A
+NMJ,PPP2R2B
+NMJ,PPP2R2C
+NMJ,KCNMA1
+NMJ,CACNA1B
+NMJ,CACNA1A
+NMJ,CACNA1E
+NMJ,CACNA1C
+NMJ,COX5A
+NMJ,MICAL1
+NMJ,MICAL3
+NMJ,GSK3B
+NMJ,GSK3A
+NMJ,SDC3
+NMJ,SDC4
+NMJ,NEDD4L
+NMJ,ITCH
+NMJ,WWP2
+NMJ,WWP1
+NMJ,KIF1B
+NMJ,KIF1A
+NMJ,KIF13B
+NMJ,NR1H2
+NMJ,LAMC1
+NMJ,LAMC3
+NMJ,NTNG2
+NMJ,NTNG1
+NMJ,PUM2
+NMJ,PUM1
+NMJ,PPP1R12B
+NMJ,PPP1R12A
+NMJ,PPP1R12C
+NMJ,ARHGEF12
+NMJ,ARHGEF11
+NMJ,DLG1
+NMJ,DLG4
+NMJ,DLG2
+NMJ,DLG3
+NMJ,TRIO
+NMJ,KALRN
+NMJ,ARHGEF25
+NMJ,SDK2
+NMJ,PTPRD
+NMJ,PTPRF
+NMJ,PTPRS
+NMJ,PTPRZ1
+NMJ,SKP1
+NMJ,RHEB
+NMJ,GNAO1
+NMJ,GNAI2
+NMJ,GNAI1
+NMJ,GNAI3
+NMJ,GNAZ
+NMJ,DYNLL2
+NMJ,DYNLL1
+NMJ,SNX16
+NMJ,MED4
+NMJ,RPS6KA3
+NMJ,RPS6KA2
+NMJ,RPS6KA1
+NMJ,RPS6KB1
+NMJ,AKT1
+NMJ,AKT2
+NMJ,RPS6KA5
+NMJ,AKT3
+NMJ,RPS6KA4
+NMJ,DVL3
+NMJ,DVL1
+NMJ,KIRREL3
+NMJ,MALT1
+NMJ,MED12L
+NMJ,MED12
+NMJ,TRIM3
+NMJ,TRIM2
+NMJ,PPP1R9A
+NMJ,PPP1R9B
+NMJ,SAMD14
+NMJ,SMAD4
+NMJ,SMARCB1
+NMJ,MTOR
+NMJ,SMARCD1
+NMJ,SMARCD3
+NMJ,PLXNA2
+NMJ,PLXNA4
+NMJ,PLXNA1
+NMJ,PLXNA3
+NMJ,PLXNB3
+NMJ,PLXND1
+NMJ,PLXNB2
+NMJ,PLXNB1
+NMJ,TOP3B
+NMJ,PI4KA
+NMJ,CEP250
+NMJ,GOLGA4
+NMJ,GOLGB1
+NMJ,RPTOR
+NMJ,EPS15L1
+NMJ,EPS15
+NMJ,STRIP1
+NMJ,STRIP2
+NMJ,KATNAL1
+NMJ,FBXO45
+NMJ,DYNC1H1
+NMJ,DYNC2H1
+NMJ,PRKCI
+NMJ,PRKCZ
+NMJ,HECW2
+NMJ,HECW1
+NMJ,TESK1
+NMJ,PTPN11
+NMJ,PTPN6
+NMJ,EZH1
+NMJ,NUMBL
+NMJ,NUMB
+NMJ,NRAS
+NMJ,MRAS
+NMJ,RALB
+NMJ,RIT2
+NMJ,RALA
+NMJ,PLCG1
+NMJ,PLCG2
+NMJ,PPP2CB
+NMJ,UNK
+NMJ,UNKL
+NMJ,HECA
+NMJ,ACVR1B
+NMJ,SMAD3
+NMJ,SMAD2
+NMJ,ACTR2
+NMJ,CDK5
+NMJ,CDK16
+NMJ,CDK18
+NMJ,CDK14
+NMJ,PLXNC1
+NMJ,SSH2
+NMJ,SSH3
+NMJ,SSH1
+NMJ,DUSP3
+NMJ,FNBP1
+NMJ,FNBP1L
+NMJ,EHMT2
+NMJ,EHMT1
+NMJ,PPFIA2
+NMJ,PPFIA1
+NMJ,PPFIA3
+NMJ,PPFIA4
+NMJ,TSC22D1
+NMJ,TSC22D2
+NMJ,TSC22D4
+NMJ,TSC22D3
+NMJ,ADAM10
+NMJ,LAMA5
+NMJ,LAMA4
+NMJ,LAMA2
+NMJ,PAPLN
+NMJ,IGSF9B
+NMJ,ETFB
+NMJ,STXBP1
+NMJ,STXBP3
+NMJ,FGFR3
+NMJ,PIK3CD
+NMJ,PIK3CB
+NMJ,PIK3CA
+NMJ,MED10
+NMJ,MED22
+NMJ,MED11
+NMJ,DDX6
+NMJ,SMARCC2
+NMJ,SMARCC1
+NMJ,ROBO2
+NMJ,ROBO1
+NMJ,HDAC1
+NMJ,HDAC2
+NMJ,HDAC3
+NMJ,ARHGAP1
+NMJ,NF2
+NMJ,EZR
+NMJ,RDX
+NMJ,MSN
+NMJ,FBXW7
+NMJ,CUL2
+NMJ,PROX1
+NMJ,NLK
+NMJ,CHD9
+NMJ,CHD6
+NMJ,CHD8
+NMJ,TRIM9
+NMJ,TRIM46
+NMJ,TRIM36
+NMJ,TRIM25
+NMJ,FSD1
+NMJ,FSD1L
+NMJ,PHIP
+NMJ,BRWD1
+NMJ,CAPZB
+NMJ,BRAF
+NMJ,RAF1
+NMJ,WASL
+NMJ,PACSIN2
+NMJ,PACSIN1
+NMJ,PACSIN3
+NMJ,ARFGAP3
+NMJ,RICTOR
+NMJ,PATL1
+NMJ,MOB4
+NMJ,MED27
+NMJ,ARF4
+NMJ,ARF5
+NMJ,ANAPC2
+NMJ,MAPKAP1
+NMJ,ACTR3
+NMJ,ACTR3B
+NMJ,SPAST
+NMJ,NDEL1
+NMJ,PTEN
+NMJ,ZNF827
+NMJ,RCC1
+NMJ,BMPR2
+NMJ,RAB8A
+NMJ,RAB8B
+NMJ,RAB10
+NMJ,LRRK1
+NMJ,LRRK2
+NMJ,BSCL2
+NMJ,DBNL
+NMJ,DBN1
+NMJ,UBE3A
+NMJ,SHC2
+NMJ,SHC3
+NMJ,ARFIP2
+NMJ,ARFIP1
+NMJ,PTPN23
+NMJ,PDCD6IP
+NMJ,ASIC2
+NMJ,ASIC1
+NMJ,APP
+NMJ,ARF6
+NMJ,CHD4
+NMJ,CHRNB2
+NMJ,CRMP1
+NMJ,CTNNB1
+NMJ,EIF4G1
+NMJ,EPHA7
+NMJ,EPHB2
+NMJ,EPHB3
+NMJ,PTK2B
+NMJ,IL1RAP
+NMJ,LRP4
+NMJ,LSAMP
+NMJ,MARK1
+NMJ,MEF2C
+NMJ,NEDD8
+NMJ,NTRK3
+NMJ,OPCML
+NMJ,PRKCA
+NMJ,PTPN1
+NMJ,PTPN13
+NMJ,NECTIN1
+NMJ,SLIT1
+NMJ,SNCA
+NMJ,ICAM5
+NMJ,VLDLR
+NMJ,OGT
+NMJ,NAE1
+NMJ,UBE2M
+NMJ,DLG5
+NMJ,NRXN1
+NMJ,NRXN2
+NMJ,ARHGAP32
+NMJ,CLSTN3
+NMJ,ELMO1
+NMJ,SRGAP3
+NMJ,FARP1
+NMJ,SIGMAR1
+NMJ,PDLIM5
+NMJ,GNA13
+NMJ,LZTS1
+NMJ,CPEB3
+NMJ,SLITRK3
+NMJ,NLGN1
+NMJ,CLSTN1
+NMJ,IQSEC2
+NMJ,CUX2
+NMJ,SRGAP2
+NMJ,ADNP
+NMJ,LRRTM2
+NMJ,SLITRK5
+NMJ,CYFIP2
+NMJ,NTM
+NMJ,NCKIPSD
+NMJ,NLGN3
+NMJ,CC2D1A
+NMJ,CRTAC1
+NMJ,DOCK10
+NMJ,VPS35
+NMJ,RTN4
+NMJ,AMIGO1
+NMJ,SLC12A5
+NMJ,NLGN4X
+NMJ,CASKIN1
+NMJ,NLGN2
+NMJ,LRFN1
+NMJ,CLSTN2
+NMJ,RTN4R
+NMJ,LRFN4
+NMJ,LRFN3
+NMJ,SYNDIG1
+NMJ,LRRTM4
+NMJ,SLITRK2
+NMJ,UBE3B
+NMJ,CARMIL3
+NMJ,TRIM47
+NMJ,LRRC4B
+NMJ,SLITRK1
+NMJ,ARHGAP33
+NMJ,SLITRK4
+NMJ,PRICKLE1
+NMJ,RTN4RL1
+NMJ,NEGR1
+NMJ,LRRTM1
+NMJ,LRRTM3
+NMJ,RTN4RL2
+NMJ,IGLON5
+NMJ,LRRC24
+NMJ,ARHGAP18
+NMJ,ARHGAP28
+NMJ,TACC1
+NMJ,TACC2
+NMJ,LMNA
+NMJ,LMNB1
+NMJ,LMNB2
+NMJ,SPIRE1
+NMJ,SPIRE2
+NMJ,CAMSAP2
+NMJ,CAMSAP1
+NMJ,CAMSAP3
+NMJ,MYH7
+NMJ,MYH2
+NMJ,MYH1
+NMJ,MYO5B
+NMJ,MYH9
+NMJ,MYH10
+NMJ,MYH14
+NMJ,MYO5A
+NMJ,APC2
+NMJ,APC
+NMJ,ADD1
+NMJ,ADD2
+NMJ,ADD3
+NMJ,WIPF1
+NMJ,WIPF2
+NMJ,DIAPH2
+NMJ,DIAPH1
+NMJ,TPM3
+NMJ,TPM2
+NMJ,TPM1
+NMJ,TPM4
+NMJ,GNG12
+NMJ,GNG10
+NMJ,GNG5
+NMJ,GNG2
+NMJ,GNG3
+NMJ,GNG13
+NMJ,WASF3
+NMJ,WASF1
+NMJ,WASF2
+NMJ,RACK1
+NMJ,FMN2
+NMJ,ARPC3
+NMJ,ARPC1A
+NMJ,ARPC1B
+NMJ,ITGAV
+NMJ,CKAP5
+NMJ,ABI2
+NMJ,ABI1
+NMJ,TBCD
+NMJ,DNM1
+NMJ,DNM2
+NMJ,DNM3
+NMJ,DNM1L
+NMJ,CAPZA1
+NMJ,CAPZA2
+NMJ,BRK1
+NMJ,CDC42BPA
+NMJ,CDC42BPB
+NMJ,ARPC5
+NMJ,ARPC5L
+NMJ,CLASP1
+NMJ,CLASP2
+NMJ,ARPC2
+NMJ,ARL2
+NMJ,APOE
+NMJ,ADGRB3
+NMJ,CDH2
+NMJ,CDH8
+NMJ,CFL1
+NMJ,CLN3
+NMJ,CTNNA2
+NMJ,DAG1
+NMJ,EPHA4
+NMJ,GPM6A
+NMJ,GRID1
+NMJ,GRIN2B
+NMJ,GRM5
+NMJ,KIF5B
+NMJ,CAPRIN1
+NMJ,NEFL
+NMJ,NEUROD2
+NMJ,NF1
+NMJ,NRCAM
+NMJ,PCDH8
+NMJ,PPT1
+NMJ,PRNP
+NMJ,PTPRO
+NMJ,SPARC
+NMJ,CDKL5
+NMJ,VCP
+NMJ,YWHAZ
+NMJ,SLC30A1
+NMJ,LRP8
+NMJ,SPARCL1
+NMJ,CNTNAP1
+NMJ,CAMK1
+NMJ,NRP2
+NMJ,CDK5R1
+NMJ,NEURL1
+NMJ,HOMER1
+NMJ,FRMPD4
+NMJ,LZTS3
+NMJ,PLPPR4
+NMJ,BAIAP2
+NMJ,PGRMC1
+NMJ,DLGAP4
+NMJ,MAPRE3
+NMJ,SARM1
+NMJ,CYFIP1
+NMJ,ARC
+NMJ,ZDHHC17
+NMJ,ZMYND8
+NMJ,NGEF
+NMJ,SIPA1L1
+NMJ,TANC2
+NMJ,AGO2
+NMJ,STRN4
+NMJ,ABHD17B
+NMJ,EGLN1
+NMJ,CACNA2D3
+NMJ,PRMT8
+NMJ,SLC17A7
+NMJ,SLC17A6
+NMJ,MRTFB
+NMJ,LRFN2
+NMJ,GPR158
+NMJ,ABHD17C
+NMJ,CAPRIN2
+NMJ,CAMKV
+NMJ,SRCIN1
+NMJ,SNX27
+NMJ,ABHD17A
+NMJ,CTTNBP2
+NMJ,STX1B
+NMJ,AGAP1
+NMJ,DAB2IP
+NMJ,AMOT
+NMJ,DHX36
+NMJ,TUBB
+NMJ,SAR1B
+NMJ,SAR1A
+NMJ,NUP85
+NMJ,ACTG2
+NMJ,ACTA1
+NMJ,ACTBL2
+NMJ,ACTR1B
+NMJ,ACTR1A
+NMJ,ATXN2
+NMJ,ATXN2L
+NMJ,NRXN3
+NMJ,TENM2
+NMJ,TENM4
+NMJ,TENM3
+NMJ,RAB5B
+NMJ,RAB5C
+NMJ,RAB5A
+NMJ,RAB22A
+NMJ,RAB31
+NMJ,ARHGEF6
+NMJ,ARHGEF7
+NMJ,EPS8L2
+NMJ,EPS8
+NMJ,SCRIB
+NMJ,ULK1
+NMJ,ULK2
+NMJ,ULK3
+NMJ,SH3GL3
+NMJ,SH3GL1
+NMJ,SH3GL2
+NMJ,KAT5
+NMJ,KAT8
+NMJ,KAT7
+NMJ,SYNJ1
+NMJ,KCNA1
+NMJ,KCNA2
+NMJ,KCNA6
+NMJ,RAB2A
+NMJ,RAB2B
+NMJ,RAB11B
+NMJ,YIPF5
+NMJ,TSC1
+NMJ,YIF1B
+NMJ,YIF1A
+NMJ,RAB3GAP2
+NMJ,MARK3
+NMJ,MARK4
+NMJ,MARK2
+NMJ,SIK3
+NMJ,UBE2N
+NMJ,ATP1A3
+NMJ,ATP1A1
+NMJ,ATP1A2
+NMJ,ATP4A
+NMJ,CPLX1
+NMJ,CPLX2
+NMJ,JUN
+NMJ,JUND
+NMJ,SLC25A4
+NMJ,SLC25A5
+NMJ,SLC25A6
+NMJ,FOSL2
+NMJ,FOSB
+NMJ,ATF2
+NMJ,STMN3
+NMJ,STMN2
+NMJ,STMN1
+NMJ,PPFIBP1

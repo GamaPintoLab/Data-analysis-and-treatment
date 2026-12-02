@@ -1,0 +1,5688 @@
+FBgn Ids,Supermodule,hsap_symbol
+FBgn0000635,Behavior,NCAM1
+FBgn0000635,Behavior,NCAM2
+FBgn0011260,Behavior,SEMA3A
+FBgn0011260,Behavior,SEMA3F
+FBgn0011260,Behavior,SEMA3C
+FBgn0011260,Behavior,SEMA4C
+FBgn0011260,Behavior,SEMA4A
+FBgn0011260,Behavior,SEMA4D
+FBgn0011260,Behavior,SEMA4G
+FBgn0011260,Behavior,SEMA6B
+FBgn0011260,Behavior,SEMA6D
+FBgn0011260,Behavior,SEMA6A
+FBgn0011260,Behavior,SEMA6C
+FBgn0011260,Behavior,SEMA5A
+FBgn0011260,Behavior,SEMA5B
+FBgn0011260,Behavior,SEMA7A
+FBgn0011260,Behavior,SEMA3E
+FBgn0011260,Behavior,SEMA4F
+FBgn0011260,Behavior,SEMA3D
+FBgn0011260,Behavior,SEMA3G
+FBgn0011260,Behavior,SEMA4B
+FBgn0022382,Behavior,PRKAR2A
+FBgn0022382,Behavior,PRKAR2B
+FBgn0022382,Behavior,PRKAR1B
+FBgn0022382,Behavior,PRKAR1A
+FBgn0001624,Behavior,DLG1
+FBgn0001624,Behavior,DLG4
+FBgn0001624,Behavior,DLG2
+FBgn0001624,Behavior,DLG3
+FBgn0002921,Behavior,ATP1A3
+FBgn0002921,Behavior,ATP1A1
+FBgn0002921,Behavior,ATP1A2
+FBgn0002921,Behavior,ATP1A4
+FBgn0002921,Behavior,ATP12A
+FBgn0002921,Behavior,ATP4A
+FBgn0028734,Behavior,FXR1
+FBgn0028734,Behavior,FXR2
+FBgn0028734,Behavior,FMR1
+FBgn0004103,Behavior,PPP1CC
+FBgn0004103,Behavior,PPP1CA
+FBgn0004103,Behavior,PPP1CB
+FBgn0013762,Behavior,CDK5
+FBgn0013762,Behavior,CDK2
+FBgn0013762,Behavior,CDK1
+FBgn0013762,Behavior,CDK16
+FBgn0013762,Behavior,CDK18
+FBgn0013762,Behavior,CDK15
+FBgn0013762,Behavior,CDK3
+FBgn0013762,Behavior,CDK14
+FBgn0013759,Behavior,CASK
+FBgn0013759,Behavior,MPP1
+FBgn0013759,Behavior,MPP6
+FBgn0013759,Behavior,MPP7
+FBgn0013759,Behavior,MPP2
+FBgn0013759,Behavior,MPP3
+FBgn0013759,Behavior,MPP5
+FBgn0013759,Behavior,MPP4
+FBgn0002413,Behavior,CSNK1D
+FBgn0002413,Behavior,CSNK1E
+FBgn0002413,Behavior,LOC400927-CSNK1E
+FBgn0002413,Behavior,CSNK1A1
+FBgn0002413,Behavior,CSNK1A1L
+FBgn0262738,Behavior,PLCB4
+FBgn0262738,Behavior,PLCB1
+FBgn0262738,Behavior,PLCB3
+FBgn0262738,Behavior,PLCB2
+FBgn0027066,Behavior,MAPRE1
+FBgn0027066,Behavior,MAPRE3
+FBgn0027066,Behavior,MAPRE2
+FBgn0266572,Behavior,XPO6
+FBgn0003256,Behavior,MAPK1
+FBgn0003256,Behavior,MAPK3
+FBgn0003256,Behavior,MAPK7
+FBgn0003256,Behavior,MAPK15
+FBgn0003256,Behavior,MAPK11
+FBgn0003256,Behavior,MAPK13
+FBgn0003256,Behavior,MAPK14
+FBgn0003256,Behavior,MAPK12
+FBgn0023076,Behavior,CLOCK
+FBgn0023076,Behavior,NPAS2
+FBgn0023076,Behavior,PASD1
+FBgn0003731,Behavior,ERBB4
+FBgn0003731,Behavior,EGFR
+FBgn0003731,Behavior,ERBB2
+FBgn0003731,Behavior,ERBB3
+FBgn0004635,Behavior,RHBDL3
+FBgn0004635,Behavior,RHBDL1
+FBgn0004635,Behavior,RHBDL2
+FBgn0003068,Behavior,PER3
+FBgn0003068,Behavior,PER2
+FBgn0003068,Behavior,PER1
+FBgn0041100,Behavior,PARK2
+FBgn0034636,Behavior,KCTD15
+FBgn0034636,Behavior,KCTD1
+FBgn0034636,Behavior,KCTD11
+FBgn0001128,Behavior,GPD1
+FBgn0001128,Behavior,GPD1L
+FBgn0000055,Behavior,HPGD
+FBgn0011802,Behavior,DDX20
+FBgn0013750,Behavior,ARF6
+FBgn0263006,Behavior,ATP2A1
+FBgn0263006,Behavior,ATP2A3
+FBgn0263006,Behavior,ATP2A2
+FBgn0263006,Behavior,ATP2C2
+FBgn0263006,Behavior,ATP2C1
+FBgn0002525,Behavior,LMNA
+FBgn0002525,Behavior,LMNB1
+FBgn0002525,Behavior,LMNB2
+FBgn0002525,Behavior,LMNTD1
+FBgn0002525,Behavior,MIR7108
+FBgn0003165,Behavior,PUM2
+FBgn0003165,Behavior,PUM1
+FBgn0027932,Behavior,NA
+FBgn0003301,Behavior,ADCY1
+FBgn0003301,Behavior,ADCY3
+FBgn0003301,Behavior,ADCY8
+FBgn0003301,Behavior,ADCY6
+FBgn0003301,Behavior,ADCY4
+FBgn0003301,Behavior,ADCY2
+FBgn0003301,Behavior,ADCY5
+FBgn0003301,Behavior,ADCY7
+FBgn0029823,Behavior,SHMT1
+FBgn0029823,Behavior,SHMT2
+FBgn0029823,Behavior,MIR6778
+FBgn0243516,Behavior,WIPF1
+FBgn0243516,Behavior,WIPF2
+FBgn0000273,Behavior,PRKACB
+FBgn0000273,Behavior,PRKACA
+FBgn0000273,Behavior,PRKACG
+FBgn0000273,Behavior,PRKX
+FBgn0003380,Behavior,KCNA1
+FBgn0003380,Behavior,KCNA2
+FBgn0003380,Behavior,KCNA3
+FBgn0003380,Behavior,KCNA5
+FBgn0003380,Behavior,KCNA7
+FBgn0003380,Behavior,KCNA10
+FBgn0003380,Behavior,KCNA4
+FBgn0003380,Behavior,KCNA6
+FBgn0000535,Behavior,KCNH5
+FBgn0000535,Behavior,KCNH1
+FBgn0024291,Behavior,SIRT1
+FBgn0025777,Behavior,HOMER2
+FBgn0025777,Behavior,HOMER1
+FBgn0025777,Behavior,HOMER3
+FBgn0025790,Behavior,TARDBP
+FBgn0026086,Behavior,ADARB1
+FBgn0026086,Behavior,ADARB2
+FBgn0026086,Behavior,ADAR
+FBgn0036428,Behavior,PPP1R3C
+FBgn0036428,Behavior,PPP1R3B
+FBgn0036428,Behavior,PPP1R3E
+FBgn0036428,Behavior,PPP1R3D
+FBgn0036428,Behavior,PPP1R3G
+FBgn0027491,Behavior,CDK5R1
+FBgn0027491,Behavior,CDK5R2
+FBgn0004435,Behavior,GNAQ
+FBgn0004435,Behavior,GNA11
+FBgn0004435,Behavior,GNA14
+FBgn0004435,Behavior,GNA15
+FBgn0004435,Behavior,GNAT2
+FBgn0004435,Behavior,GNAZ
+FBgn0004435,Behavior,GNAT3
+FBgn0262636,Behavior,ZNF362
+FBgn0262636,Behavior,ZBTB48
+FBgn0262636,Behavior,ZXDB
+FBgn0262636,Behavior,ZXDC
+FBgn0262636,Behavior,ZXDA
+FBgn0260938,Behavior,AUTS2
+FBgn0260938,Behavior,FBRSL1
+FBgn0023094,Behavior,ARNTL
+FBgn0023094,Behavior,ARNTL2
+FBgn0005672,Behavior,TRADD
+FBgn0003969,Behavior,RASA1
+FBgn0259246,Behavior,ERC2
+FBgn0259246,Behavior,ERC1
+FBgn0029870,Behavior,MFN2
+FBgn0029870,Behavior,MFN1
+FBgn0000173,Behavior,UBE2N
+FBgn0000173,Behavior,UBE2NL
+FBgn0261953,Behavior,TFAP2A
+FBgn0261953,Behavior,TFAP2E
+FBgn0261953,Behavior,TFAP2D
+FBgn0261953,Behavior,TFAP2C
+FBgn0261953,Behavior,TFAP2B
+FBgn0022160,Behavior,GPD2
+FBgn0036850,Behavior,GEMIN2
+FBgn0037884,Behavior,ARFIP2
+FBgn0037884,Behavior,ARFIP1
+FBgn0004907,Behavior,YWHAZ
+FBgn0004907,Behavior,YWHAB
+FBgn0004907,Behavior,SFN
+FBgn0004907,Behavior,YWHAH
+FBgn0004907,Behavior,YWHAG
+FBgn0004907,Behavior,YWHAQ
+FBgn0004907,Behavior,YWHAE
+FBgn0264607,Behavior,CAMK2D
+FBgn0264607,Behavior,CAMK2A
+FBgn0264607,Behavior,CAMK2G
+FBgn0264607,Behavior,CAMK2B
+FBgn0000117,Behavior,CTNNB1
+FBgn0000117,Behavior,JUP
+FBgn0004647,Behavior,NOTCH1
+FBgn0004647,Behavior,NOTCH2
+FBgn0004647,Behavior,NOTCH3
+FBgn0004647,Behavior,NOTCH4
+FBgn0003371,Behavior,GSK3B
+FBgn0003371,Behavior,GSK3A
+FBgn0042185,Behavior,MCU
+FBgn0042185,Behavior,MCUB
+FBgn0010333,Behavior,RAC1
+FBgn0010333,Behavior,RAC2
+FBgn0010333,Behavior,RAC3
+FBgn0010333,Behavior,RHOG
+FBgn0010333,Behavior,CDC42
+FBgn0010333,Behavior,RHOJ
+FBgn0000546,Behavior,NR1H3
+FBgn0000546,Behavior,NR1H2
+FBgn0000546,Behavior,NR1H4
+FBgn0262733,Behavior,SRC
+FBgn0262733,Behavior,FYN
+FBgn0262733,Behavior,FGR
+FBgn0262733,Behavior,FRK
+FBgn0262733,Behavior,YES1
+FBgn0262733,Behavior,LCK
+FBgn0262733,Behavior,HCK
+FBgn0262733,Behavior,LYN
+FBgn0262733,Behavior,BLK
+FBgn0262733,Behavior,SLA
+FBgn0262733,Behavior,SLA2
+FBgn0262733,Behavior,PTK6
+FBgn0262733,Behavior,TYK2
+FBgn0262733,Behavior,JAK1
+FBgn0262733,Behavior,JAK2
+FBgn0262733,Behavior,JAK3
+FBgn0262733,Behavior,BMX
+FBgn0262733,Behavior,BTK
+FBgn0262733,Behavior,TEC
+FBgn0262733,Behavior,TXK
+FBgn0262733,Behavior,ABL1
+FBgn0262733,Behavior,ABL2
+FBgn0262733,Behavior,SRMS
+FBgn0262733,Behavior,ITK
+FBgn0004370,Behavior,PTPRB
+FBgn0004370,Behavior,PTPRO
+FBgn0004370,Behavior,PTPRJ
+FBgn0004370,Behavior,PTPRH
+FBgn0004370,Behavior,PTPRQ
+FBgn0000017,Behavior,ABL2
+FBgn0000017,Behavior,ABL1
+FBgn0004638,Behavior,GRB2
+FBgn0004638,Behavior,GRAP
+FBgn0004638,Behavior,GRAP2
+FBgn0004638,Behavior,GRAPL
+FBgn0261854,Behavior,PRKCI
+FBgn0261854,Behavior,PRKCZ
+FBgn0028509,Behavior,AGAP1
+FBgn0028509,Behavior,AGAP3
+FBgn0028509,Behavior,AGAP2
+FBgn0028509,Behavior,AGAP4
+FBgn0028509,Behavior,AGAP5
+FBgn0028509,Behavior,AGAP7P
+FBgn0028509,Behavior,AGAP6
+FBgn0028509,Behavior,AGAP9
+FBgn0028509,Behavior,AGAP11
+FBgn0028509,Behavior,AGAP10P
+FBgn0029095,Behavior,EPS8L2
+FBgn0029095,Behavior,EPS8
+FBgn0029095,Behavior,EPS8L1
+FBgn0029095,Behavior,EPS8L3
+FBgn0264307,Behavior,CPEB2
+FBgn0264307,Behavior,CPEB4
+FBgn0264307,Behavior,CPEB3
+FBgn0264307,Behavior,TEX2
+FBgn0262739,Behavior,AGO1
+FBgn0262739,Behavior,AGO2
+FBgn0262739,Behavior,AGO4
+FBgn0262739,Behavior,AGO3
+FBgn0266557,Behavior,CHD7
+FBgn0266557,Behavior,CHD9
+FBgn0266557,Behavior,CHD6
+FBgn0266557,Behavior,CHD8
+FBgn0052062,Behavior,RBFOX3
+FBgn0052062,Behavior,RBFOX2
+FBgn0052062,Behavior,RBFOX1
+FBgn0026401,Behavior,NIPBL
+FBgn0261788,Behavior,ANK2
+FBgn0261788,Behavior,ANK3
+FBgn0261788,Behavior,ANK1
+FBgn0003502,Behavior,TEC
+FBgn0003502,Behavior,ITK
+FBgn0003502,Behavior,TXK
+FBgn0003502,Behavior,BMX
+FBgn0003502,Behavior,BTK
+FBgn0003502,Behavior,LCK
+FBgn0003502,Behavior,FRK
+FBgn0003502,Behavior,HCK
+FBgn0003502,Behavior,LYN
+FBgn0003502,Behavior,SRC
+FBgn0003502,Behavior,BLK
+FBgn0003502,Behavior,ABL1
+FBgn0003502,Behavior,ABL2
+FBgn0003502,Behavior,FYN
+FBgn0003502,Behavior,FGR
+FBgn0003502,Behavior,SRMS
+FBgn0036819,Behavior,DTNBP1
+FBgn0036819,Behavior,DBNDD2
+FBgn0036819,Behavior,DBNDD1
+FBgn0016917,Behavior,STAT5B
+FBgn0016917,Behavior,STAT5A
+FBgn0016917,Behavior,STAT6
+FBgn0016917,Behavior,STAT3
+FBgn0016917,Behavior,STAT4
+FBgn0016917,Behavior,STAT2
+FBgn0016917,Behavior,STAT1
+FBgn0023479,Behavior,PRSS12
+FBgn0041184,Behavior,SOCS4
+FBgn0041184,Behavior,SOCS5
+FBgn0262866,Behavior,RPS6KA3
+FBgn0262866,Behavior,RPS6KA2
+FBgn0262866,Behavior,RPS6KA1
+FBgn0262866,Behavior,RPS6KA6
+FBgn0262866,Behavior,RPS6KB1
+FBgn0262866,Behavior,RPS6KB2
+FBgn0262866,Behavior,AKT1
+FBgn0262866,Behavior,AKT2
+FBgn0262866,Behavior,SGK2
+FBgn0262866,Behavior,RPS6KA5
+FBgn0262866,Behavior,AKT3
+FBgn0262866,Behavior,SGK1
+FBgn0262866,Behavior,RPS6KA4
+FBgn0004864,Behavior,JAK1
+FBgn0004864,Behavior,JAK2
+FBgn0004864,Behavior,JAK3
+FBgn0004864,Behavior,TYK2
+FBgn0004864,Behavior,INSL3
+FBgn0041210,Behavior,HDAC4
+FBgn0041210,Behavior,HDAC5
+FBgn0041210,Behavior,HDAC9
+FBgn0041210,Behavior,HDAC7
+FBgn0041210,Behavior,HDAC10
+FBgn0041210,Behavior,HDAC6
+FBgn0024248,Behavior,IRS1
+FBgn0024248,Behavior,IRS2
+FBgn0024248,Behavior,IRS4
+FBgn0004837,Behavior,RBPJ
+FBgn0004837,Behavior,RBPJL
+FBgn0029891,Behavior,PINK1
+FBgn0036896,Behavior,MAP3K13
+FBgn0036896,Behavior,MAP3K12
+FBgn0014141,Behavior,FLNA
+FBgn0014141,Behavior,FLNC
+FBgn0014141,Behavior,FLNB
+FBgn0001208,Behavior,PAH
+FBgn0001208,Behavior,LOC101929036
+FBgn0001208,Behavior,TPH2
+FBgn0001208,Behavior,TH
+FBgn0001208,Behavior,TPH1
+FBgn0022349,Behavior,NA
+FBgn0265597,Behavior,GARNL3
+FBgn0259108,Behavior,MAP1A
+FBgn0259108,Behavior,MAP1B
+FBgn0259108,Behavior,MAP1S
+FBgn0000108,Behavior,APP
+FBgn0000108,Behavior,APLP2
+FBgn0000108,Behavior,APLP1
+FBgn0003861,Behavior,TRPC1
+FBgn0003861,Behavior,TRPC4
+FBgn0003861,Behavior,TRPC5
+FBgn0003861,Behavior,TRPC7
+FBgn0003861,Behavior,TRPC3
+FBgn0003861,Behavior,TRPC6
+FBgn0040372,Behavior,EHMT2
+FBgn0040372,Behavior,EHMT1
+FBgn0040372,Behavior,SUV39H2
+FBgn0040372,Behavior,SUV39H1
+FBgn0041164,Behavior,MOV10L1
+FBgn0041164,Behavior,MOV10
+FBgn0263289,Behavior,LRRC1
+FBgn0263289,Behavior,SCRIB
+FBgn0259168,Behavior,DYRK1A
+FBgn0259168,Behavior,DYRK1B
+FBgn0259168,Behavior,DYRK3
+FBgn0259168,Behavior,HIPK2
+FBgn0259168,Behavior,HIPK1
+FBgn0259168,Behavior,HIPK3
+FBgn0259168,Behavior,DYRK4
+FBgn0259168,Behavior,DYRK2
+FBgn0041188,Behavior,ATXN2
+FBgn0041188,Behavior,ATXN2L
+FBgn0039270,Behavior,PQBP1
+FBgn0015380,Behavior,RYK
+FBgn0003392,Behavior,DNM1
+FBgn0003392,Behavior,DNM2
+FBgn0003392,Behavior,DNM3
+FBgn0003392,Behavior,DNM1P34
+FBgn0003392,Behavior,DNM1L
+FBgn0035016,Behavior,PABPC1L
+FBgn0035016,Behavior,PABPC1
+FBgn0035016,Behavior,PABPC4L
+FBgn0035016,Behavior,PABPC3
+FBgn0035016,Behavior,PABPC5
+FBgn0035016,Behavior,HNRNPAB
+FBgn0035016,Behavior,HNRNPD
+FBgn0028397,Behavior,TOB1
+FBgn0028397,Behavior,TOB2
+FBgn0028397,Behavior,BTG3
+FBgn0028397,Behavior,BTG1
+FBgn0028397,Behavior,BTG4
+FBgn0028397,Behavior,BTG2
+FBgn0050077,Behavior,BLOC1S1
+FBgn0043903,Behavior,MYPN
+FBgn0043903,Behavior,NEXN
+FBgn0043903,Behavior,OSMR
+FBgn0263987,Behavior,AKAP1
+FBgn0015772,Traffic,AAK1
+FBgn0015772,Traffic,BMP2K
+FBgn0027598,Traffic,SH3KBP1
+FBgn0027598,Traffic,CD2AP
+FBgn0027598,Traffic,SH3D21
+FBgn0000183,Traffic,BICD2
+FBgn0000183,Traffic,BICD1
+FBgn0000546,Traffic,NR1H3
+FBgn0000546,Traffic,NR1H2
+FBgn0000546,Traffic,NR1H4
+FBgn0010341,Traffic,CDC42
+FBgn0010341,Traffic,RHOJ
+FBgn0010341,Traffic,RHOQ
+FBgn0010341,Traffic,RHOG
+FBgn0010341,Traffic,RAC1
+FBgn0010341,Traffic,RAC3
+FBgn0010341,Traffic,RAC2
+FBgn0000229,Traffic,MAPK8
+FBgn0000229,Traffic,MAPK10
+FBgn0000229,Traffic,MAPK9
+FBgn0031450,Traffic,HGS
+FBgn0016975,Traffic,STON2
+FBgn0016975,Traffic,STON1-GTF2A1L
+FBgn0016975,Traffic,GTF2A1
+FBgn0016975,Traffic,STON1
+FBgn0016976,Traffic,NA
+FBgn0004638,Traffic,GRB2
+FBgn0004638,Traffic,GRAP
+FBgn0004638,Traffic,GRAP2
+FBgn0004638,Traffic,GRAPL
+FBgn0259168,Traffic,DYRK1A
+FBgn0259168,Traffic,DYRK1B
+FBgn0259168,Traffic,DYRK3
+FBgn0259168,Traffic,HIPK2
+FBgn0259168,Traffic,HIPK1
+FBgn0259168,Traffic,HIPK3
+FBgn0259168,Traffic,DYRK4
+FBgn0259168,Traffic,DYRK2
+FBgn0016701,Traffic,RAB4A
+FBgn0016701,Traffic,RAB4B
+FBgn0016701,Traffic,MIA
+FBgn0086384,Traffic,NF2
+FBgn0086384,Traffic,EZR
+FBgn0086384,Traffic,RDX
+FBgn0086384,Traffic,MSN
+FBgn0035060,Traffic,EPS15L1
+FBgn0035060,Traffic,EPS15
+FBgn0028582,Traffic,EPN1
+FBgn0028582,Traffic,EPN2
+FBgn0028582,Traffic,EPN3
+FBgn0028582,Traffic,ENTHD1
+FBgn0028582,Traffic,CLINT1
+FBgn0003557,Traffic,WWP2
+FBgn0003557,Traffic,ITCH
+FBgn0003557,Traffic,WWP1
+FBgn0003557,Traffic,NEDD4L
+FBgn0003557,Traffic,NEDD4
+FBgn0003557,Traffic,SMURF2
+FBgn0003557,Traffic,SMURF1
+FBgn0000482,Traffic,VPS18
+FBgn0010105,Traffic,NA
+FBgn0000319,Traffic,CLTC
+FBgn0000319,Traffic,CLTCL1
+FBgn0023388,Traffic,ITSN2
+FBgn0023388,Traffic,ITSN1
+FBgn0086372,Traffic,PICALM
+FBgn0086372,Traffic,SNAP91
+FBgn0026056,Traffic,RALBP1
+FBgn0011661,Traffic,MSN
+FBgn0011661,Traffic,EZR
+FBgn0011661,Traffic,RDX
+FBgn0011661,Traffic,NF2
+FBgn0034913,Traffic,SNAP29
+FBgn0262738,Traffic,PLCB4
+FBgn0262738,Traffic,PLCB1
+FBgn0262738,Traffic,PLCB3
+FBgn0262738,Traffic,PLCB2
+FBgn0001087,Traffic,AP3D1
+FBgn0259174,Traffic,NEDD4L
+FBgn0259174,Traffic,NEDD4
+FBgn0259174,Traffic,ITCH
+FBgn0259174,Traffic,WWP2
+FBgn0259174,Traffic,WWP1
+FBgn0259174,Traffic,SMURF2
+FBgn0259174,Traffic,SMURF1
+FBgn0263289,Traffic,LRRC1
+FBgn0263289,Traffic,SCRIB
+FBgn0039955,Traffic,ANKFY1
+FBgn0003392,Traffic,DNM1
+FBgn0003392,Traffic,DNM2
+FBgn0003392,Traffic,DNM3
+FBgn0003392,Traffic,DNM1P34
+FBgn0003392,Traffic,DNM1L
+FBgn0261064,Traffic,RBSN
+FBgn0034708,Traffic,VPS35
+FBgn0085443,Traffic,RIN2
+FBgn0085443,Traffic,RIN3
+FBgn0085443,Traffic,RIN1
+FBgn0085443,Traffic,RINL
+FBgn0024273,Traffic,WAS
+FBgn0024273,Traffic,WASL
+FBgn0023508,Traffic,INPP5B
+FBgn0023508,Traffic,OCRL
+FBgn0023508,Traffic,INPPL1
+FBgn0023508,Traffic,INPP5D
+FBgn0053094,Traffic,PACSIN2
+FBgn0053094,Traffic,PACSIN1
+FBgn0053094,Traffic,PACSIN3
+FBgn0053094,Traffic,ARFGAP3
+FBgn0003210,Traffic,AP3B1
+FBgn0003210,Traffic,AP3B2
+FBgn0262614,Traffic,TJP2
+FBgn0262614,Traffic,TJP1
+FBgn0262614,Traffic,TJP3
+FBgn0015790,Traffic,RAB11A
+FBgn0015790,Traffic,RAB11B
+FBgn0024811,Traffic,CRK
+FBgn0024811,Traffic,CRKL
+FBgn0015795,Traffic,RAB7A
+FBgn0015795,Traffic,RAB9A
+FBgn0015795,Traffic,RAB9B
+FBgn0002973,Traffic,NUMBL
+FBgn0002973,Traffic,NUMB
+FBgn0010348,Traffic,ARF1
+FBgn0010348,Traffic,ARF3
+FBgn0010348,Traffic,ARL17B
+FBgn0010348,Traffic,ARF4
+FBgn0010348,Traffic,ARF5
+FBgn0010348,Traffic,ARL17A
+FBgn0010348,Traffic,MIR3620
+FBgn0014010,Traffic,RAB5B
+FBgn0014010,Traffic,RAB5C
+FBgn0014010,Traffic,RAB5A
+FBgn0014010,Traffic,RAB22A
+FBgn0014010,Traffic,RAB17
+FBgn0014010,Traffic,RAB31
+FBgn0038659,Traffic,SH3GL3
+FBgn0038659,Traffic,SH3GL1
+FBgn0038659,Traffic,SH3GL2
+FBgn0015754,Traffic,PAFAH1B1
+FBgn0043012,Traffic,AP2S1
+FBgn0263351,Traffic,AP2M1
+FBgn0263351,Traffic,AP1M2
+FBgn0263351,Traffic,AP1M1
+FBgn0000257,Traffic,VPS33A
+FBgn0004435,Traffic,GNAQ
+FBgn0004435,Traffic,GNA11
+FBgn0004435,Traffic,GNA14
+FBgn0004435,Traffic,GNA15
+FBgn0004435,Traffic,GNAT2
+FBgn0004435,Traffic,GNAZ
+FBgn0004435,Traffic,GNAT3
+FBgn0031866,Traffic,NLGN4X
+FBgn0031866,Traffic,NLGN1
+FBgn0031866,Traffic,NLGN3
+FBgn0031866,Traffic,NLGN4Y
+FBgn0031866,Traffic,NLGN2
+FBgn0243511,Traffic,NAA25
+FBgn0264855,Traffic,AP2A2
+FBgn0264855,Traffic,AP2A1
+FBgn0262527,Traffic,KANSL1L
+FBgn0262527,Traffic,KANSL1
+FBgn0021825,Traffic,DCTN2
+FBgn0010303,Traffic,MAP2K7
+FBgn0004242,Traffic,SYT1
+FBgn0004242,Traffic,SYT2
+FBgn0004242,Traffic,SYT5
+FBgn0004242,Traffic,SYT8
+FBgn0020224,Traffic,CBL
+FBgn0020224,Traffic,CBLB
+FBgn0020224,Traffic,CBLC
+FBgn0000382,Traffic,PTPN11
+FBgn0000382,Traffic,PTPN6
+FBgn0000414,Traffic,DAB1
+FBgn0000414,Traffic,DAB2
+FBgn0034691,Traffic,SYNJ1
+FBgn0034691,Traffic,SYNJ2
+FBgn0027561,Traffic,DENND1B
+FBgn0027561,Traffic,DENND1C
+FBgn0027561,Traffic,DENND1A
+FBgn0025865,Traffic,CTTN
+FBgn0025865,Traffic,HCLS1
+FBgn0260442,Traffic,TLN2
+FBgn0260442,Traffic,TLN1
+FBgn0260442,Traffic,MESDC1
+FBgn0260442,Traffic,MIR6852
+FBgn0004167,Traffic,SPTBN5
+FBgn0004167,Traffic,ACTN1
+FBgn0004167,Traffic,ACTN2
+FBgn0004167,Traffic,SPTBN2
+FBgn0004167,Traffic,SPTA1
+FBgn0004167,Traffic,SPTBN1
+FBgn0004167,Traffic,SPTBN4
+FBgn0004167,Traffic,SPTAN1
+FBgn0024329,Traffic,MAP3K4
+FBgn0016693,Traffic,EHD1
+FBgn0016693,Traffic,EHD3
+FBgn0016693,Traffic,EHD2
+FBgn0016693,Traffic,EHD4
+FBgn0037265,Traffic,SPG20
+FBgn0005632,Traffic,USP9X
+FBgn0005632,Traffic,USP9Y
+FBgn0005632,Traffic,USP24
+FBgn0035704,Traffic,VPS8
+FBgn0024814,Traffic,CLTA
+FBgn0024814,Traffic,CLTB
+FBgn0013750,Traffic,ARF6
+FBgn0015477,Traffic,DNAJC13
+FBgn0013749,Traffic,ARF4
+FBgn0013749,Traffic,ARF5
+FBgn0013749,Traffic,ARF1
+FBgn0013749,Traffic,ARF3
+FBgn0261049,Traffic,VPS45
+FBgn0003969,Traffic,RASA1
+FBgn0243516,Traffic,WIPF1
+FBgn0243516,Traffic,WIPF2
+FBgn0041342,Traffic,PCYT1A
+FBgn0041342,Traffic,PCYT1B
+FBgn0033901,Traffic,POFUT1
+FBgn0033901,Traffic,MIR1825
+FBgn0001202,Traffic,HOOK3
+FBgn0001202,Traffic,HOOK1
+FBgn0001202,Traffic,HOOK2
+FBgn0038816,Traffic,LRRK1
+FBgn0038816,Traffic,LRRK2
+FBgn0015721,Traffic,TULP3
+FBgn0015721,Traffic,TUB
+FBgn0015721,Traffic,TULP1
+FBgn0015721,Traffic,TULP2
+FBgn0264325,Traffic,BECN1
+FBgn0264325,Traffic,BECN2
+FBgn0004784,Traffic,PRKCG
+FBgn0004784,Traffic,PRKCB
+FBgn0004784,Traffic,PRKCA
+FBgn0038975,Traffic,NRXN1
+FBgn0038975,Traffic,NRXN3
+FBgn0038975,Traffic,NRXN2
+FBgn0015777,Traffic,ATP1B1
+FBgn0015777,Traffic,ATP1B4
+FBgn0015777,Traffic,ATP1B2
+FBgn0015777,Traffic,ATP1B3
+FBgn0015777,Traffic,ATP4B
+FBgn0015222,Traffic,FTH1
+FBgn0015222,Traffic,FTHL17
+FBgn0015222,Traffic,FTMT
+FBgn0002921,Traffic,ATP1A3
+FBgn0002921,Traffic,ATP1A1
+FBgn0002921,Traffic,ATP1A2
+FBgn0002921,Traffic,ATP1A4
+FBgn0002921,Traffic,ATP12A
+FBgn0002921,Traffic,ATP4A
+FBgn0015221,Traffic,FTMT
+FBgn0086779,Traffic,CYTH1
+FBgn0086779,Traffic,CYTH3
+FBgn0086779,Traffic,CYTH2
+FBgn0086779,Traffic,CYTH4
+FBgn0037098,Traffic,WNK1
+FBgn0037098,Traffic,WNK3
+FBgn0037098,Traffic,WNK2
+FBgn0037098,Traffic,WNK4
+FBgn0020618,Behavior,RACK1
+FBgn0015221,Behavior,FTMT
+FBgn0264492,Behavior,CSNK2A1
+FBgn0264492,Behavior,CSNK2A2
+FBgn0264492,Behavior,CSNK2A3
+FBgn0250850,Behavior,GEMIN5
+FBgn0036641,Behavior,SMN2
+FBgn0036641,Behavior,SMN1
+FBgn0261617,Behavior,EP300
+FBgn0261617,Behavior,CREBBP
+FBgn0261617,Behavior,MIR1281
+FBgn0261403,Behavior,OGT
+FBgn0038693,Behavior,UNC79
+FBgn0005558,Behavior,PAX6
+FBgn0005558,Behavior,PAX4
+FBgn0005558,Behavior,DUX4L5
+FBgn0005558,Behavior,DUX4L7
+FBgn0005558,Behavior,DUX4L6
+FBgn0005558,Behavior,PAX7
+FBgn0005558,Behavior,PAX3
+FBgn0004102,Behavior,OTX1
+FBgn0004102,Behavior,OTX2
+FBgn0004102,Behavior,CRX
+FBgn0004102,Behavior,ARGFX
+FBgn0038197,Behavior,FOXO4
+FBgn0038197,Behavior,FOXO1
+FBgn0038197,Behavior,FOXO3
+FBgn0038197,Behavior,FOXO6
+FBgn0014396,Behavior,TIMELESS
+FBgn0025680,Behavior,CRY2
+FBgn0025680,Behavior,CRY1
+FBgn0001297,Behavior,FOSL2
+FBgn0001297,Behavior,FOSL1
+FBgn0001297,Behavior,FOS
+FBgn0001297,Behavior,FOSB
+FBgn0001297,Behavior,JDP2
+FBgn0001297,Behavior,ATF3
+FBgn0001297,Behavior,BATF
+FBgn0001297,Behavior,BATF2
+FBgn0001297,Behavior,BATF3
+FBgn0001297,Behavior,ATF7
+FBgn0001297,Behavior,CREB5
+FBgn0001297,Behavior,ATF2
+FBgn0267002,Behavior,KIF1B
+FBgn0267002,Behavior,KIF1A
+FBgn0267002,Behavior,KIF1C
+FBgn0267002,Behavior,KIF13B
+FBgn0267002,Behavior,KIF13A
+FBgn0034246,Behavior,DICER1
+FBgn0026083,Behavior,NA
+FBgn0010051,Behavior,ITPR1
+FBgn0010051,Behavior,ITPR2
+FBgn0010051,Behavior,ITPR3
+FBgn0035802,Behavior,PLEKHG4
+FBgn0035802,Behavior,PLEKHG4B
+FBgn0035802,Behavior,ARHGEF40
+FBgn0035802,Behavior,KIAA1755
+FBgn0000721,Behavior,PRKG1
+FBgn0000721,Behavior,PRKG2
+FBgn0000259,Behavior,CSNK2B
+FBgn0005536,Behavior,PPP1R12B
+FBgn0005536,Behavior,PPP1R12A
+FBgn0005536,Behavior,PPP1R12C
+FBgn0005536,Behavior,PPP1R27
+FBgn0039536,Behavior,UNC80
+FBgn0015544,Behavior,RPAP3
+FBgn0261268,Behavior,CUL3
+FBgn0261268,Behavior,CUL4A
+FBgn0261268,Behavior,CUL4B
+FBgn0031652,Behavior,FBXL15
+FBgn0038476,Behavior,NA
+FBgn0015379,Behavior,PIN1
+FBgn0016076,Behavior,NFIL3
+FBgn0031604,Behavior,ELP3
+FBgn0004647,Signalling,NOTCH1
+FBgn0004647,Signalling,NOTCH2
+FBgn0004647,Signalling,NOTCH3
+FBgn0004647,Signalling,NOTCH4
+FBgn0003371,Signalling,GSK3B
+FBgn0003371,Signalling,GSK3A
+FBgn0000711,Signalling,PPP1CB
+FBgn0000711,Signalling,PPP1CA
+FBgn0000711,Signalling,PPP1CC
+FBgn0010333,Signalling,RAC1
+FBgn0010333,Signalling,RAC2
+FBgn0010333,Signalling,RAC3
+FBgn0010333,Signalling,RHOG
+FBgn0010333,Signalling,CDC42
+FBgn0010333,Signalling,RHOJ
+FBgn0014011,Signalling,RAC1
+FBgn0014011,Signalling,RAC2
+FBgn0014011,Signalling,RAC3
+FBgn0014011,Signalling,RHOG
+FBgn0014011,Signalling,CDC42
+FBgn0014011,Signalling,RHOJ
+FBgn0267698,Signalling,PAK1
+FBgn0267698,Signalling,PAK3
+FBgn0267698,Signalling,PAK2
+FBgn0010341,Signalling,CDC42
+FBgn0010341,Signalling,RHOJ
+FBgn0010341,Signalling,RHOQ
+FBgn0010341,Signalling,RHOG
+FBgn0010341,Signalling,RAC1
+FBgn0010341,Signalling,RAC3
+FBgn0010341,Signalling,RAC2
+FBgn0000229,Signalling,MAPK8
+FBgn0000229,Signalling,MAPK10
+FBgn0000229,Signalling,MAPK9
+FBgn0040281,Signalling,MAPK8IP1
+FBgn0040281,Signalling,MAPK8IP2
+FBgn0010303,Signalling,MAP2K7
+FBgn0262733,Signalling,SRC
+FBgn0262733,Signalling,FYN
+FBgn0262733,Signalling,FGR
+FBgn0262733,Signalling,FRK
+FBgn0262733,Signalling,YES1
+FBgn0262733,Signalling,LCK
+FBgn0262733,Signalling,HCK
+FBgn0262733,Signalling,LYN
+FBgn0262733,Signalling,BLK
+FBgn0262733,Signalling,SLA
+FBgn0262733,Signalling,SLA2
+FBgn0262733,Signalling,PTK6
+FBgn0262733,Signalling,TYK2
+FBgn0262733,Signalling,JAK1
+FBgn0262733,Signalling,JAK2
+FBgn0262733,Signalling,JAK3
+FBgn0262733,Signalling,BMX
+FBgn0262733,Signalling,BTK
+FBgn0262733,Signalling,TEC
+FBgn0262733,Signalling,TXK
+FBgn0262733,Signalling,ABL1
+FBgn0262733,Signalling,ABL2
+FBgn0262733,Signalling,SRMS
+FBgn0262733,Signalling,ITK
+FBgn0004638,Signalling,GRB2
+FBgn0004638,Signalling,GRAP
+FBgn0004638,Signalling,GRAP2
+FBgn0004638,Signalling,GRAPL
+FBgn0025637,Signalling,SKP1
+FBgn0266465,Signalling,STK26
+FBgn0266465,Signalling,STK24
+FBgn0266465,Signalling,STK25
+FBgn0010269,Signalling,MAP2K1
+FBgn0010269,Signalling,MAP2K2
+FBgn0024329,Signalling,MAP3K4
+FBgn0259212,Signalling,AFDN
+FBgn0030018,Signalling,MAP3K10
+FBgn0030018,Signalling,MAP3K11
+FBgn0030018,Signalling,MAP3K9
+FBgn0030018,Signalling,MAP3K21
+FBgn0020249,Signalling,LIMS1
+FBgn0020249,Signalling,LIMS2
+FBgn0020249,Signalling,LIMS3
+FBgn0020249,Signalling,LIMS4
+FBgn0003502,Signalling,TEC
+FBgn0003502,Signalling,ITK
+FBgn0003502,Signalling,TXK
+FBgn0003502,Signalling,BMX
+FBgn0003502,Signalling,BTK
+FBgn0003502,Signalling,LCK
+FBgn0003502,Signalling,FRK
+FBgn0003502,Signalling,HCK
+FBgn0003502,Signalling,LYN
+FBgn0003502,Signalling,SRC
+FBgn0003502,Signalling,BLK
+FBgn0003502,Signalling,ABL1
+FBgn0003502,Signalling,ABL2
+FBgn0003502,Signalling,FYN
+FBgn0003502,Signalling,FGR
+FBgn0003502,Signalling,SRMS
+FBgn0011570,Signalling,CAPZB
+FBgn0003079,Signalling,BRAF
+FBgn0003079,Signalling,ARAF
+FBgn0003079,Signalling,RAF1
+FBgn0004636,Signalling,RAP1A
+FBgn0004636,Signalling,RAP1B
+FBgn0004636,Signalling,RRAS2
+FBgn0004636,Signalling,RRAS
+FBgn0004636,Signalling,KRAS
+FBgn0004636,Signalling,HRAS
+FBgn0004636,Signalling,RAP2B
+FBgn0004636,Signalling,RAP2A
+FBgn0004636,Signalling,RAP2C
+FBgn0032006,Signalling,FLT1
+FBgn0032006,Signalling,KDR
+FBgn0032006,Signalling,FLT4
+FBgn0032006,Signalling,PDGFRA
+FBgn0032006,Signalling,PDGFRB
+FBgn0032006,Signalling,CSF1R
+FBgn0032006,Signalling,FLT3
+FBgn0032006,Signalling,KIT
+FBgn0032006,Signalling,RET
+FBgn0086361,Signalling,PPM1A
+FBgn0086361,Signalling,PPM1B
+FBgn0086361,Signalling,PPM1N
+FBgn0010909,Signalling,MINK1
+FBgn0010909,Signalling,MAP4K4
+FBgn0010909,Signalling,TNIK
+FBgn0010909,Signalling,NRK
+FBgn0010909,Signalling,MYO3B
+FBgn0032409,Signalling,ELMO1
+FBgn0032409,Signalling,ELMO3
+FBgn0032409,Signalling,ELMO2
+FBgn0003256,Signalling,MAPK1
+FBgn0003256,Signalling,MAPK3
+FBgn0003256,Signalling,MAPK7
+FBgn0003256,Signalling,MAPK15
+FBgn0003256,Signalling,MAPK11
+FBgn0003256,Signalling,MAPK13
+FBgn0003256,Signalling,MAPK14
+FBgn0003256,Signalling,MAPK12
+FBgn0264922,Signalling,SUMO3
+FBgn0264922,Signalling,SUMO2
+FBgn0264922,Signalling,SUMO4
+FBgn0264922,Signalling,SUMO1
+FBgn0264922,Signalling,UBE2G2
+FBgn0003731,Signalling,ERBB4
+FBgn0003731,Signalling,EGFR
+FBgn0003731,Signalling,ERBB2
+FBgn0003731,Signalling,ERBB3
+FBgn0024811,Signalling,CRK
+FBgn0024811,Signalling,CRKL
+FBgn0264493,Signalling,SPOP
+FBgn0264493,Signalling,SPOPL
+FBgn0243512,Signalling,DUSP10
+FBgn0243512,Signalling,DUSP8
+FBgn0243512,Signalling,DUSP16
+FBgn0243512,Signalling,SSH3
+FBgn0243512,Signalling,SSH2
+FBgn0243512,Signalling,DUSP4
+FBgn0243512,Signalling,DUSP1
+FBgn0243512,Signalling,DUSP6
+FBgn0243512,Signalling,DUSP18
+FBgn0243512,Signalling,DUSP7
+FBgn0243512,Signalling,DUSP2
+FBgn0243512,Signalling,DUSP27
+FBgn0243512,Signalling,SSH1
+FBgn0243512,Signalling,STYX
+FBgn0243512,Signalling,DUSP5
+FBgn0243512,Signalling,DUSP3
+FBgn0243512,Signalling,DUSP19
+FBgn0243512,Signalling,DUPD1
+FBgn0243512,Signalling,DUSP13
+FBgn0001291,Signalling,JUN
+FBgn0001291,Signalling,JUND
+FBgn0001291,Signalling,JUNB
+FBgn0024846,Signalling,MAPK14
+FBgn0024846,Signalling,MAPK11
+FBgn0024846,Signalling,MAPK13
+FBgn0024846,Signalling,MAPK12
+FBgn0024846,Signalling,MAPK15
+FBgn0024846,Signalling,MAPK7
+FBgn0024846,Signalling,MAPK1
+FBgn0024846,Signalling,MAPK3
+FBgn0013987,Signalling,MAPKAPK3
+FBgn0013987,Signalling,MAPKAPK2
+FBgn0013987,Signalling,MAPKAPK5
+FBgn0267487,Signalling,PTPN1
+FBgn0267487,Signalling,PTPN2
+FBgn0014388,Signalling,SPRY2
+FBgn0014388,Signalling,SPRY4
+FBgn0014388,Signalling,SPRY3
+FBgn0014388,Signalling,SPRY1
+FBgn0036896,Signalling,MAP3K13
+FBgn0036896,Signalling,MAP3K12
+FBgn0261524,Signalling,MAP2K6
+FBgn0261524,Signalling,MAP2K3
+FBgn0261524,Signalling,MAP2K4
+FBgn0034577,Signalling,CAPZA1
+FBgn0034577,Signalling,CAPZA2
+FBgn0034577,Signalling,CAPZA3
+FBgn0037327,Signalling,EIF2AK3
+FBgn0037327,Signalling,EIF2AK2
+FBgn0033160,Signalling,DHX15
+FBgn0033160,Signalling,DHX16
+FBgn0033160,Signalling,DHX38
+FBgn0033160,Signalling,DQX1
+FBgn0033160,Signalling,DHX32
+FBgn0033160,Signalling,DHX8
+FBgn0011829,Signalling,RET
+FBgn0011829,Signalling,FGFR4
+FBgn0011829,Signalling,FGFR1
+FBgn0011829,Signalling,FGFR3
+FBgn0011829,Signalling,FGFR2
+FBgn0015513,Signalling,DOCK1
+FBgn0015513,Signalling,DOCK2
+FBgn0015513,Signalling,DOCK5
+FBgn0015513,Signalling,DOCK3
+FBgn0015513,Signalling,DOCK4
+FBgn0003416,Signalling,PLCG1
+FBgn0003416,Signalling,PLCG2
+FBgn0028546,Signalling,RSU1
+FBgn0039532,Signalling,RHOG
+FBgn0039532,Signalling,RAC1
+FBgn0039532,Signalling,RAC3
+FBgn0039532,Signalling,RAC2
+FBgn0039532,Signalling,RHOH
+FBgn0039532,Signalling,CDC42
+FBgn0039532,Signalling,RHOJ
+FBgn0025743,Signalling,PAK4
+FBgn0025743,Signalling,PAK5
+FBgn0025743,Signalling,PAK6
+FBgn0024326,Signalling,MAP2K4
+FBgn0024326,Signalling,MAP2K6
+FBgn0024326,Signalling,MAP2K3
+FBgn0044323,Signalling,STRN3
+FBgn0044323,Signalling,STRN
+FBgn0044323,Signalling,STRN4
+FBgn0020224,Signalling,CBL
+FBgn0020224,Signalling,CBLB
+FBgn0020224,Signalling,CBLC
+FBgn0003139,Signalling,PPP6C
+FBgn0003139,Signalling,PPP2CA
+FBgn0003139,Signalling,PPP2CB
+FBgn0039914,Signalling,TGFB3
+FBgn0039914,Signalling,LEFTY1
+FBgn0039914,Signalling,BMP10
+FBgn0039914,Signalling,GDF1
+FBgn0039914,Signalling,GDF15
+FBgn0039914,Signalling,TGFB2
+FBgn0039914,Signalling,NODAL
+FBgn0039914,Signalling,BMP2
+FBgn0039914,Signalling,GDF2
+FBgn0039914,Signalling,GDF3
+FBgn0039914,Signalling,GDF9
+FBgn0039914,Signalling,TGFB1
+FBgn0039914,Signalling,LEFTY2
+FBgn0039914,Signalling,GDF10
+FBgn0039914,Signalling,INHA
+FBgn0039914,Signalling,BMP15
+FBgn0039914,Signalling,BMP3
+FBgn0039914,Signalling,BMP4
+FBgn0015402,Signalling,KSR1
+FBgn0015402,Signalling,KSR2
+FBgn0040206,Signalling,ARRB1
+FBgn0040206,Signalling,ARRB2
+FBgn0040206,Signalling,SAG
+FBgn0040206,Signalling,ARR3
+FBgn0003205,Signalling,KRAS
+FBgn0003205,Signalling,HRAS
+FBgn0003205,Signalling,NRAS
+FBgn0003205,Signalling,ERAS
+FBgn0003205,Signalling,RRAS2
+FBgn0003205,Signalling,RRAS
+FBgn0003205,Signalling,RAP1A
+FBgn0003205,Signalling,RAP1B
+FBgn0003205,Signalling,MRAS
+FBgn0003205,Signalling,RALB
+FBgn0003205,Signalling,RIT2
+FBgn0003205,Signalling,RIT1
+FBgn0003205,Signalling,RALA
+FBgn0011573,Signalling,CDC37
+FBgn0011573,Signalling,CDC37L1
+FBgn0011573,Signalling,MIR1181
+FBgn0035688,Signalling,PPP6R3
+FBgn0035688,Signalling,PPP6R2
+FBgn0035688,Signalling,PPP6R1
+FBgn0264324,Signalling,DOCK3
+FBgn0264324,Signalling,DOCK4
+FBgn0264324,Signalling,DOCK1
+FBgn0264324,Signalling,DOCK5
+FBgn0264324,Signalling,DOCK2
+FBgn0026323,Signalling,MAP3K7
+FBgn0026323,Signalling,RIPK1
+FBgn0264959,Signalling,FRK
+FBgn0264959,Signalling,FYN
+FBgn0264959,Signalling,YES1
+FBgn0264959,Signalling,SRC
+FBgn0264959,Signalling,FGR
+FBgn0264959,Signalling,PTK6
+FBgn0264959,Signalling,TYK2
+FBgn0264959,Signalling,JAK1
+FBgn0264959,Signalling,JAK2
+FBgn0264959,Signalling,JAK3
+FBgn0264959,Signalling,BMX
+FBgn0264959,Signalling,LCK
+FBgn0264959,Signalling,BTK
+FBgn0264959,Signalling,TEC
+FBgn0264959,Signalling,HCK
+FBgn0264959,Signalling,LYN
+FBgn0264959,Signalling,TXK
+FBgn0264959,Signalling,BLK
+FBgn0264959,Signalling,ABL2
+FBgn0264959,Signalling,ABL1
+FBgn0264959,Signalling,SRMS
+FBgn0264959,Signalling,ITK
+FBgn0040068,Signalling,VAV1
+FBgn0040068,Signalling,VAV3
+FBgn0040068,Signalling,VAV2
+FBgn0034894,Signalling,TNFAIP8
+FBgn0034894,Signalling,TNFAIP8L2
+FBgn0034894,Signalling,TNFAIP8L1
+FBgn0034894,Signalling,TNFAIP8L3
+FBgn0005672,Signalling,TRADD
+FBgn0028717,Signalling,SH2B2
+FBgn0028717,Signalling,SH2B1
+FBgn0028717,Signalling,SH2B3
+FBgn0015765,Signalling,MAPK14
+FBgn0015765,Signalling,MAPK11
+FBgn0015765,Signalling,MAPK13
+FBgn0015765,Signalling,MAPK12
+FBgn0015765,Signalling,MAPK15
+FBgn0015765,Signalling,MAPK7
+FBgn0015765,Signalling,MAPK1
+FBgn0015765,Signalling,MAPK3
+FBgn0016641,Signalling,PTPN5
+FBgn0016641,Signalling,PTPRR
+FBgn0016641,Signalling,PTPN7
+FBgn0004449,Synaptic transmission,TENM2
+FBgn0004449,Synaptic transmission,TENM1
+FBgn0004449,Synaptic transmission,TENM4
+FBgn0004449,Synaptic transmission,TENM3
+FBgn0037007,Synaptic transmission,BNIP3
+FBgn0053113,Synaptic transmission,RTN4
+FBgn0053113,Synaptic transmission,RTN1
+FBgn0053113,Synaptic transmission,RTN3
+FBgn0053113,Synaptic transmission,RTN2
+FBgn0259685,Synaptic transmission,CRB1
+FBgn0259685,Synaptic transmission,CRB2
+FBgn0259685,Synaptic transmission,EYS
+FBgn0000546,Synaptic transmission,NR1H3
+FBgn0000546,Synaptic transmission,NR1H2
+FBgn0000546,Synaptic transmission,NR1H4
+FBgn0001168,Synaptic transmission,HES4
+FBgn0001168,Synaptic transmission,HES1
+FBgn0001168,Synaptic transmission,HES2
+FBgn0001168,Synaptic transmission,BHLHE41
+FBgn0001168,Synaptic transmission,HES6
+FBgn0001168,Synaptic transmission,BHLHE40
+FBgn0001168,Synaptic transmission,HEYL
+FBgn0267351,Synaptic transmission,TOPORS
+FBgn0263456,Synaptic transmission,FCHSD2
+FBgn0263456,Synaptic transmission,FCHSD1
+FBgn0000229,Synaptic transmission,MAPK8
+FBgn0000229,Synaptic transmission,MAPK10
+FBgn0000229,Synaptic transmission,MAPK9
+FBgn0033483,Synaptic transmission,EDA
+FBgn0033483,Synaptic transmission,TNFSF13
+FBgn0033483,Synaptic transmission,TNFSF12-TNFSF13
+FBgn0033483,Synaptic transmission,TNFSF13B
+FBgn0000405,Synaptic transmission,CCNB1
+FBgn0000405,Synaptic transmission,CCNB2
+FBgn0000405,Synaptic transmission,CCNB3
+FBgn0266599,Synaptic transmission,HSPA8
+FBgn0266599,Synaptic transmission,HSPA2
+FBgn0266599,Synaptic transmission,HSPA1B
+FBgn0266599,Synaptic transmission,HSPA6
+FBgn0266599,Synaptic transmission,HSPA1A
+FBgn0266599,Synaptic transmission,HSPA1L
+FBgn0266599,Synaptic transmission,HSPA5
+FBgn0000482,Synaptic transmission,VPS18
+FBgn0250788,Synaptic transmission,SPTBN1
+FBgn0250788,Synaptic transmission,SPTBN2
+FBgn0250788,Synaptic transmission,SPTB
+FBgn0250788,Synaptic transmission,SPTBN4
+FBgn0250788,Synaptic transmission,SPTA1
+FBgn0250788,Synaptic transmission,SPTBN5
+FBgn0250788,Synaptic transmission,SPTAN1
+FBgn0035533,Synaptic transmission,TRIP10
+FBgn0035533,Synaptic transmission,FNBP1
+FBgn0035533,Synaptic transmission,FNBP1L
+FBgn0250791,Synaptic transmission,NAPA
+FBgn0250791,Synaptic transmission,NAPB
+FBgn0004167,Synaptic transmission,SPTBN5
+FBgn0004167,Synaptic transmission,ACTN1
+FBgn0004167,Synaptic transmission,ACTN2
+FBgn0004167,Synaptic transmission,SPTBN2
+FBgn0004167,Synaptic transmission,SPTA1
+FBgn0004167,Synaptic transmission,SPTBN1
+FBgn0004167,Synaptic transmission,SPTBN4
+FBgn0004167,Synaptic transmission,SPTAN1
+FBgn0086372,Synaptic transmission,PICALM
+FBgn0086372,Synaptic transmission,SNAP91
+FBgn0266670,Synaptic transmission,EXOC2
+FBgn0031106,Synaptic transmission,STX16
+FBgn0031106,Synaptic transmission,STX16-NPEPL1
+FBgn0266186,Synaptic transmission,VAMP7
+FBgn0013343,Synaptic transmission,STX1A
+FBgn0013343,Synaptic transmission,STX1B
+FBgn0013343,Synaptic transmission,STX2
+FBgn0013343,Synaptic transmission,STX3
+FBgn0013343,Synaptic transmission,STX4
+FBgn0013343,Synaptic transmission,STX11
+FBgn0013343,Synaptic transmission,STX19
+FBgn0034913,Synaptic transmission,SNAP29
+FBgn0001087,Synaptic transmission,AP3D1
+FBgn0003392,Synaptic transmission,DNM1
+FBgn0003392,Synaptic transmission,DNM2
+FBgn0003392,Synaptic transmission,DNM3
+FBgn0003392,Synaptic transmission,DNM1P34
+FBgn0003392,Synaptic transmission,DNM1L
+FBgn0261064,Synaptic transmission,RBSN
+FBgn0024273,Synaptic transmission,WAS
+FBgn0024273,Synaptic transmission,WASL
+FBgn0033692,Synaptic transmission,WASHC1
+FBgn0033692,Synaptic transmission,WASH3P
+FBgn0033692,Synaptic transmission,LOC102723897
+FBgn0033692,Synaptic transmission,WASH6P
+FBgn0033692,Synaptic transmission,WASH2P
+FBgn0033460,Synaptic transmission,SEC24A
+FBgn0033460,Synaptic transmission,SEC24B
+FBgn0002525,Synaptic transmission,LMNA
+FBgn0002525,Synaptic transmission,LMNB1
+FBgn0002525,Synaptic transmission,LMNB2
+FBgn0002525,Synaptic transmission,LMNTD1
+FBgn0002525,Synaptic transmission,MIR7108
+FBgn0000346,Synaptic transmission,NSF
+FBgn0266720,Synaptic transmission,SNAP25
+FBgn0266720,Synaptic transmission,SNAP23
+FBgn0015790,Synaptic transmission,RAB11A
+FBgn0015790,Synaptic transmission,RAB11B
+FBgn0015795,Synaptic transmission,RAB7A
+FBgn0015795,Synaptic transmission,RAB9A
+FBgn0015795,Synaptic transmission,RAB9B
+FBgn0039213,Synaptic transmission,ATL2
+FBgn0039213,Synaptic transmission,ATL1
+FBgn0039213,Synaptic transmission,ATL3
+FBgn0039213,Synaptic transmission,RNF112
+FBgn0036643,Synaptic transmission,STX8
+FBgn0260857,Synaptic transmission,BET1
+FBgn0260857,Synaptic transmission,BET1L
+FBgn0044871,Synaptic transmission,GOSR1
+FBgn0037383,Synaptic transmission,BNIP1
+FBgn0035540,Synaptic transmission,STX17
+FBgn0035540,Synaptic transmission,STX12
+FBgn0035540,Synaptic transmission,STX7
+FBgn0036341,Synaptic transmission,TSNARE1
+FBgn0036341,Synaptic transmission,STX12
+FBgn0036341,Synaptic transmission,STX7
+FBgn0010348,Synaptic transmission,ARF1
+FBgn0010348,Synaptic transmission,ARF3
+FBgn0010348,Synaptic transmission,ARL17B
+FBgn0010348,Synaptic transmission,ARF4
+FBgn0010348,Synaptic transmission,ARF5
+FBgn0010348,Synaptic transmission,ARL17A
+FBgn0010348,Synaptic transmission,MIR3620
+FBgn0014010,Synaptic transmission,RAB5B
+FBgn0014010,Synaptic transmission,RAB5C
+FBgn0014010,Synaptic transmission,RAB5A
+FBgn0014010,Synaptic transmission,RAB22A
+FBgn0014010,Synaptic transmission,RAB17
+FBgn0014010,Synaptic transmission,RAB31
+FBgn0266672,Synaptic transmission,EXOC4
+FBgn0032005,Synaptic transmission,SNX6
+FBgn0032005,Synaptic transmission,SNX32
+FBgn0032005,Synaptic transmission,SNX5
+FBgn0039335,Synaptic transmission,VPS33B
+FBgn0039335,Synaptic transmission,VPS33A
+FBgn0260862,Synaptic transmission,VTI1A
+FBgn0260862,Synaptic transmission,VTI1B
+FBgn0260856,Synaptic transmission,GOSR2
+FBgn0011288,Synaptic transmission,SNAP25
+FBgn0011288,Synaptic transmission,SNAP23
+FBgn0005586,Synaptic transmission,RAB3C
+FBgn0005586,Synaptic transmission,RAB3A
+FBgn0005586,Synaptic transmission,RAB3B
+FBgn0005586,Synaptic transmission,RAB3D
+FBgn0024980,Synaptic transmission,STX19
+FBgn0024980,Synaptic transmission,STX11
+FBgn0024980,Synaptic transmission,STX1A
+FBgn0024980,Synaptic transmission,STX2
+FBgn0024980,Synaptic transmission,STX4
+FBgn0024980,Synaptic transmission,STX1B
+FBgn0024980,Synaptic transmission,STX3
+FBgn0000257,Synaptic transmission,VPS33A
+FBgn0011708,Synaptic transmission,STX5
+FBgn0013342,Synaptic transmission,VAMP2
+FBgn0013342,Synaptic transmission,VAMP1
+FBgn0013342,Synaptic transmission,VAMP3
+FBgn0013342,Synaptic transmission,VAMP4
+FBgn0013342,Synaptic transmission,VAMP8
+FBgn0013342,Synaptic transmission,VAMP5
+FBgn0031866,Synaptic transmission,NLGN4X
+FBgn0031866,Synaptic transmission,NLGN1
+FBgn0031866,Synaptic transmission,NLGN3
+FBgn0031866,Synaptic transmission,NLGN4Y
+FBgn0031866,Synaptic transmission,NLGN2
+FBgn0250789,Synaptic transmission,SPTAN1
+FBgn0250789,Synaptic transmission,SPTA1
+FBgn0250789,Synaptic transmission,SPTBN2
+FBgn0250789,Synaptic transmission,SPTBN1
+FBgn0250789,Synaptic transmission,SPTBN5
+FBgn0250789,Synaptic transmission,SPTBN4
+FBgn0267001,Synaptic transmission,TENM3
+FBgn0267001,Synaptic transmission,TENM4
+FBgn0267001,Synaptic transmission,TENM1
+FBgn0267001,Synaptic transmission,TENM2
+FBgn0011202,Synaptic transmission,DIAPH2
+FBgn0011202,Synaptic transmission,DIAPH3
+FBgn0011202,Synaptic transmission,DIAPH1
+FBgn0011202,Synaptic transmission,GRID2IP
+FBgn0027579,Synaptic transmission,GPAM
+FBgn0027579,Synaptic transmission,GPAT2
+FBgn0052082,Synaptic transmission,BAIAP2
+FBgn0052082,Synaptic transmission,BAIAP2L1
+FBgn0052082,Synaptic transmission,BAIAP2L2
+FBgn0035088,Synaptic transmission,MAIP1
+FBgn0001316,Synaptic transmission,NA
+FBgn0266671,Synaptic transmission,EXOC3
+FBgn0266671,Synaptic transmission,EXOC3L1
+FBgn0266671,Synaptic transmission,EXOC3L2
+FBgn0266671,Synaptic transmission,EXOC3L4
+FBgn0266671,Synaptic transmission,TNFAIP2
+FBgn0027615,Synaptic transmission,OXA1L
+FBgn0027615,Synaptic transmission,COX18
+FBgn0038947,Synaptic transmission,SAR1B
+FBgn0038947,Synaptic transmission,SAR1A
+FBgn0262126,Synaptic transmission,SEC24C
+FBgn0262126,Synaptic transmission,SEC24D
+FBgn0264751,Synaptic transmission,FAM58A
+FBgn0264751,Synaptic transmission,VTI1B
+FBgn0037050,Synaptic transmission,ICA1L
+FBgn0037050,Synaptic transmission,ICA1
+FBgn0010303,Synaptic transmission,MAP2K7
+FBgn0036476,Synaptic transmission,NA
+FBgn0004643,Synaptic transmission,ZW10
+FBgn0035704,Synaptic transmission,VPS8
+FBgn0037231,Synaptic transmission,CHMP3
+FBgn0037231,Synaptic transmission,RNF103-CHMP3
+FBgn0037231,Synaptic transmission,RNF103
+FBgn0260855,Synaptic transmission,SEC22B
+FBgn0260855,Synaptic transmission,SEC22C
+FBgn0004242,Synaptic transmission,SYT1
+FBgn0004242,Synaptic transmission,SYT2
+FBgn0004242,Synaptic transmission,SYT5
+FBgn0004242,Synaptic transmission,SYT8
+FBgn0035390,Synaptic transmission,PLSCR3
+FBgn0035390,Synaptic transmission,PLSCR1
+FBgn0035390,Synaptic transmission,PLSCR4
+FBgn0035390,Synaptic transmission,PLSCR5
+FBgn0035390,Synaptic transmission,PLSCR2
+FBgn0037084,Synaptic transmission,STX6
+FBgn0037084,Synaptic transmission,STX10
+FBgn0261049,Synaptic transmission,VPS45
+FBgn0028400,Synaptic transmission,SYT4
+FBgn0028400,Synaptic transmission,SYT11
+FBgn0028400,Synaptic transmission,TC2N
+FBgn0038659,Synaptic transmission,SH3GL3
+FBgn0038659,Synaptic transmission,SH3GL1
+FBgn0038659,Synaptic transmission,SH3GL2
+FBgn0024811,Synaptic transmission,CRK
+FBgn0024811,Synaptic transmission,CRKL
+FBgn0038975,Synaptic transmission,NRXN1
+FBgn0038975,Synaptic transmission,NRXN3
+FBgn0038975,Synaptic transmission,NRXN2
+FBgn0267378,Synaptic transmission,GOLPH3
+FBgn0267378,Synaptic transmission,GOLPH3L
+FBgn0031090,Synaptic transmission,RAB35
+FBgn0262518,Synaptic transmission,RAB8A
+FBgn0262518,Synaptic transmission,RAB8B
+FBgn0262518,Synaptic transmission,RAB10
+FBgn0262518,Synaptic transmission,RAB13
+FBgn0039702,Synaptic transmission,VIPAS39
+FBgn0020238,Stress,YWHAE
+FBgn0020238,Stress,YWHAB
+FBgn0020238,Stress,YWHAZ
+FBgn0020238,Stress,YWHAQ
+FBgn0020238,Stress,YWHAH
+FBgn0020238,Stress,SFN
+FBgn0020238,Stress,YWHAG
+FBgn0001226,Stress,HSPB2
+FBgn0001226,Stress,HSPB8
+FBgn0001226,Stress,HSPB1
+FBgn0001226,Stress,HSPB3
+FBgn0001226,Stress,CRYAB
+FBgn0001226,Stress,HSPB7
+FBgn0001226,Stress,HSPB6
+FBgn0001226,Stress,CRYAA
+FBgn0261560,Stress,EIF4EBP2
+FBgn0261560,Stress,EIF4EBP1
+FBgn0261560,Stress,EIF4EBP3
+FBgn0004647,Stress,NOTCH1
+FBgn0004647,Stress,NOTCH2
+FBgn0004647,Stress,NOTCH3
+FBgn0004647,Stress,NOTCH4
+FBgn0002921,Stress,ATP1A3
+FBgn0002921,Stress,ATP1A1
+FBgn0002921,Stress,ATP1A2
+FBgn0002921,Stress,ATP1A4
+FBgn0002921,Stress,ATP12A
+FBgn0002921,Stress,ATP4A
+FBgn0000261,Stress,CAT
+FBgn0033846,Stress,LIN54
+FBgn0033846,Stress,TESMIN
+FBgn0000546,Stress,NR1H3
+FBgn0000546,Stress,NR1H2
+FBgn0000546,Stress,NR1H4
+FBgn0015805,Stress,HDAC1
+FBgn0015805,Stress,HDAC2
+FBgn0015805,Stress,HDAC3
+FBgn0000482,Stress,VPS18
+FBgn0013762,Stress,CDK5
+FBgn0013762,Stress,CDK2
+FBgn0013762,Stress,CDK1
+FBgn0013762,Stress,CDK16
+FBgn0013762,Stress,CDK18
+FBgn0013762,Stress,CDK15
+FBgn0013762,Stress,CDK3
+FBgn0013762,Stress,CDK14
+FBgn0039044,Stress,TP73
+FBgn0039044,Stress,TP63
+FBgn0039044,Stress,TP53
+FBgn0003118,Stress,ETS1
+FBgn0003118,Stress,ETS2
+FBgn0003118,Stress,ETV2
+FBgn0266557,Stress,CHD7
+FBgn0266557,Stress,CHD9
+FBgn0266557,Stress,CHD6
+FBgn0266557,Stress,CHD8
+FBgn0003502,Stress,TEC
+FBgn0003502,Stress,ITK
+FBgn0003502,Stress,TXK
+FBgn0003502,Stress,BMX
+FBgn0003502,Stress,BTK
+FBgn0003502,Stress,LCK
+FBgn0003502,Stress,FRK
+FBgn0003502,Stress,HCK
+FBgn0003502,Stress,LYN
+FBgn0003502,Stress,SRC
+FBgn0003502,Stress,BLK
+FBgn0003502,Stress,ABL1
+FBgn0003502,Stress,ABL2
+FBgn0003502,Stress,FYN
+FBgn0003502,Stress,FGR
+FBgn0003502,Stress,SRMS
+FBgn0005278,Stress,MAT2A
+FBgn0005278,Stress,MAT1A
+FBgn0038197,Stress,FOXO4
+FBgn0038197,Stress,FOXO1
+FBgn0038197,Stress,FOXO3
+FBgn0038197,Stress,FOXO6
+FBgn0003256,Stress,MAPK1
+FBgn0003256,Stress,MAPK3
+FBgn0003256,Stress,MAPK7
+FBgn0003256,Stress,MAPK15
+FBgn0003256,Stress,MAPK11
+FBgn0003256,Stress,MAPK13
+FBgn0003256,Stress,MAPK14
+FBgn0003256,Stress,MAPK12
+FBgn0262866,Stress,RPS6KA3
+FBgn0262866,Stress,RPS6KA2
+FBgn0262866,Stress,RPS6KA1
+FBgn0262866,Stress,RPS6KA6
+FBgn0262866,Stress,RPS6KB1
+FBgn0262866,Stress,RPS6KB2
+FBgn0262866,Stress,AKT1
+FBgn0262866,Stress,AKT2
+FBgn0262866,Stress,SGK2
+FBgn0262866,Stress,RPS6KA5
+FBgn0262866,Stress,AKT3
+FBgn0262866,Stress,SGK1
+FBgn0262866,Stress,RPS6KA4
+FBgn0243512,Stress,DUSP10
+FBgn0243512,Stress,DUSP8
+FBgn0243512,Stress,DUSP16
+FBgn0243512,Stress,SSH3
+FBgn0243512,Stress,SSH2
+FBgn0243512,Stress,DUSP4
+FBgn0243512,Stress,DUSP1
+FBgn0243512,Stress,DUSP6
+FBgn0243512,Stress,DUSP18
+FBgn0243512,Stress,DUSP7
+FBgn0243512,Stress,DUSP2
+FBgn0243512,Stress,DUSP27
+FBgn0243512,Stress,SSH1
+FBgn0243512,Stress,STYX
+FBgn0243512,Stress,DUSP5
+FBgn0243512,Stress,DUSP3
+FBgn0243512,Stress,DUSP19
+FBgn0243512,Stress,DUPD1
+FBgn0243512,Stress,DUSP13
+FBgn0001291,Stress,JUN
+FBgn0001291,Stress,JUND
+FBgn0001291,Stress,JUNB
+FBgn0040309,Stress,PRDX1
+FBgn0040309,Stress,PRDX2
+FBgn0040309,Stress,PRDX3
+FBgn0040309,Stress,PRDX4
+FBgn0003462,Stress,SOD1
+FBgn0003462,Stress,SOD3
+FBgn0020653,Stress,TXNRD2
+FBgn0020653,Stress,GSR
+FBgn0020653,Stress,TXNRD1
+FBgn0020653,Stress,TXNRD3
+FBgn0024846,Stress,MAPK14
+FBgn0024846,Stress,MAPK11
+FBgn0024846,Stress,MAPK13
+FBgn0024846,Stress,MAPK12
+FBgn0024846,Stress,MAPK15
+FBgn0024846,Stress,MAPK7
+FBgn0024846,Stress,MAPK1
+FBgn0024846,Stress,MAPK3
+FBgn0052672,Stress,GABARAP
+FBgn0052672,Stress,GABARAPL1
+FBgn0052672,Stress,GABARAPL2
+FBgn0052672,Stress,GABARAPL3
+FBgn0052672,Stress,MAP1LC3C
+FBgn0021796,Stress,MTOR
+FBgn0005198,Stress,TSC2
+FBgn0026317,Stress,TSC1
+FBgn0001257,Stress,NA
+FBgn0001225,Stress,HSPB1
+FBgn0001225,Stress,CRYAB
+FBgn0001225,Stress,HSPB2
+FBgn0001225,Stress,HSPB8
+FBgn0001225,Stress,CRYAA
+FBgn0001225,Stress,HSPB3
+FBgn0001225,Stress,LOC102724652
+FBgn0001225,Stress,HSPB7
+FBgn0001225,Stress,HSPB6
+FBgn0010531,Stress,CCS
+FBgn0014391,Stress,ATP5E
+FBgn0014391,Stress,ATP5EP2
+FBgn0001223,Stress,HSPB8
+FBgn0001223,Stress,HSPB1
+FBgn0001223,Stress,HSPB2
+FBgn0001223,Stress,HSPB3
+FBgn0001223,Stress,HSPB7
+FBgn0001223,Stress,HSPB6
+FBgn0001223,Stress,CRYAB
+FBgn0001223,Stress,CRYAA
+FBgn0030695,Stress,PGLYRP3
+FBgn0030695,Stress,PGLYRP4
+FBgn0030695,Stress,PGLYRP1
+FBgn0030695,Stress,PGLYRP2
+FBgn0024248,Stress,IRS1
+FBgn0024248,Stress,IRS2
+FBgn0024248,Stress,IRS4
+FBgn0028479,Stress,HADHA
+FBgn0028479,Stress,EHHADH
+FBgn0003360,Stress,SLC25A4
+FBgn0003360,Stress,SLC25A5
+FBgn0003360,Stress,SLC25A6
+FBgn0003360,Stress,SLC25A31
+FBgn0034009,Stress,TBC1D25
+FBgn0001230,Stress,HSPA1A
+FBgn0001230,Stress,HSPA1B
+FBgn0001230,Stress,HSPA1L
+FBgn0001230,Stress,HSPA6
+FBgn0001230,Stress,HSPA8
+FBgn0001230,Stress,HSPA2
+FBgn0001230,Stress,HSPA5
+FBgn0014141,Stress,FLNA
+FBgn0014141,Stress,FLNC
+FBgn0014141,Stress,FLNB
+FBgn0029840,Stress,RPTOR
+FBgn0004507,Stress,PYGM
+FBgn0004507,Stress,PYGL
+FBgn0004507,Stress,PYGB
+FBgn0016120,Stress,ATP5H
+FBgn0001202,Stress,HOOK3
+FBgn0001202,Stress,HOOK1
+FBgn0001202,Stress,HOOK2
+FBgn0027779,Stress,ATP6V1H
+FBgn0000257,Stress,VPS33A
+FBgn0024291,Stress,SIRT1
+FBgn0022764,Stress,SIN3A
+FBgn0022764,Stress,SIN3B
+FBgn0027491,Stress,CDK5R1
+FBgn0027491,Stress,CDK5R2
+FBgn0031820,Stress,DAXX
+FBgn0038167,Stress,STK11
+FBgn0003731,Stress,ERBB4
+FBgn0003731,Stress,EGFR
+FBgn0003731,Stress,ERBB2
+FBgn0003731,Stress,ERBB3
+FBgn0000565,Stress,MSRA
+FBgn0002774,Stress,DHX9
+FBgn0002774,Stress,DHX29
+FBgn0002774,Stress,DHX36
+FBgn0002774,Stress,DHX57
+FBgn0015765,Stress,MAPK14
+FBgn0015765,Stress,MAPK11
+FBgn0015765,Stress,MAPK13
+FBgn0015765,Stress,MAPK12
+FBgn0015765,Stress,MAPK15
+FBgn0015765,Stress,MAPK7
+FBgn0015765,Stress,MAPK1
+FBgn0015765,Stress,MAPK3
+FBgn0040070,Stress,TXN
+FBgn0040070,Stress,TXNDC2
+FBgn0040070,Stress,TXNDC8
+FBgn0034366,Stress,ATG7
+FBgn0036046,Stress,NA
+FBgn0023000,Stress,ADGRF5
+FBgn0023000,Stress,ADGRL2
+FBgn0041605,Synaptic transmission,CPLX1
+FBgn0041605,Synaptic transmission,CPLX2
+FBgn0260003,Synaptic transmission,DMD
+FBgn0260003,Synaptic transmission,UTRN
+FBgn0260003,Synaptic transmission,DRP2
+FBgn0003716,Synaptic transmission,BMPR1B
+FBgn0003716,Synaptic transmission,BMPR1A
+FBgn0003716,Synaptic transmission,TGFBR1
+FBgn0003716,Synaptic transmission,ACVR1
+FBgn0003716,Synaptic transmission,ACVRL1
+FBgn0003716,Synaptic transmission,ACVR1C
+FBgn0003716,Synaptic transmission,ACVR1B
+FBgn0010341,Synaptic transmission,CDC42
+FBgn0010341,Synaptic transmission,RHOJ
+FBgn0010341,Synaptic transmission,RHOQ
+FBgn0010341,Synaptic transmission,RHOG
+FBgn0010341,Synaptic transmission,RAC1
+FBgn0010341,Synaptic transmission,RAC3
+FBgn0010341,Synaptic transmission,RAC2
+FBgn0028734,Synaptic transmission,FXR1
+FBgn0028734,Synaptic transmission,FXR2
+FBgn0028734,Synaptic transmission,FMR1
+FBgn0003429,Synaptic transmission,KCNMA1
+FBgn0003429,Synaptic transmission,KCNU1
+FBgn0036819,Synaptic transmission,DTNBP1
+FBgn0036819,Synaptic transmission,DBNDD2
+FBgn0036819,Synaptic transmission,DBNDD1
+FBgn0266464,Synaptic transmission,NSF
+FBgn0037660,Synaptic transmission,IK
+FBgn0037660,Synaptic transmission,WDR55
+FBgn0037660,Synaptic transmission,MIR3655
+FBgn0032901,Synaptic transmission,TBC1D24
+FBgn0024179,Synaptic transmission,BMPR2
+FBgn0024179,Synaptic transmission,AMHR2
+FBgn0024179,Synaptic transmission,ACVR2A
+FBgn0024179,Synaptic transmission,ACVR2B
+FBgn0024179,Synaptic transmission,TGFBR2
+FBgn0004611,Synaptic transmission,PLCB1
+FBgn0004611,Synaptic transmission,PLCB3
+FBgn0004611,Synaptic transmission,PLCB2
+FBgn0004611,Synaptic transmission,PLCB4
+FBgn0004611,Synaptic transmission,PLCD1
+FBgn0086677,Synaptic transmission,NA
+FBgn0265416,Synaptic transmission,NETO2
+FBgn0265416,Synaptic transmission,NETO1
+FBgn0259243,Synaptic transmission,PRKAR1A
+FBgn0259243,Synaptic transmission,PRKAR1B
+FBgn0259243,Synaptic transmission,PRKAR2B
+FBgn0259243,Synaptic transmission,PRKAR2A
+FBgn0038747,Synaptic transmission,ARHGAP17
+FBgn0038747,Synaptic transmission,ARHGAP44
+FBgn0038747,Synaptic transmission,SH3BP1
+FBgn0038747,Synaptic transmission,PDXP
+FBgn0025790,Synaptic transmission,TARDBP
+FBgn0264087,Synaptic transmission,PXK
+FBgn0030941,Synaptic transmission,TNFRSF4
+FBgn0039212,Synaptic transmission,STX18
+FBgn0050077,Synaptic transmission,BLOC1S1
+FBgn0004868,Synaptic transmission,GDI1
+FBgn0004868,Synaptic transmission,GDI2
+FBgn0000183,Synaptic transmission,BICD2
+FBgn0000183,Synaptic transmission,BICD1
+FBgn0013759,Synaptic transmission,CASK
+FBgn0013759,Synaptic transmission,MPP1
+FBgn0013759,Synaptic transmission,MPP6
+FBgn0013759,Synaptic transmission,MPP7
+FBgn0013759,Synaptic transmission,MPP2
+FBgn0013759,Synaptic transmission,MPP3
+FBgn0013759,Synaptic transmission,MPP5
+FBgn0013759,Synaptic transmission,MPP4
+FBgn0000319,Synaptic transmission,CLTC
+FBgn0000319,Synaptic transmission,CLTCL1
+FBgn0025726,Synaptic transmission,UNC13B
+FBgn0025726,Synaptic transmission,UNC13A
+FBgn0025726,Synaptic transmission,UNC13C
+FBgn0266668,Synaptic transmission,EXOC8
+FBgn0266719,Synaptic transmission,UNC13D
+FBgn0266719,Synaptic transmission,BAIAP3
+FBgn0266673,Synaptic transmission,EXOC5
+FBgn0003660,Synaptic transmission,VAMP2
+FBgn0003660,Synaptic transmission,VAMP1
+FBgn0003660,Synaptic transmission,VAMP3
+FBgn0003660,Synaptic transmission,VAMP4
+FBgn0003660,Synaptic transmission,VAMP8
+FBgn0003660,Synaptic transmission,VAMP5
+FBgn0004574,Synaptic transmission,STXBP1
+FBgn0004574,Synaptic transmission,STXBP2
+FBgn0004574,Synaptic transmission,STXBP3
+FBgn0010014,Synaptic transmission,PPP3R1
+FBgn0010014,Synaptic transmission,PPP3R2
+FBgn0010014,Synaptic transmission,WDR92
+FBgn0028552,Synaptic transmission,NAPG
+FBgn0013749,Synaptic transmission,ARF4
+FBgn0013749,Synaptic transmission,ARF5
+FBgn0013749,Synaptic transmission,ARF1
+FBgn0013749,Synaptic transmission,ARF3
+FBgn0266667,Synaptic transmission,EXOC7
+FBgn0039269,Synaptic transmission,LIN7B
+FBgn0039269,Synaptic transmission,LIN7C
+FBgn0039269,Synaptic transmission,LIN7A
+FBgn0039269,Synaptic transmission,PDZD11
+FBgn0037551,Synaptic transmission,ARL8B
+FBgn0037551,Synaptic transmission,ARL8A
+FBgn0266721,Synaptic transmission,NAPG
+FBgn0266674,Synaptic transmission,EXOC6
+FBgn0266674,Synaptic transmission,EXOC6B
+FBgn0013750,Synaptic transmission,ARF6
+FBgn0015614,Synaptic transmission,PPP3R1
+FBgn0015614,Synaptic transmission,PPP3R2
+FBgn0015614,Synaptic transmission,WDR92
+FBgn0029663,Synaptic transmission,SLC6A18
+FBgn0029663,Synaptic transmission,SLC6A19
+FBgn0029663,Synaptic transmission,SLC6A20
+FBgn0029663,Synaptic transmission,SLC6A15
+FBgn0029663,Synaptic transmission,SLC6A17
+FBgn0029663,Synaptic transmission,SLC6A9
+FBgn0029663,Synaptic transmission,SLC6A5
+FBgn0029663,Synaptic transmission,SLC6A3
+FBgn0029663,Synaptic transmission,SLC6A11
+FBgn0029663,Synaptic transmission,SLC6A8
+FBgn0029663,Synaptic transmission,SLC6A13
+FBgn0029663,Synaptic transmission,SLC6A12
+FBgn0029663,Synaptic transmission,SLC6A6
+FBgn0029663,Synaptic transmission,SLC6A4
+FBgn0029663,Synaptic transmission,SLC6A14
+FBgn0029663,Synaptic transmission,SLC6A1
+FBgn0029663,Synaptic transmission,SLC6A2
+FBgn0029663,Synaptic transmission,SLC6A16
+FBgn0026404,Signalling,CASP4
+FBgn0026404,Signalling,CASP5
+FBgn0026404,Signalling,CASP14
+FBgn0026404,Signalling,CASP2
+FBgn0026404,Signalling,CASP12
+FBgn0026404,Signalling,CASP1
+FBgn0026404,Signalling,CARD18
+FBgn0026404,Signalling,CASP16P
+FBgn0026404,Signalling,CASP8
+FBgn0026404,Signalling,CASP10
+FBgn0026404,Signalling,CASP9
+FBgn0026404,Signalling,CARD17
+FBgn0262559,Signalling,MDH2
+FBgn0038928,Signalling,PIDD1
+FBgn0038928,Signalling,FADD
+FBgn0003997,Signalling,NA
+FBgn0011706,Signalling,TSC1
+FBgn0011706,Signalling,RIN1
+FBgn0037643,Signalling,SUCLA2
+FBgn0037643,Signalling,SUCLG2
+FBgn0028509,Signalling,AGAP1
+FBgn0028509,Signalling,AGAP3
+FBgn0028509,Signalling,AGAP2
+FBgn0028509,Signalling,AGAP4
+FBgn0028509,Signalling,AGAP5
+FBgn0028509,Signalling,AGAP7P
+FBgn0028509,Signalling,AGAP6
+FBgn0028509,Signalling,AGAP9
+FBgn0028509,Signalling,AGAP11
+FBgn0028509,Signalling,AGAP10P
+FBgn0039044,Signalling,TP73
+FBgn0039044,Signalling,TP63
+FBgn0039044,Signalling,TP53
+FBgn0011760,Signalling,DYNLL2
+FBgn0011760,Signalling,DYNLL1
+FBgn0263864,Signalling,APAF1
+FBgn0015946,Signalling,NA
+FBgn0003346,Signalling,RANGAP1
+FBgn0086907,Signalling,CYCS
+FBgn0034970,Signalling,YAP1
+FBgn0034970,Signalling,WWTR1
+FBgn0261456,Signalling,STK3
+FBgn0261456,Signalling,STK4
+FBgn0005198,Signalling,TSC2
+FBgn0026317,Signalling,TSC1
+FBgn0038747,Signalling,ARHGAP17
+FBgn0038747,Signalling,ARHGAP44
+FBgn0038747,Signalling,SH3BP1
+FBgn0038747,Signalling,PDXP
+FBgn0040291,Signalling,RBX1
+FBgn0040291,Signalling,RNF7
+FBgn0019972,Signalling,CASP7
+FBgn0019972,Signalling,CASP3
+FBgn0019972,Signalling,CASP6
+FBgn0019972,Signalling,CASP9
+FBgn0019972,Signalling,CFLAR
+FBgn0019972,Signalling,CASP2
+FBgn0019972,Signalling,CASP8
+FBgn0019972,Signalling,CASP10
+FBgn0033902,Signalling,EIF3M
+FBgn0015803,Signalling,ARHGEF6
+FBgn0015803,Signalling,ARHGEF7
+FBgn0020381,Signalling,CASP9
+FBgn0020381,Signalling,CASP2
+FBgn0020381,Signalling,CASP8
+FBgn0020381,Signalling,CASP10
+FBgn0020381,Signalling,CASP3
+FBgn0020381,Signalling,CFLAR
+FBgn0020381,Signalling,CASP7
+FBgn0261268,Signalling,CUL3
+FBgn0261268,Signalling,CUL4A
+FBgn0261268,Signalling,CUL4B
+FBgn0086657,Signalling,TBK1
+FBgn0086657,Signalling,IKBKE
+FBgn0086657,Signalling,CHUK
+FBgn0086657,Signalling,IKBKB
+FBgn0035879,Signalling,RABGAP1
+FBgn0035879,Signalling,RABGAP1L
+FBgn0038233,Signalling,HTRA2
+FBgn0038233,Signalling,HTRA1
+FBgn0038233,Signalling,HTRA3
+FBgn0038233,Signalling,HTRA4
+FBgn0039158,Signalling,TBC1D7
+FBgn0039158,Signalling,TBC1D7-LOC100130357
+FBgn0002774,Signalling,DHX9
+FBgn0002774,Signalling,DHX29
+FBgn0002774,Signalling,DHX36
+FBgn0002774,Signalling,DHX57
+FBgn0041707,Signalling,SCG5
+FBgn0010602,Signalling,UBE2I
+FBgn0262519,Signalling,CHD3
+FBgn0262519,Signalling,CHD5
+FBgn0262519,Signalling,CHD4
+FBgn0000253,Signalling,CALM1
+FBgn0000253,Signalling,CALM3
+FBgn0000253,Signalling,CALML3
+FBgn0000253,Signalling,CALM2
+FBgn0000253,Signalling,CALML4
+FBgn0000253,Signalling,CABP4
+FBgn0000253,Signalling,CABP5
+FBgn0000253,Signalling,CALML5
+FBgn0000253,Signalling,CABP7
+FBgn0000253,Signalling,CABP1
+FBgn0000253,Signalling,CABP2
+FBgn0000253,Signalling,CALN1
+FBgn0000253,Signalling,C2orf61
+FBgn0003041,Signalling,ECT2
+FBgn0015799,Signalling,RBL2
+FBgn0015799,Signalling,RBL1
+FBgn0015799,Signalling,RB1
+FBgn0024371,Signalling,E2F5
+FBgn0024371,Signalling,E2F4
+FBgn0024371,Signalling,E2F3
+FBgn0024371,Signalling,E2F1
+FBgn0001222,Signalling,HSF1
+FBgn0001222,Signalling,HSF2
+FBgn0001222,Signalling,HSF4
+FBgn0020510,Signalling,ABI2
+FBgn0020510,Signalling,ABI1
+FBgn0020510,Signalling,ABI3
+FBgn0003870,Signalling,ZBTB45
+FBgn0003870,Signalling,ZBTB24
+FBgn0003870,Signalling,ZBTB9
+FBgn0265464,Signalling,TRAF6
+FBgn0023388,Signalling,ITSN2
+FBgn0023388,Signalling,ITSN1
+FBgn0015279,Signalling,PIK3CD
+FBgn0015279,Signalling,PIK3CB
+FBgn0015279,Signalling,PIK3CA
+FBgn0015279,Signalling,PIK3CG
+FBgn0263006,Signalling,ATP2A1
+FBgn0263006,Signalling,ATP2A3
+FBgn0263006,Signalling,ATP2A2
+FBgn0263006,Signalling,ATP2C2
+FBgn0263006,Signalling,ATP2C1
+FBgn0039994,Signalling,ARHGAP18
+FBgn0039994,Signalling,ARHGAP40
+FBgn0039994,Signalling,ARHGAP28
+FBgn0261461,Signalling,SYDE1
+FBgn0261461,Signalling,SYDE2
+FBgn0261461,Signalling,GMIP
+FBgn0261461,Signalling,ARHGAP45
+FBgn0261461,Signalling,ARHGAP29
+FBgn0261461,Signalling,ARHGAP9
+FBgn0261461,Signalling,ARHGAP12
+FBgn0261461,Signalling,ARHGAP27
+FBgn0261461,Signalling,ARHGAP15
+FBgn0261461,Signalling,RACGAP1
+FBgn0029113,Signalling,UBA2
+FBgn0031006,Signalling,RICTOR
+FBgn0034921,Signalling,DCP1A
+FBgn0034921,Signalling,DCP1B
+FBgn0033935,Signalling,MAPKAP1
+FBgn0014340,Signalling,KAT8
+FBgn0014340,Signalling,KAT5
+FBgn0014340,Signalling,KAT7
+FBgn0014020,Signalling,RHOA
+FBgn0014020,Signalling,RHOC
+FBgn0014020,Signalling,RHOB
+FBgn0014020,Signalling,RHOD
+FBgn0014020,Signalling,RHOF
+FBgn0014006,Signalling,MAP3K15
+FBgn0014006,Signalling,MAP3K5
+FBgn0014006,Signalling,MAP3K6
+FBgn0029512,Signalling,SAE1
+FBgn0016081,Signalling,FRYL
+FBgn0016081,Signalling,FRY
+FBgn0261261,Signalling,TBC1D4
+FBgn0261261,Signalling,TBC1D1
+FBgn0261261,Signalling,EVI5
+FBgn0025864,Signalling,DENND4A
+FBgn0025864,Signalling,DENND4C
+FBgn0025864,Signalling,DENND4B
+FBgn0265045,Signalling,MYLK
+FBgn0265045,Signalling,MYLK2
+FBgn0265045,Signalling,OBSL1
+FBgn0265045,Signalling,OBSCN
+FBgn0265045,Signalling,HMCN1
+FBgn0023540,Signalling,ABRA
+FBgn0025741,Signalling,PLXNA2
+FBgn0025741,Signalling,PLXNA4
+FBgn0025741,Signalling,PLXNA1
+FBgn0025741,Signalling,PLXNA3
+FBgn0025741,Signalling,PLXNB3
+FBgn0025741,Signalling,PLXND1
+FBgn0025741,Signalling,PLXNB2
+FBgn0025741,Signalling,PLXNB1
+FBgn0045073,Signalling,STIM1
+FBgn0045073,Signalling,STIM2
+FBgn0038853,Signalling,ARHGAP39
+FBgn0038129,Signalling,TBC1D5
+FBgn0041188,Signalling,ATXN2
+FBgn0041188,Signalling,ATXN2L
+FBgn0016983,Signalling,NVL
+FBgn0004435,Signalling,GNAQ
+FBgn0004435,Signalling,GNA11
+FBgn0004435,Signalling,GNA14
+FBgn0004435,Signalling,GNA15
+FBgn0004435,Signalling,GNAT2
+FBgn0004435,Signalling,GNAZ
+FBgn0004435,Signalling,GNAT3
+FBgn0025682,Signalling,CALU
+FBgn0025682,Signalling,RCN1
+FBgn0025682,Signalling,RCN3
+FBgn0025682,Signalling,RCN2
+FBgn0025682,Signalling,DKFZp686K1684
+FBgn0031030,Signalling,TAOK1
+FBgn0031030,Signalling,TAOK3
+FBgn0031030,Signalling,TAOK2
+FBgn0031030,Signalling,MIR4523
+FBgn0029840,Signalling,RPTOR
+FBgn0004907,Signalling,YWHAZ
+FBgn0004907,Signalling,YWHAB
+FBgn0004907,Signalling,SFN
+FBgn0004907,Signalling,YWHAH
+FBgn0004907,Signalling,YWHAG
+FBgn0004907,Signalling,YWHAQ
+FBgn0004907,Signalling,YWHAE
+FBgn0020238,Signalling,YWHAE
+FBgn0020238,Signalling,YWHAB
+FBgn0020238,Signalling,YWHAZ
+FBgn0020238,Signalling,YWHAQ
+FBgn0020238,Signalling,YWHAH
+FBgn0020238,Signalling,SFN
+FBgn0020238,Signalling,YWHAG
+FBgn0016794,Signalling,GAB2
+FBgn0016794,Signalling,GAB1
+FBgn0016794,Signalling,GAB4
+FBgn0016794,Signalling,GAB3
+FBgn0036257,Signalling,ARHGAP1
+FBgn0036257,Signalling,ARHGAP8
+FBgn0036257,Signalling,PRR5-ARHGAP8
+FBgn0050476,Signalling,SAMD10
+FBgn0050476,Signalling,SAMD12
+FBgn0264560,Signalling,GBF1
+FBgn0015286,Signalling,RALA
+FBgn0015286,Signalling,RALB
+FBgn0015286,Signalling,MRAS
+FBgn0015286,Signalling,RRAS2
+FBgn0015286,Signalling,NRAS
+FBgn0015286,Signalling,RIT2
+FBgn0015286,Signalling,RRAS
+FBgn0015286,Signalling,KRAS
+FBgn0015286,Signalling,RIT1
+FBgn0015286,Signalling,HRAS
+FBgn0026375,Signalling,ARHGAP35
+FBgn0026375,Signalling,ARHGAP5
+FBgn0026376,Signalling,RGL1
+FBgn0026376,Signalling,RALGDS
+FBgn0026376,Signalling,RGL2
+FBgn0026376,Signalling,RGL3
+FBgn0026376,Signalling,RGL4
+FBgn0025740,Signalling,PLXNB3
+FBgn0025740,Signalling,PLXND1
+FBgn0025740,Signalling,PLXNB1
+FBgn0025740,Signalling,PLXNB2
+FBgn0025740,Signalling,PLXNC1
+FBgn0025740,Signalling,PLXNA2
+FBgn0025740,Signalling,PLXNA4
+FBgn0025740,Signalling,PLXNA1
+FBgn0025740,Signalling,PLXNA3
+FBgn0030685,Signalling,ARHGAP26
+FBgn0030685,Signalling,ARHGAP42
+FBgn0030685,Signalling,ARHGAP10
+FBgn0030685,Signalling,OPHN1
+FBgn0085443,Signalling,RIN2
+FBgn0085443,Signalling,RIN3
+FBgn0085443,Signalling,RIN1
+FBgn0085443,Signalling,RINL
+FBgn0026181,Signalling,ROCK2
+FBgn0026181,Signalling,ROCK1
+FBgn0024277,Signalling,TRIO
+FBgn0024277,Signalling,KALRN
+FBgn0024277,Signalling,ARHGEF25
+FBgn0259483,Signalling,MOB4
+FBgn0259483,Signalling,HSPE1-MOB4
+FBgn0015790,Signalling,RAB11A
+FBgn0015790,Signalling,RAB11B
+FBgn0015795,Signalling,RAB7A
+FBgn0015795,Signalling,RAB9A
+FBgn0015795,Signalling,RAB9B
+FBgn0010348,Signalling,ARF1
+FBgn0010348,Signalling,ARF3
+FBgn0010348,Signalling,ARL17B
+FBgn0010348,Signalling,ARF4
+FBgn0010348,Signalling,ARF5
+FBgn0010348,Signalling,ARL17A
+FBgn0010348,Signalling,MIR3620
+FBgn0014010,Signalling,RAB5B
+FBgn0014010,Signalling,RAB5C
+FBgn0014010,Signalling,RAB5A
+FBgn0014010,Signalling,RAB22A
+FBgn0014010,Signalling,RAB17
+FBgn0014010,Signalling,RAB31
+FBgn0014009,Signalling,RAB2A
+FBgn0014009,Signalling,RAB2B
+FBgn0040011,Signalling,SLMAP
+FBgn0040011,Signalling,CCDC136
+FBgn0040011,Signalling,TRAF3IP3
+FBgn0034230,Signalling,RASGEF1B
+FBgn0034230,Signalling,RASGEF1C
+FBgn0034230,Signalling,RASGEF1A
+FBgn0039204,Signalling,PPP1R21
+FBgn0035437,Signalling,STRIP1
+FBgn0035437,Signalling,STRIP2
+FBgn0005586,Signalling,RAB3C
+FBgn0005586,Signalling,RAB3A
+FBgn0005586,Signalling,RAB3B
+FBgn0005586,Signalling,RAB3D
+FBgn0028500,Signalling,RIC1
+FBgn0031090,Signalling,RAB35
+FBgn0015791,Signalling,RAB14
+FBgn0039966,Signalling,RAB21
+FBgn0015778,Signalling,G3BP1
+FBgn0015778,Signalling,G3BP2
+FBgn0262866,Signalling,RPS6KA3
+FBgn0262866,Signalling,RPS6KA2
+FBgn0262866,Signalling,RPS6KA1
+FBgn0262866,Signalling,RPS6KA6
+FBgn0262866,Signalling,RPS6KB1
+FBgn0262866,Signalling,RPS6KB2
+FBgn0262866,Signalling,AKT1
+FBgn0262866,Signalling,AKT2
+FBgn0262866,Signalling,SGK2
+FBgn0262866,Signalling,RPS6KA5
+FBgn0262866,Signalling,AKT3
+FBgn0262866,Signalling,SGK1
+FBgn0262866,Signalling,RPS6KA4
+FBgn0023143,Signalling,UBA1
+FBgn0023143,Signalling,UBA7
+FBgn0023143,Signalling,UBA6
+FBgn0263706,Signalling,ARHGEF10L
+FBgn0263706,Signalling,ARHGEF10
+FBgn0035802,Signalling,PLEKHG4
+FBgn0035802,Signalling,PLEKHG4B
+FBgn0035802,Signalling,ARHGEF40
+FBgn0035802,Signalling,KIAA1755
+FBgn0050115,Signalling,PLEKHG2
+FBgn0050115,Signalling,PLEKHG3
+FBgn0050115,Signalling,PLEKHG1
+FBgn0023172,Signalling,ARHGEF12
+FBgn0023172,Signalling,ARHGEF11
+FBgn0023172,Signalling,ARHGEF1
+FBgn0001965,Signalling,SOS1
+FBgn0001965,Signalling,SOS2
+FBgn0027561,Signalling,DENND1B
+FBgn0027561,Signalling,DENND1C
+FBgn0027561,Signalling,DENND1A
+FBgn0016701,Signalling,RAB4A
+FBgn0016701,Signalling,RAB4B
+FBgn0016701,Signalling,MIA
+FBgn0015797,Signalling,RAB6A
+FBgn0015797,Signalling,RAB6B
+FBgn0015797,Signalling,RAB6C
+FBgn0015797,Signalling,RAB41
+FBgn0026056,Signalling,RALBP1
+FBgn0003206,Signalling,RRAS2
+FBgn0003206,Signalling,RRAS
+FBgn0003206,Signalling,KRAS
+FBgn0003206,Signalling,HRAS
+FBgn0003206,Signalling,NRAS
+FBgn0003206,Signalling,RAP1A
+FBgn0003206,Signalling,RAP1B
+FBgn0003206,Signalling,MRAS
+FBgn0003206,Signalling,RALB
+FBgn0003206,Signalling,RIT2
+FBgn0003206,Signalling,RIT1
+FBgn0003206,Signalling,RALA
+FBgn0026179,Signalling,IQSEC1
+FBgn0026179,Signalling,IQSEC2
+FBgn0026179,Signalling,IQSEC3
+FBgn0085421,Signalling,RAPGEF4
+FBgn0085421,Signalling,RAPGEF3
+FBgn0085421,Signalling,RAPGEF5
+FBgn0085421,Signalling,RAPGEFL1
+FBgn0003969,Signalling,RASA1
+FBgn0031871,Signalling,FGFR1OP2
+FBgn0031871,Signalling,SIKE1
+FBgn0025802,Signalling,SBF2
+FBgn0025802,Signalling,SBF1
+FBgn0031633,Signalling,FNTA
+FBgn0262937,Signalling,RABGEF1
+FBgn0262937,Signalling,KCTD7
+FBgn0015789,Signalling,RAB10
+FBgn0015789,Signalling,RAB8B
+FBgn0015789,Signalling,RAB13
+FBgn0015789,Signalling,RAB8A
+FBgn0036921,Signalling,ARHGDIA
+FBgn0036921,Signalling,ARHGDIB
+FBgn0036921,Signalling,ARHGDIG
+FBgn0041605,Cytoskeleton,CPLX1
+FBgn0041605,Cytoskeleton,CPLX2
+FBgn0000183,Cytoskeleton,BICD2
+FBgn0000183,Cytoskeleton,BICD1
+FBgn0000319,Cytoskeleton,CLTC
+FBgn0000319,Cytoskeleton,CLTCL1
+FBgn0250791,Cytoskeleton,NAPA
+FBgn0250791,Cytoskeleton,NAPB
+FBgn0266670,Cytoskeleton,EXOC2
+FBgn0031106,Cytoskeleton,STX16
+FBgn0031106,Cytoskeleton,STX16-NPEPL1
+FBgn0013343,Cytoskeleton,STX1A
+FBgn0013343,Cytoskeleton,STX1B
+FBgn0013343,Cytoskeleton,STX2
+FBgn0013343,Cytoskeleton,STX3
+FBgn0013343,Cytoskeleton,STX4
+FBgn0013343,Cytoskeleton,STX11
+FBgn0013343,Cytoskeleton,STX19
+FBgn0034913,Cytoskeleton,SNAP29
+FBgn0025726,Cytoskeleton,UNC13B
+FBgn0025726,Cytoskeleton,UNC13A
+FBgn0025726,Cytoskeleton,UNC13C
+FBgn0266668,Cytoskeleton,EXOC8
+FBgn0266673,Cytoskeleton,EXOC5
+FBgn0266464,Cytoskeleton,NSF
+FBgn0266720,Cytoskeleton,SNAP25
+FBgn0266720,Cytoskeleton,SNAP23
+FBgn0003660,Cytoskeleton,VAMP2
+FBgn0003660,Cytoskeleton,VAMP1
+FBgn0003660,Cytoskeleton,VAMP3
+FBgn0003660,Cytoskeleton,VAMP4
+FBgn0003660,Cytoskeleton,VAMP8
+FBgn0003660,Cytoskeleton,VAMP5
+FBgn0036643,Cytoskeleton,STX8
+FBgn0036341,Cytoskeleton,TSNARE1
+FBgn0036341,Cytoskeleton,STX12
+FBgn0036341,Cytoskeleton,STX7
+FBgn0266672,Cytoskeleton,EXOC4
+FBgn0004574,Cytoskeleton,STXBP1
+FBgn0004574,Cytoskeleton,STXBP2
+FBgn0004574,Cytoskeleton,STXBP3
+FBgn0028552,Cytoskeleton,NAPG
+FBgn0011288,Cytoskeleton,SNAP25
+FBgn0011288,Cytoskeleton,SNAP23
+FBgn0011708,Cytoskeleton,STX5
+FBgn0013342,Cytoskeleton,VAMP2
+FBgn0013342,Cytoskeleton,VAMP1
+FBgn0013342,Cytoskeleton,VAMP3
+FBgn0013342,Cytoskeleton,VAMP4
+FBgn0013342,Cytoskeleton,VAMP8
+FBgn0013342,Cytoskeleton,VAMP5
+FBgn0000346,Cytoskeleton,NSF
+FBgn0035540,Cytoskeleton,STX17
+FBgn0035540,Cytoskeleton,STX12
+FBgn0035540,Cytoskeleton,STX7
+FBgn0266721,Cytoskeleton,NAPG
+FBgn0266671,Cytoskeleton,EXOC3
+FBgn0266671,Cytoskeleton,EXOC3L1
+FBgn0266671,Cytoskeleton,EXOC3L2
+FBgn0266671,Cytoskeleton,EXOC3L4
+FBgn0266671,Cytoskeleton,TNFAIP2
+FBgn0266674,Cytoskeleton,EXOC6
+FBgn0266674,Cytoskeleton,EXOC6B
+FBgn0037084,Cytoskeleton,STX6
+FBgn0037084,Cytoskeleton,STX10
+FBgn0024980,Cytoskeleton,STX19
+FBgn0024980,Cytoskeleton,STX11
+FBgn0024980,Cytoskeleton,STX1A
+FBgn0024980,Cytoskeleton,STX2
+FBgn0024980,Cytoskeleton,STX4
+FBgn0024980,Cytoskeleton,STX1B
+FBgn0024980,Cytoskeleton,STX3
+FBgn0261049,Cytoskeleton,VPS45
+FBgn0028400,Cytoskeleton,SYT4
+FBgn0028400,Cytoskeleton,SYT11
+FBgn0028400,Cytoskeleton,TC2N
+FBgn0004242,Cytoskeleton,SYT1
+FBgn0004242,Cytoskeleton,SYT2
+FBgn0004242,Cytoskeleton,SYT5
+FBgn0004242,Cytoskeleton,SYT8
+FBgn0000547,Cytoskeleton,KIRREL2
+FBgn0000547,Cytoskeleton,KIRREL3
+FBgn0000547,Cytoskeleton,KIRREL
+FBgn0000547,Cytoskeleton,MALT1
+FBgn0000711,Cytoskeleton,PPP1CB
+FBgn0000711,Cytoskeleton,PPP1CA
+FBgn0000711,Cytoskeleton,PPP1CC
+FBgn0263391,Cytoskeleton,ADD1
+FBgn0263391,Cytoskeleton,ADD2
+FBgn0263391,Cytoskeleton,ADD3
+FBgn0003041,Cytoskeleton,ECT2
+FBgn0020618,Cytoskeleton,RACK1
+FBgn0000499,Cytoskeleton,DVL2
+FBgn0000499,Cytoskeleton,DVL3
+FBgn0000499,Cytoskeleton,DVL1
+FBgn0000308,Cytoskeleton,PFN4
+FBgn0020510,Cytoskeleton,ABI2
+FBgn0020510,Cytoskeleton,ABI1
+FBgn0020510,Cytoskeleton,ABI3
+FBgn0263456,Cytoskeleton,FCHSD2
+FBgn0263456,Cytoskeleton,FCHSD1
+FBgn0010341,Cytoskeleton,CDC42
+FBgn0010341,Cytoskeleton,RHOJ
+FBgn0010341,Cytoskeleton,RHOQ
+FBgn0010341,Cytoskeleton,RHOG
+FBgn0010341,Cytoskeleton,RAC1
+FBgn0010341,Cytoskeleton,RAC3
+FBgn0010341,Cytoskeleton,RAC2
+FBgn0262733,Cytoskeleton,SRC
+FBgn0262733,Cytoskeleton,FYN
+FBgn0262733,Cytoskeleton,FGR
+FBgn0262733,Cytoskeleton,FRK
+FBgn0262733,Cytoskeleton,YES1
+FBgn0262733,Cytoskeleton,LCK
+FBgn0262733,Cytoskeleton,HCK
+FBgn0262733,Cytoskeleton,LYN
+FBgn0262733,Cytoskeleton,BLK
+FBgn0262733,Cytoskeleton,SLA
+FBgn0262733,Cytoskeleton,SLA2
+FBgn0262733,Cytoskeleton,PTK6
+FBgn0262733,Cytoskeleton,TYK2
+FBgn0262733,Cytoskeleton,JAK1
+FBgn0262733,Cytoskeleton,JAK2
+FBgn0262733,Cytoskeleton,JAK3
+FBgn0262733,Cytoskeleton,BMX
+FBgn0262733,Cytoskeleton,BTK
+FBgn0262733,Cytoskeleton,TEC
+FBgn0262733,Cytoskeleton,TXK
+FBgn0262733,Cytoskeleton,ABL1
+FBgn0262733,Cytoskeleton,ABL2
+FBgn0262733,Cytoskeleton,SRMS
+FBgn0262733,Cytoskeleton,ITK
+FBgn0000578,Cytoskeleton,ENAH
+FBgn0000578,Cytoskeleton,EVL
+FBgn0000578,Cytoskeleton,VASP
+FBgn0035533,Cytoskeleton,TRIP10
+FBgn0035533,Cytoskeleton,FNBP1
+FBgn0035533,Cytoskeleton,FNBP1L
+FBgn0086758,Cytoskeleton,HIC2
+FBgn0086758,Cytoskeleton,ZBTB21
+FBgn0086758,Cytoskeleton,ZBTB49
+FBgn0086758,Cytoskeleton,BACH2
+FBgn0086758,Cytoskeleton,ZBTB10
+FBgn0086758,Cytoskeleton,ZBTB9
+FBgn0086758,Cytoskeleton,ZBTB12
+FBgn0011661,Cytoskeleton,MSN
+FBgn0011661,Cytoskeleton,EZR
+FBgn0011661,Cytoskeleton,RDX
+FBgn0011661,Cytoskeleton,NF2
+FBgn0010397,Cytoskeleton,LMNA
+FBgn0010397,Cytoskeleton,LMNB1
+FBgn0010397,Cytoskeleton,LMNB2
+FBgn0010397,Cytoskeleton,LMNTD1
+FBgn0010397,Cytoskeleton,MIR7108
+FBgn0039994,Cytoskeleton,ARHGAP18
+FBgn0039994,Cytoskeleton,ARHGAP40
+FBgn0039994,Cytoskeleton,ARHGAP28
+FBgn0011570,Cytoskeleton,CAPZB
+FBgn0024273,Cytoskeleton,WAS
+FBgn0024273,Cytoskeleton,WASL
+FBgn0026181,Cytoskeleton,ROCK2
+FBgn0026181,Cytoskeleton,ROCK1
+FBgn0033692,Cytoskeleton,WASHC1
+FBgn0033692,Cytoskeleton,WASH3P
+FBgn0033692,Cytoskeleton,LOC102723897
+FBgn0033692,Cytoskeleton,WASH6P
+FBgn0033692,Cytoskeleton,WASH2P
+FBgn0041781,Cytoskeleton,WASF3
+FBgn0041781,Cytoskeleton,WASF1
+FBgn0041781,Cytoskeleton,WASF2
+FBgn0004117,Cytoskeleton,TPM3
+FBgn0004117,Cytoskeleton,TPM2
+FBgn0004117,Cytoskeleton,TPM1
+FBgn0004117,Cytoskeleton,TPM4
+FBgn0003475,Cytoskeleton,SPIRE1
+FBgn0003475,Cytoskeleton,SPIRE2
+FBgn0031006,Cytoskeleton,RICTOR
+FBgn0034577,Cytoskeleton,CAPZA1
+FBgn0034577,Cytoskeleton,CAPZA2
+FBgn0034577,Cytoskeleton,CAPZA3
+FBgn0024811,Cytoskeleton,CRK
+FBgn0024811,Cytoskeleton,CRKL
+FBgn0038369,Cytoskeleton,ARPC3
+FBgn0262716,Cytoskeleton,ACTR3
+FBgn0262716,Cytoskeleton,ACTR3B
+FBgn0262716,Cytoskeleton,ACTR3C
+FBgn0014020,Cytoskeleton,RHOA
+FBgn0014020,Cytoskeleton,RHOC
+FBgn0014020,Cytoskeleton,RHOB
+FBgn0014020,Cytoskeleton,RHOD
+FBgn0014020,Cytoskeleton,RHOF
+FBgn0031437,Cytoskeleton,ARPC5
+FBgn0031437,Cytoskeleton,ARPC5L
+FBgn0001961,Cytoskeleton,ARPC1A
+FBgn0001961,Cytoskeleton,ARPC1B
+FBgn0032859,Cytoskeleton,ARPC2
+FBgn0011225,Cytoskeleton,MYO6
+FBgn0000017,Cytoskeleton,ABL2
+FBgn0000017,Cytoskeleton,ABL1
+FBgn0264695,Cytoskeleton,MYH7
+FBgn0264695,Cytoskeleton,MYH7B
+FBgn0264695,Cytoskeleton,MYH15
+FBgn0264695,Cytoskeleton,MYH6
+FBgn0264695,Cytoskeleton,MYH3
+FBgn0264695,Cytoskeleton,MYH2
+FBgn0264695,Cytoskeleton,MYH4
+FBgn0264695,Cytoskeleton,MYH1
+FBgn0264695,Cytoskeleton,MYH8
+FBgn0264695,Cytoskeleton,MYH13
+FBgn0264695,Cytoskeleton,MYO5B
+FBgn0264695,Cytoskeleton,MYH9
+FBgn0264695,Cytoskeleton,MYH10
+FBgn0264695,Cytoskeleton,MYH11
+FBgn0264695,Cytoskeleton,MYO5C
+FBgn0264695,Cytoskeleton,MYH14
+FBgn0264695,Cytoskeleton,MYO5A
+FBgn0003514,Cytoskeleton,MYL12A
+FBgn0003514,Cytoskeleton,MYL9
+FBgn0003514,Cytoskeleton,MYL12B
+FBgn0003514,Cytoskeleton,MYL7
+FBgn0003514,Cytoskeleton,MYL2
+FBgn0003514,Cytoskeleton,MYL5
+FBgn0003514,Cytoskeleton,MYLPF
+FBgn0003514,Cytoskeleton,MYL10
+FBgn0004648,Cytoskeleton,CPD
+FBgn0004648,Cytoskeleton,CPM
+FBgn0004648,Cytoskeleton,CPE
+FBgn0004648,Cytoskeleton,CPN1
+FBgn0004648,Cytoskeleton,AEBP1
+FBgn0004648,Cytoskeleton,CPXM1
+FBgn0004648,Cytoskeleton,CPXM2
+FBgn0004648,Cytoskeleton,CPZ
+FBgn0263706,Cytoskeleton,ARHGEF10L
+FBgn0263706,Cytoskeleton,ARHGEF10
+FBgn0023172,Cytoskeleton,ARHGEF12
+FBgn0023172,Cytoskeleton,ARHGEF11
+FBgn0023172,Cytoskeleton,ARHGEF1
+FBgn0001085,Cytoskeleton,FZD1
+FBgn0001085,Cytoskeleton,FZD7
+FBgn0001085,Cytoskeleton,FZD2
+FBgn0001085,Cytoskeleton,FZD6
+FBgn0001085,Cytoskeleton,FZD3
+FBgn0001085,Cytoskeleton,FZD4
+FBgn0001085,Cytoskeleton,FZD8
+FBgn0001085,Cytoskeleton,FZD10
+FBgn0001085,Cytoskeleton,FZD9
+FBgn0001085,Cytoskeleton,FZD5
+FBgn0025641,Cytoskeleton,DAAM1
+FBgn0025641,Cytoskeleton,DAAM2
+FBgn0011202,Cytoskeleton,DIAPH2
+FBgn0011202,Cytoskeleton,DIAPH3
+FBgn0011202,Cytoskeleton,DIAPH1
+FBgn0011202,Cytoskeleton,GRID2IP
+FBgn0000256,Cytoskeleton,FMN2
+FBgn0000256,Cytoskeleton,FMN1
+FBgn0061198,Cytoskeleton,BRK1
+FBgn0003392,Cytoskeleton,DNM1
+FBgn0003392,Cytoskeleton,DNM2
+FBgn0003392,Cytoskeleton,DNM3
+FBgn0003392,Cytoskeleton,DNM1P34
+FBgn0003392,Cytoskeleton,DNM1L
+FBgn0264691,Cytoskeleton,MLST8
+FBgn0023081,Cytoskeleton,CDC42BPA
+FBgn0023081,Cytoskeleton,CDC42BPG
+FBgn0023081,Cytoskeleton,CDC42BPB
+FBgn0023081,Cytoskeleton,DMPK
+FBgn0023081,Cytoskeleton,ROCK1
+FBgn0023081,Cytoskeleton,ROCK2
+FBgn0038747,Cytoskeleton,ARHGAP17
+FBgn0038747,Cytoskeleton,ARHGAP44
+FBgn0038747,Cytoskeleton,SH3BP1
+FBgn0038747,Cytoskeleton,PDXP
+FBgn0000273,Cytoskeleton,PRKACB
+FBgn0000273,Cytoskeleton,PRKACA
+FBgn0000273,Cytoskeleton,PRKACG
+FBgn0000273,Cytoskeleton,PRKX
+FBgn0086779,Cytoskeleton,CYTH1
+FBgn0086779,Cytoskeleton,CYTH3
+FBgn0086779,Cytoskeleton,CYTH2
+FBgn0086779,Cytoskeleton,CYTH4
+FBgn0027932,Cytoskeleton,NA
+FBgn0260049,Cytoskeleton,WDR1
+FBgn0002525,Cytoskeleton,LMNA
+FBgn0002525,Cytoskeleton,LMNB1
+FBgn0002525,Cytoskeleton,LMNB2
+FBgn0002525,Cytoskeleton,LMNTD1
+FBgn0002525,Cytoskeleton,MIR7108
+FBgn0036980,Cytoskeleton,RHOBTB2
+FBgn0036980,Cytoskeleton,RHOBTB1
+FBgn0011742,Cytoskeleton,ACTR2
+FBgn0243516,Cytoskeleton,WIPF1
+FBgn0243516,Cytoskeleton,WIPF2
+FBgn0036372,Cytoskeleton,DBNL
+FBgn0036372,Cytoskeleton,DBN1
+FBgn0036372,Cytoskeleton,MIR6837
+FBgn0041188,Cytoskeleton,ATXN2
+FBgn0041188,Cytoskeleton,ATXN2L
+FBgn0266084,Cytoskeleton,FHOD3
+FBgn0266084,Cytoskeleton,FHOD1
+FBgn0263930,Signalling,GPC5
+FBgn0263930,Signalling,GPC3
+FBgn0263930,Signalling,GPC2
+FBgn0263930,Signalling,GPC1
+FBgn0263930,Signalling,GPC4
+FBgn0263930,Signalling,GPC6
+FBgn0261873,Signalling,MPP5
+FBgn0261873,Signalling,CASK
+FBgn0261873,Signalling,MPP6
+FBgn0261873,Signalling,MPP7
+FBgn0261873,Signalling,MPP1
+FBgn0261873,Signalling,MPP2
+FBgn0261873,Signalling,MPP3
+FBgn0261873,Signalling,MPP4
+FBgn0259685,Signalling,CRB1
+FBgn0259685,Signalling,CRB2
+FBgn0259685,Signalling,EYS
+FBgn0026192,Signalling,PARD6B
+FBgn0026192,Signalling,PARD6G
+FBgn0026192,Signalling,PARD6A
+FBgn0005355,Signalling,SUFU
+FBgn0000352,Signalling,KIF7
+FBgn0000352,Signalling,KIF27
+FBgn0001079,Signalling,STK36
+FBgn0026207,Signalling,NUP88
+FBgn0033378,Signalling,RBM8A
+FBgn0003444,Signalling,SMO
+FBgn0261854,Signalling,PRKCI
+FBgn0261854,Signalling,PRKCZ
+FBgn0001316,Signalling,NA
+FBgn0264978,Signalling,SCFD1
+FBgn0052654,Signalling,SEC16A
+FBgn0052654,Signalling,SEC16B
+FBgn0026401,Signalling,NIPBL
+FBgn0261397,Signalling,MYO5A
+FBgn0261397,Signalling,MYO5B
+FBgn0261397,Signalling,MYO5C
+FBgn0261397,Signalling,MYH4
+FBgn0261397,Signalling,MYH7
+FBgn0261397,Signalling,MYH13
+FBgn0261397,Signalling,MYH9
+FBgn0261397,Signalling,MYH10
+FBgn0261397,Signalling,MYH7B
+FBgn0261397,Signalling,MYH1
+FBgn0261397,Signalling,MYH11
+FBgn0261397,Signalling,MYH3
+FBgn0261397,Signalling,MYH8
+FBgn0261397,Signalling,MYH15
+FBgn0261397,Signalling,MYH14
+FBgn0261397,Signalling,MYH6
+FBgn0261397,Signalling,MYH2
+FBgn0013343,Signalling,STX1A
+FBgn0013343,Signalling,STX1B
+FBgn0013343,Signalling,STX2
+FBgn0013343,Signalling,STX3
+FBgn0013343,Signalling,STX4
+FBgn0013343,Signalling,STX11
+FBgn0013343,Signalling,STX19
+FBgn0033692,Signalling,WASHC1
+FBgn0033692,Signalling,WASH3P
+FBgn0033692,Signalling,LOC102723897
+FBgn0033692,Signalling,WASH6P
+FBgn0033692,Signalling,WASH2P
+FBgn0039302,Signalling,RANBP2
+FBgn0039302,Signalling,RGPD3
+FBgn0039302,Signalling,RGPD1
+FBgn0039302,Signalling,RGPD2
+FBgn0039302,Signalling,RGPD4
+FBgn0039302,Signalling,RGPD6
+FBgn0039302,Signalling,RGPD8
+FBgn0039302,Signalling,RGPD5
+FBgn0039302,Signalling,RANBP1
+FBgn0002525,Signalling,LMNA
+FBgn0002525,Signalling,LMNB1
+FBgn0002525,Signalling,LMNB2
+FBgn0002525,Signalling,LMNTD1
+FBgn0002525,Signalling,MIR7108
+FBgn0031401,Signalling,TDRKH
+FBgn0031401,Signalling,TDRD7
+FBgn0031401,Signalling,TDRD5
+FBgn0003321,Signalling,NXF1
+FBgn0003321,Signalling,NXF3
+FBgn0003321,Signalling,NXF5
+FBgn0003321,Signalling,NXF2B
+FBgn0003321,Signalling,NXF2
+FBgn0263111,Signalling,CACNA1B
+FBgn0263111,Signalling,CACNA1A
+FBgn0263111,Signalling,CACNA1E
+FBgn0263111,Signalling,CACNA1C
+FBgn0263111,Signalling,CACNA1S
+FBgn0263111,Signalling,CACNA1D
+FBgn0263111,Signalling,CACNA1F
+FBgn0000017,Signalling,ABL2
+FBgn0000017,Signalling,ABL1
+FBgn0260934,Signalling,MARK3
+FBgn0260934,Signalling,MARK4
+FBgn0260934,Signalling,MARK1
+FBgn0260934,Signalling,MARK2
+FBgn0260934,Signalling,SIK3
+FBgn0004875,Signalling,R3HDM1
+FBgn0004875,Signalling,ARPP21
+FBgn0004875,Signalling,R3HDM2
+FBgn0002121,Signalling,LLGL1
+FBgn0002121,Signalling,LLGL2
+FBgn0014396,Signalling,TIMELESS
+FBgn0002638,Signalling,RCC1
+FBgn0021761,Signalling,NUP155
+FBgn0020497,Signalling,XPO1
+FBgn0038947,Signalling,SAR1B
+FBgn0038947,Signalling,SAR1A
+FBgn0000273,Signalling,PRKACB
+FBgn0000273,Signalling,PRKACA
+FBgn0000273,Signalling,PRKACG
+FBgn0000273,Signalling,PRKX
+FBgn0261954,Signalling,NA
+FBgn0010660,Signalling,NUP214
+FBgn0002736,Signalling,MAGOHB
+FBgn0002736,Signalling,MAGOH
+FBgn0001308,Signalling,KIF5B
+FBgn0001308,Signalling,KIF5C
+FBgn0001308,Signalling,KIF5A
+FBgn0003520,Signalling,STAU2
+FBgn0003520,Signalling,STAU1
+FBgn0044871,Signalling,GOSR1
+FBgn0004242,Signalling,SYT1
+FBgn0004242,Signalling,SYT2
+FBgn0004242,Signalling,SYT5
+FBgn0004242,Signalling,SYT8
+FBgn0027932,Signalling,NA
+FBgn0041775,Signalling,LSM14B
+FBgn0041775,Signalling,LSM14A
+FBgn0035900,Signalling,ZC3H3
+FBgn0264607,Traffic,CAMK2D
+FBgn0264607,Traffic,CAMK2A
+FBgn0264607,Traffic,CAMK2G
+FBgn0264607,Traffic,CAMK2B
+FBgn0041604,Traffic,GPC4
+FBgn0041604,Traffic,GPC6
+FBgn0041604,Traffic,GPC1
+FBgn0041604,Traffic,GPC2
+FBgn0003371,Traffic,GSK3B
+FBgn0003371,Traffic,GSK3A
+FBgn0000635,Traffic,NCAM1
+FBgn0000635,Traffic,NCAM2
+FBgn0011259,Traffic,SEMA6D
+FBgn0011259,Traffic,SEMA6A
+FBgn0011259,Traffic,SEMA6B
+FBgn0011259,Traffic,SEMA6C
+FBgn0263930,Traffic,GPC5
+FBgn0263930,Traffic,GPC3
+FBgn0263930,Traffic,GPC2
+FBgn0263930,Traffic,GPC1
+FBgn0263930,Traffic,GPC4
+FBgn0263930,Traffic,GPC6
+FBgn0011260,Traffic,SEMA3A
+FBgn0011260,Traffic,SEMA3F
+FBgn0011260,Traffic,SEMA3C
+FBgn0011260,Traffic,SEMA4C
+FBgn0011260,Traffic,SEMA4A
+FBgn0011260,Traffic,SEMA4D
+FBgn0011260,Traffic,SEMA4G
+FBgn0011260,Traffic,SEMA6B
+FBgn0011260,Traffic,SEMA6D
+FBgn0011260,Traffic,SEMA6A
+FBgn0011260,Traffic,SEMA6C
+FBgn0011260,Traffic,SEMA5A
+FBgn0011260,Traffic,SEMA5B
+FBgn0011260,Traffic,SEMA7A
+FBgn0011260,Traffic,SEMA3E
+FBgn0011260,Traffic,SEMA4F
+FBgn0011260,Traffic,SEMA3D
+FBgn0011260,Traffic,SEMA3G
+FBgn0011260,Traffic,SEMA4B
+FBgn0013733,Traffic,DST
+FBgn0013733,Traffic,MACF1
+FBgn0013733,Traffic,PLEC
+FBgn0013733,Traffic,EVPLL
+FBgn0013733,Traffic,DSP
+FBgn0003716,Traffic,BMPR1B
+FBgn0003716,Traffic,BMPR1A
+FBgn0003716,Traffic,TGFBR1
+FBgn0003716,Traffic,ACVR1
+FBgn0003716,Traffic,ACVRL1
+FBgn0003716,Traffic,ACVR1C
+FBgn0003716,Traffic,ACVR1B
+FBgn0001624,Traffic,DLG1
+FBgn0001624,Traffic,DLG4
+FBgn0001624,Traffic,DLG2
+FBgn0001624,Traffic,DLG3
+FBgn0010415,Traffic,SDC2
+FBgn0010415,Traffic,SDC3
+FBgn0010415,Traffic,SDC4
+FBgn0010415,Traffic,SDC1
+FBgn0000499,Traffic,DVL2
+FBgn0000499,Traffic,DVL3
+FBgn0000499,Traffic,DVL1
+FBgn0015838,Traffic,VANGL2
+FBgn0015838,Traffic,VANGL1
+FBgn0259685,Traffic,CRB1
+FBgn0259685,Traffic,CRB2
+FBgn0259685,Traffic,EYS
+FBgn0000464,Traffic,PTPRD
+FBgn0000464,Traffic,PTPRF
+FBgn0000464,Traffic,PTPRS
+FBgn0000464,Traffic,PTPRZ1
+FBgn0000308,Traffic,PFN4
+FBgn0010333,Traffic,RAC1
+FBgn0010333,Traffic,RAC2
+FBgn0010333,Traffic,RAC3
+FBgn0010333,Traffic,RHOG
+FBgn0010333,Traffic,CDC42
+FBgn0010333,Traffic,RHOJ
+FBgn0267698,Traffic,PAK1
+FBgn0267698,Traffic,PAK3
+FBgn0267698,Traffic,PAK2
+FBgn0263456,Traffic,FCHSD2
+FBgn0263456,Traffic,FCHSD1
+FBgn0028734,Traffic,FXR1
+FBgn0028734,Traffic,FXR2
+FBgn0028734,Traffic,FMR1
+FBgn0003429,Traffic,KCNMA1
+FBgn0003429,Traffic,KCNU1
+FBgn0262733,Traffic,SRC
+FBgn0262733,Traffic,FYN
+FBgn0262733,Traffic,FGR
+FBgn0262733,Traffic,FRK
+FBgn0262733,Traffic,YES1
+FBgn0262733,Traffic,LCK
+FBgn0262733,Traffic,HCK
+FBgn0262733,Traffic,LYN
+FBgn0262733,Traffic,BLK
+FBgn0262733,Traffic,SLA
+FBgn0262733,Traffic,SLA2
+FBgn0262733,Traffic,PTK6
+FBgn0262733,Traffic,TYK2
+FBgn0262733,Traffic,JAK1
+FBgn0262733,Traffic,JAK2
+FBgn0262733,Traffic,JAK3
+FBgn0262733,Traffic,BMX
+FBgn0262733,Traffic,BTK
+FBgn0262733,Traffic,TEC
+FBgn0262733,Traffic,TXK
+FBgn0262733,Traffic,ABL1
+FBgn0262733,Traffic,ABL2
+FBgn0262733,Traffic,SRMS
+FBgn0262733,Traffic,ITK
+FBgn0000578,Traffic,ENAH
+FBgn0000578,Traffic,EVL
+FBgn0000578,Traffic,VASP
+FBgn0262656,Traffic,MYC
+FBgn0262656,Traffic,MYCN
+FBgn0262656,Traffic,MYCL
+FBgn0000017,Traffic,ABL2
+FBgn0000017,Traffic,ABL1
+FBgn0043010,Traffic,FBXO45
+FBgn0043010,Traffic,SPSB2
+FBgn0043010,Traffic,SPSB4
+FBgn0043010,Traffic,SPSB1
+FBgn0025637,Traffic,SKP1
+FBgn0011648,Traffic,SMAD1
+FBgn0011648,Traffic,SMAD5
+FBgn0011648,Traffic,SMAD9
+FBgn0011648,Traffic,SMAD3
+FBgn0011648,Traffic,SMAD2
+FBgn0262081,Traffic,CSK
+FBgn0262081,Traffic,MATK
+FBgn0011739,Traffic,LATS2
+FBgn0011739,Traffic,LATS1
+FBgn0011739,Traffic,STK38L
+FBgn0011739,Traffic,STK38
+FBgn0041171,Traffic,FBXW7
+FBgn0039044,Traffic,TP73
+FBgn0039044,Traffic,TP63
+FBgn0039044,Traffic,TP53
+FBgn0262127,Traffic,WWC1
+FBgn0262127,Traffic,WWC2
+FBgn0262127,Traffic,WWC3
+FBgn0013759,Traffic,CASK
+FBgn0013759,Traffic,MPP1
+FBgn0013759,Traffic,MPP6
+FBgn0013759,Traffic,MPP7
+FBgn0013759,Traffic,MPP2
+FBgn0013759,Traffic,MPP3
+FBgn0013759,Traffic,MPP5
+FBgn0013759,Traffic,MPP4
+FBgn0025800,Traffic,SMAD3
+FBgn0025800,Traffic,SMAD2
+FBgn0025800,Traffic,SMAD5
+FBgn0025800,Traffic,SMAD9
+FBgn0025800,Traffic,SMAD1
+FBgn0036666,Traffic,TSG101
+FBgn0036666,Traffic,UEVLD
+FBgn0250788,Traffic,SPTBN1
+FBgn0250788,Traffic,SPTBN2
+FBgn0250788,Traffic,SPTB
+FBgn0250788,Traffic,SPTBN4
+FBgn0250788,Traffic,SPTA1
+FBgn0250788,Traffic,SPTBN5
+FBgn0250788,Traffic,SPTAN1
+FBgn0035533,Traffic,TRIP10
+FBgn0035533,Traffic,FNBP1
+FBgn0035533,Traffic,FNBP1L
+FBgn0015279,Traffic,PIK3CD
+FBgn0015279,Traffic,PIK3CB
+FBgn0015279,Traffic,PIK3CA
+FBgn0015279,Traffic,PIK3CG
+FBgn0030530,Traffic,LIMD1
+FBgn0030530,Traffic,WTIP
+FBgn0030530,Traffic,AJUBA
+FBgn0266557,Traffic,CHD7
+FBgn0266557,Traffic,CHD9
+FBgn0266557,Traffic,CHD6
+FBgn0266557,Traffic,CHD8
+FBgn0030600,Traffic,MYCBP2
+FBgn0261788,Traffic,ANK2
+FBgn0261788,Traffic,ANK3
+FBgn0261788,Traffic,ANK1
+FBgn0250789,Traffic,SPTAN1
+FBgn0250789,Traffic,SPTA1
+FBgn0250789,Traffic,SPTBN2
+FBgn0250789,Traffic,SPTBN1
+FBgn0250789,Traffic,SPTBN5
+FBgn0250789,Traffic,SPTBN4
+FBgn0011570,Traffic,CAPZB
+FBgn0003079,Traffic,BRAF
+FBgn0003079,Traffic,ARAF
+FBgn0003079,Traffic,RAF1
+FBgn0005558,Traffic,PAX6
+FBgn0005558,Traffic,PAX4
+FBgn0005558,Traffic,DUX4L5
+FBgn0005558,Traffic,DUX4L7
+FBgn0005558,Traffic,DUX4L6
+FBgn0005558,Traffic,PAX7
+FBgn0005558,Traffic,PAX3
+FBgn0015778,Traffic,G3BP1
+FBgn0015778,Traffic,G3BP2
+FBgn0035142,Traffic,HIPK2
+FBgn0035142,Traffic,HIPK1
+FBgn0035142,Traffic,HIPK3
+FBgn0035142,Traffic,HIPK4
+FBgn0035142,Traffic,DYRK1B
+FBgn0035142,Traffic,DYRK3
+FBgn0035142,Traffic,DYRK1A
+FBgn0035142,Traffic,DYRK4
+FBgn0035142,Traffic,DYRK2
+FBgn0031006,Traffic,RICTOR
+FBgn0050021,Traffic,MPP7
+FBgn0050021,Traffic,MPP3
+FBgn0050021,Traffic,MPP4
+FBgn0050021,Traffic,MPP5
+FBgn0050021,Traffic,CASK
+FBgn0050021,Traffic,MPP6
+FBgn0050021,Traffic,MPP1
+FBgn0050021,Traffic,MPP2
+FBgn0003520,Traffic,STAU2
+FBgn0003520,Traffic,STAU1
+FBgn0259483,Traffic,MOB4
+FBgn0259483,Traffic,HSPE1-MOB4
+FBgn0038197,Traffic,FOXO4
+FBgn0038197,Traffic,FOXO1
+FBgn0038197,Traffic,FOXO3
+FBgn0038197,Traffic,FOXO6
+FBgn0053193,Traffic,SAV1
+FBgn0020493,Traffic,SMAD7
+FBgn0020493,Traffic,SMAD6
+FBgn0003731,Traffic,ERBB4
+FBgn0003731,Traffic,EGFR
+FBgn0003731,Traffic,ERBB2
+FBgn0003731,Traffic,ERBB3
+FBgn0001122,Traffic,GNAO1
+FBgn0001122,Traffic,GNAI2
+FBgn0001122,Traffic,GNAI1
+FBgn0001122,Traffic,GNAT2
+FBgn0001122,Traffic,GNAT3
+FBgn0001122,Traffic,GNAI3
+FBgn0001122,Traffic,GNAZ
+FBgn0001122,Traffic,GNAT1
+FBgn0041191,Traffic,RHEB
+FBgn0041191,Traffic,RHEBL1
+FBgn0034970,Traffic,YAP1
+FBgn0034970,Traffic,WWTR1
+FBgn0001085,Traffic,FZD1
+FBgn0001085,Traffic,FZD7
+FBgn0001085,Traffic,FZD2
+FBgn0001085,Traffic,FZD6
+FBgn0001085,Traffic,FZD3
+FBgn0001085,Traffic,FZD4
+FBgn0001085,Traffic,FZD8
+FBgn0001085,Traffic,FZD10
+FBgn0001085,Traffic,FZD9
+FBgn0001085,Traffic,FZD5
+FBgn0025790,Traffic,TARDBP
+FBgn0024846,Traffic,MAPK14
+FBgn0024846,Traffic,MAPK11
+FBgn0024846,Traffic,MAPK13
+FBgn0024846,Traffic,MAPK12
+FBgn0024846,Traffic,MAPK15
+FBgn0024846,Traffic,MAPK7
+FBgn0024846,Traffic,MAPK1
+FBgn0024846,Traffic,MAPK3
+FBgn0261456,Traffic,STK3
+FBgn0261456,Traffic,STK4
+FBgn0010379,Traffic,AKT2
+FBgn0010379,Traffic,AKT3
+FBgn0010379,Traffic,AKT1
+FBgn0010379,Traffic,SGK2
+FBgn0010379,Traffic,SGK1
+FBgn0010379,Traffic,RPS6KB1
+FBgn0010379,Traffic,RPS6KB2
+FBgn0010379,Traffic,SGK3
+FBgn0010379,Traffic,RPS6KA1
+FBgn0010379,Traffic,RPS6KA5
+FBgn0010379,Traffic,RPS6KA2
+FBgn0010379,Traffic,RPS6KA4
+FBgn0010379,Traffic,RPS6KA3
+FBgn0033935,Traffic,MAPKAP1
+FBgn0021796,Traffic,MTOR
+FBgn0005198,Traffic,TSC2
+FBgn0026317,Traffic,TSC1
+FBgn0262716,Traffic,ACTR3
+FBgn0262716,Traffic,ACTR3B
+FBgn0262716,Traffic,ACTR3C
+FBgn0003165,Traffic,PUM2
+FBgn0003165,Traffic,PUM1
+FBgn0033539,Traffic,GIT2
+FBgn0033539,Traffic,GIT1
+FBgn0039055,Traffic,RASSF4
+FBgn0039055,Traffic,RASSF2
+FBgn0039055,Traffic,RASSF6
+FBgn0039055,Traffic,CRIP1
+FBgn0039055,Traffic,RASSF3
+FBgn0020386,Traffic,PDPK1
+FBgn0020386,Traffic,PDPK2P
+FBgn0026379,Traffic,PTEN
+FBgn0026379,Traffic,TPTE2
+FBgn0024179,Traffic,BMPR2
+FBgn0024179,Traffic,AMHR2
+FBgn0024179,Traffic,ACVR2A
+FBgn0024179,Traffic,ACVR2B
+FBgn0024179,Traffic,TGFBR2
+FBgn0263111,Traffic,CACNA1B
+FBgn0263111,Traffic,CACNA1A
+FBgn0263111,Traffic,CACNA1E
+FBgn0263111,Traffic,CACNA1C
+FBgn0263111,Traffic,CACNA1S
+FBgn0263111,Traffic,CACNA1D
+FBgn0263111,Traffic,CACNA1F
+FBgn0036372,Traffic,DBNL
+FBgn0036372,Traffic,DBN1
+FBgn0036372,Traffic,MIR6837
+FBgn0002526,Traffic,LAMA5
+FBgn0002526,Traffic,LAMA3
+FBgn0002526,Traffic,LAMA4
+FBgn0002526,Traffic,LAMA2
+FBgn0002526,Traffic,LAMC1
+FBgn0002526,Traffic,LAMA1
+FBgn0267002,Traffic,KIF1B
+FBgn0267002,Traffic,KIF1A
+FBgn0267002,Traffic,KIF1C
+FBgn0267002,Traffic,KIF13B
+FBgn0267002,Traffic,KIF13A
+FBgn0015609,Traffic,CDH23
+FBgn0015609,Traffic,FAT3
+FBgn0015609,Traffic,FAT4
+FBgn0015609,Traffic,FAT1
+FBgn0015609,Traffic,DCHS2
+FBgn0015609,Traffic,DCHS1
+FBgn0015609,Traffic,FAT2
+FBgn0002121,Traffic,LLGL1
+FBgn0002121,Traffic,LLGL2
+FBgn0024277,Traffic,TRIO
+FBgn0024277,Traffic,KALRN
+FBgn0024277,Traffic,ARHGEF25
+FBgn0046704,Traffic,PPFIA2
+FBgn0046704,Traffic,PPFIA1
+FBgn0046704,Traffic,PPFIA3
+FBgn0046704,Traffic,PPFIA4
+FBgn0029840,Traffic,RPTOR
+FBgn0020279,Traffic,UBAP2
+FBgn0020279,Traffic,UBAP2L
+FBgn0035437,Traffic,STRIP1
+FBgn0035437,Traffic,STRIP2
+FBgn0034646,Traffic,RAE1
+FBgn0259108,Traffic,MAP1A
+FBgn0259108,Traffic,MAP1B
+FBgn0259108,Traffic,MAP1S
+FBgn0262937,Traffic,RABGEF1
+FBgn0262937,Traffic,KCTD7
+FBgn0266756,Traffic,SYTL4
+FBgn0266756,Traffic,SYTL5
+FBgn0266756,Traffic,SYTL2
+FBgn0266756,Traffic,SYTL3
+FBgn0266756,Traffic,SYTL1
+FBgn0011300,Traffic,TGFBR1
+FBgn0011300,Traffic,ACVR1C
+FBgn0011300,Traffic,ACVR1B
+FBgn0013726,Traffic,7-Sep
+FBgn0013726,Traffic,2-Sep
+FBgn0013726,Traffic,5-Sep
+FBgn0013726,Traffic,4-Sep
+FBgn0013726,Traffic,6-Sep
+FBgn0013726,Traffic,8-Sep
+FBgn0013726,Traffic,11-Sep
+FBgn0013726,Traffic,10-Sep
+FBgn0015803,Traffic,ARHGEF6
+FBgn0015803,Traffic,ARHGEF7
+FBgn0034135,Traffic,SNTG1
+FBgn0034135,Traffic,SNTG2
+FBgn0026181,Traffic,ROCK2
+FBgn0026181,Traffic,ROCK1
+FBgn0040208,Traffic,KATNAL1
+FBgn0040208,Traffic,KATNA1
+FBgn0040208,Traffic,KATNAL2
+FBgn0003317,Traffic,ACVR1
+FBgn0003317,Traffic,ACVRL1
+FBgn0003317,Traffic,TGFBR1
+FBgn0003317,Traffic,BMPR1A
+FBgn0003317,Traffic,ACVR1C
+FBgn0003317,Traffic,ACVR1B
+FBgn0003317,Traffic,BMPR1B
+FBgn0061469,Traffic,UBE3A
+FBgn0061469,Traffic,HECTD2
+FBgn0039269,Traffic,LIN7B
+FBgn0039269,Traffic,LIN7C
+FBgn0039269,Traffic,LIN7A
+FBgn0039269,Traffic,PDZD11
+FBgn0263933,Traffic,TBL1X
+FBgn0263933,Traffic,TBL1XR1
+FBgn0263933,Traffic,TBL1Y
+FBgn0040230,Traffic,KLHL20
+FBgn0040230,Traffic,KLHL17
+FBgn0011817,Traffic,NLK
+FBgn0037874,Traffic,TPT1
+FBgn0037874,Traffic,TPT1P8
+FBgn0037874,Traffic,FLJ44635
+FBgn0036257,Traffic,ARHGAP1
+FBgn0036257,Traffic,ARHGAP8
+FBgn0036257,Traffic,PRR5-ARHGAP8
+FBgn0037884,Traffic,ARFIP2
+FBgn0037884,Traffic,ARFIP1
+FBgn0034265,Traffic,SNX16
+FBgn0038747,Traffic,ARHGAP17
+FBgn0038747,Traffic,ARHGAP44
+FBgn0038747,Traffic,SH3BP1
+FBgn0038747,Traffic,PDXP
+FBgn0042134,Traffic,CAPRIN1
+FBgn0042134,Traffic,CAPRIN2
+FBgn0013762,Traffic,CDK5
+FBgn0013762,Traffic,CDK2
+FBgn0013762,Traffic,CDK1
+FBgn0013762,Traffic,CDK16
+FBgn0013762,Traffic,CDK18
+FBgn0013762,Traffic,CDK15
+FBgn0013762,Traffic,CDK3
+FBgn0013762,Traffic,CDK14
+FBgn0014133,Traffic,TMEM57
+FBgn0020261,Traffic,XRN1
+FBgn0020261,Traffic,XRN2
+FBgn0039924,Traffic,PIP4K2A
+FBgn0039924,Traffic,PIP4K2B
+FBgn0039924,Traffic,PIP4K2C
+FBgn0039924,Traffic,PIP5K1A
+FBgn0039924,Traffic,PIP5K1C
+FBgn0002791,Traffic,ANAPC2
+FBgn0034720,Traffic,KAZN
+FBgn0011655,Traffic,SMAD4
+FBgn0264959,Traffic,FRK
+FBgn0264959,Traffic,FYN
+FBgn0264959,Traffic,YES1
+FBgn0264959,Traffic,SRC
+FBgn0264959,Traffic,FGR
+FBgn0264959,Traffic,PTK6
+FBgn0264959,Traffic,TYK2
+FBgn0264959,Traffic,JAK1
+FBgn0264959,Traffic,JAK2
+FBgn0264959,Traffic,JAK3
+FBgn0264959,Traffic,BMX
+FBgn0264959,Traffic,LCK
+FBgn0264959,Traffic,BTK
+FBgn0264959,Traffic,TEC
+FBgn0264959,Traffic,HCK
+FBgn0264959,Traffic,LYN
+FBgn0264959,Traffic,TXK
+FBgn0264959,Traffic,BLK
+FBgn0264959,Traffic,ABL2
+FBgn0264959,Traffic,ABL1
+FBgn0264959,Traffic,SRMS
+FBgn0264959,Traffic,ITK
+FBgn0011642,Traffic,LPP
+FBgn0011642,Traffic,TRIP6
+FBgn0011642,Traffic,FBLIM1
+FBgn0011642,Traffic,ZYX
+FBgn0261986,Traffic,RASSF8
+FBgn0261986,Traffic,RASSF7
+FBgn0261524,Traffic,MAP2K6
+FBgn0261524,Traffic,MAP2K3
+FBgn0261524,Traffic,MAP2K4
+FBgn0003205,Traffic,KRAS
+FBgn0003205,Traffic,HRAS
+FBgn0003205,Traffic,NRAS
+FBgn0003205,Traffic,ERAS
+FBgn0003205,Traffic,RRAS2
+FBgn0003205,Traffic,RRAS
+FBgn0003205,Traffic,RAP1A
+FBgn0003205,Traffic,RAP1B
+FBgn0003205,Traffic,MRAS
+FBgn0003205,Traffic,RALB
+FBgn0003205,Traffic,RIT2
+FBgn0003205,Traffic,RIT1
+FBgn0003205,Traffic,RALA
+FBgn0024248,Traffic,IRS1
+FBgn0024248,Traffic,IRS2
+FBgn0024248,Traffic,IRS4
+FBgn0038826,Traffic,SYNCRIP
+FBgn0038826,Traffic,HNRNPR
+FBgn0038826,Traffic,RBM46
+FBgn0038826,Traffic,RBM47
+FBgn0038826,Traffic,A1CF
+FBgn0038826,Traffic,DND1
+FBgn0011742,Traffic,ACTR2
+FBgn0038473,Traffic,GNL3L
+FBgn0038473,Traffic,GNL3
+FBgn0010300,Traffic,TRIM3
+FBgn0010300,Traffic,TRIM2
+FBgn0003964,Traffic,RXRA
+FBgn0003964,Traffic,RXRG
+FBgn0003964,Traffic,RXRB
+FBgn0003964,Traffic,NR2F1
+FBgn0003964,Traffic,NR2F2
+FBgn0003964,Traffic,NR2F6
+FBgn0003964,Traffic,ESRRG
+FBgn0036318,Traffic,WBP2
+FBgn0036318,Traffic,WBP2NL
+FBgn0024836,Traffic,CELSR2
+FBgn0024836,Traffic,CELSR1
+FBgn0024836,Traffic,CELSR3
+FBgn0024836,Traffic,MIR4793
+FBgn0031030,Traffic,TAOK1
+FBgn0031030,Traffic,TAOK3
+FBgn0031030,Traffic,TAOK2
+FBgn0031030,Traffic,MIR4523
+FBgn0086687,Traffic,SCD
+FBgn0086687,Traffic,SCD5
+FBgn0032451,Traffic,NIPA2
+FBgn0032451,Traffic,NIPAL1
+FBgn0032451,Traffic,NIPAL4
+FBgn0032451,Traffic,NIPA1
+FBgn0032451,Traffic,NIPAL3
+FBgn0032451,Traffic,NIPAL2
+FBgn0264607,Signalling,CAMK2D
+FBgn0264607,Signalling,CAMK2A
+FBgn0264607,Signalling,CAMK2G
+FBgn0264607,Signalling,CAMK2B
+FBgn0039904,Signalling,HCFC2
+FBgn0039904,Signalling,HCFC1
+FBgn0261560,Signalling,EIF4EBP2
+FBgn0261560,Signalling,EIF4EBP1
+FBgn0261560,Signalling,EIF4EBP3
+FBgn0041604,Signalling,GPC4
+FBgn0041604,Signalling,GPC6
+FBgn0041604,Signalling,GPC1
+FBgn0041604,Signalling,GPC2
+FBgn0000635,Signalling,NCAM1
+FBgn0000635,Signalling,NCAM2
+FBgn0011259,Signalling,SEMA6D
+FBgn0011259,Signalling,SEMA6A
+FBgn0011259,Signalling,SEMA6B
+FBgn0011259,Signalling,SEMA6C
+FBgn0011260,Signalling,SEMA3A
+FBgn0011260,Signalling,SEMA3F
+FBgn0011260,Signalling,SEMA3C
+FBgn0011260,Signalling,SEMA4C
+FBgn0011260,Signalling,SEMA4A
+FBgn0011260,Signalling,SEMA4D
+FBgn0011260,Signalling,SEMA4G
+FBgn0011260,Signalling,SEMA6B
+FBgn0011260,Signalling,SEMA6D
+FBgn0011260,Signalling,SEMA6A
+FBgn0011260,Signalling,SEMA6C
+FBgn0011260,Signalling,SEMA5A
+FBgn0011260,Signalling,SEMA5B
+FBgn0011260,Signalling,SEMA7A
+FBgn0011260,Signalling,SEMA3E
+FBgn0011260,Signalling,SEMA4F
+FBgn0011260,Signalling,SEMA3D
+FBgn0011260,Signalling,SEMA3G
+FBgn0011260,Signalling,SEMA4B
+FBgn0023215,Signalling,MNT
+FBgn0013733,Signalling,DST
+FBgn0013733,Signalling,MACF1
+FBgn0013733,Signalling,PLEC
+FBgn0013733,Signalling,EVPLL
+FBgn0013733,Signalling,DSP
+FBgn0003716,Signalling,BMPR1B
+FBgn0003716,Signalling,BMPR1A
+FBgn0003716,Signalling,TGFBR1
+FBgn0003716,Signalling,ACVR1
+FBgn0003716,Signalling,ACVRL1
+FBgn0003716,Signalling,ACVR1C
+FBgn0003716,Signalling,ACVR1B
+FBgn0001624,Signalling,DLG1
+FBgn0001624,Signalling,DLG4
+FBgn0001624,Signalling,DLG2
+FBgn0001624,Signalling,DLG3
+FBgn0010415,Signalling,SDC2
+FBgn0010415,Signalling,SDC3
+FBgn0010415,Signalling,SDC4
+FBgn0010415,Signalling,SDC1
+FBgn0037248,Signalling,PPARGC1A
+FBgn0037248,Signalling,PPRC1
+FBgn0037248,Signalling,PPARGC1B
+FBgn0000499,Signalling,DVL2
+FBgn0000499,Signalling,DVL3
+FBgn0000499,Signalling,DVL1
+FBgn0015838,Signalling,VANGL2
+FBgn0015838,Signalling,VANGL1
+FBgn0000464,Signalling,PTPRD
+FBgn0000464,Signalling,PTPRF
+FBgn0000464,Signalling,PTPRS
+FBgn0000464,Signalling,PTPRZ1
+FBgn0000308,Signalling,PFN4
+FBgn0263456,Signalling,FCHSD2
+FBgn0263456,Signalling,FCHSD1
+FBgn0028734,Signalling,FXR1
+FBgn0028734,Signalling,FXR2
+FBgn0028734,Signalling,FMR1
+FBgn0003429,Signalling,KCNMA1
+FBgn0003429,Signalling,KCNU1
+FBgn0000578,Signalling,ENAH
+FBgn0000578,Signalling,EVL
+FBgn0000578,Signalling,VASP
+FBgn0015218,Signalling,EIF4E
+FBgn0015218,Signalling,EIF4E1B
+FBgn0262656,Signalling,MYC
+FBgn0262656,Signalling,MYCN
+FBgn0262656,Signalling,MYCL
+FBgn0260945,Signalling,ULK1
+FBgn0260945,Signalling,ULK2
+FBgn0260945,Signalling,ULK3
+FBgn0043010,Signalling,FBXO45
+FBgn0043010,Signalling,SPSB2
+FBgn0043010,Signalling,SPSB4
+FBgn0043010,Signalling,SPSB1
+FBgn0016131,Signalling,CDK4
+FBgn0016131,Signalling,CDK6
+FBgn0016131,Signalling,CDK2
+FBgn0016131,Signalling,CDK3
+FBgn0039858,Signalling,CCNG1
+FBgn0039858,Signalling,CCNG2
+FBgn0039858,Signalling,CCNI2
+FBgn0039858,Signalling,CCNI
+FBgn0028577,Signalling,PUF60
+FBgn0259168,Signalling,DYRK1A
+FBgn0259168,Signalling,DYRK1B
+FBgn0259168,Signalling,DYRK3
+FBgn0259168,Signalling,HIPK2
+FBgn0259168,Signalling,HIPK1
+FBgn0259168,Signalling,HIPK3
+FBgn0259168,Signalling,DYRK4
+FBgn0259168,Signalling,DYRK2
+FBgn0011648,Signalling,SMAD1
+FBgn0011648,Signalling,SMAD5
+FBgn0011648,Signalling,SMAD9
+FBgn0011648,Signalling,SMAD3
+FBgn0011648,Signalling,SMAD2
+FBgn0086384,Signalling,NF2
+FBgn0086384,Signalling,EZR
+FBgn0086384,Signalling,RDX
+FBgn0086384,Signalling,MSN
+FBgn0035060,Signalling,EPS15L1
+FBgn0035060,Signalling,EPS15
+FBgn0262081,Signalling,CSK
+FBgn0262081,Signalling,MATK
+FBgn0011739,Signalling,LATS2
+FBgn0011739,Signalling,LATS1
+FBgn0011739,Signalling,STK38L
+FBgn0011739,Signalling,STK38
+FBgn0041171,Signalling,FBXW7
+FBgn0013762,Signalling,CDK5
+FBgn0013762,Signalling,CDK2
+FBgn0013762,Signalling,CDK1
+FBgn0013762,Signalling,CDK16
+FBgn0013762,Signalling,CDK18
+FBgn0013762,Signalling,CDK15
+FBgn0013762,Signalling,CDK3
+FBgn0013762,Signalling,CDK14
+FBgn0262127,Signalling,WWC1
+FBgn0262127,Signalling,WWC2
+FBgn0262127,Signalling,WWC3
+FBgn0013759,Signalling,CASK
+FBgn0013759,Signalling,MPP1
+FBgn0013759,Signalling,MPP6
+FBgn0013759,Signalling,MPP7
+FBgn0013759,Signalling,MPP2
+FBgn0013759,Signalling,MPP3
+FBgn0013759,Signalling,MPP5
+FBgn0013759,Signalling,MPP4
+FBgn0025800,Signalling,SMAD3
+FBgn0025800,Signalling,SMAD2
+FBgn0025800,Signalling,SMAD5
+FBgn0025800,Signalling,SMAD9
+FBgn0025800,Signalling,SMAD1
+FBgn0000319,Signalling,CLTC
+FBgn0000319,Signalling,CLTCL1
+FBgn0036666,Signalling,TSG101
+FBgn0036666,Signalling,UEVLD
+FBgn0250788,Signalling,SPTBN1
+FBgn0250788,Signalling,SPTBN2
+FBgn0250788,Signalling,SPTB
+FBgn0250788,Signalling,SPTBN4
+FBgn0250788,Signalling,SPTA1
+FBgn0250788,Signalling,SPTBN5
+FBgn0250788,Signalling,SPTAN1
+FBgn0035533,Signalling,TRIP10
+FBgn0035533,Signalling,FNBP1
+FBgn0035533,Signalling,FNBP1L
+FBgn0030530,Signalling,LIMD1
+FBgn0030530,Signalling,WTIP
+FBgn0030530,Signalling,AJUBA
+FBgn0266557,Signalling,CHD7
+FBgn0266557,Signalling,CHD9
+FBgn0266557,Signalling,CHD6
+FBgn0266557,Signalling,CHD8
+FBgn0030600,Signalling,MYCBP2
+FBgn0039214,Signalling,USP34
+FBgn0261788,Signalling,ANK2
+FBgn0261788,Signalling,ANK3
+FBgn0261788,Signalling,ANK1
+FBgn0250789,Signalling,SPTAN1
+FBgn0250789,Signalling,SPTA1
+FBgn0250789,Signalling,SPTBN2
+FBgn0250789,Signalling,SPTBN1
+FBgn0250789,Signalling,SPTBN5
+FBgn0250789,Signalling,SPTBN4
+FBgn0003392,Signalling,DNM1
+FBgn0003392,Signalling,DNM2
+FBgn0003392,Signalling,DNM3
+FBgn0003392,Signalling,DNM1P34
+FBgn0003392,Signalling,DNM1L
+FBgn0005558,Signalling,PAX6
+FBgn0005558,Signalling,PAX4
+FBgn0005558,Signalling,DUX4L5
+FBgn0005558,Signalling,DUX4L7
+FBgn0005558,Signalling,DUX4L6
+FBgn0005558,Signalling,PAX7
+FBgn0005558,Signalling,PAX3
+FBgn0024273,Signalling,WAS
+FBgn0024273,Signalling,WASL
+FBgn0036510,Signalling,DCUN1D1
+FBgn0036510,Signalling,DCUN1D2
+FBgn0035142,Signalling,HIPK2
+FBgn0035142,Signalling,HIPK1
+FBgn0035142,Signalling,HIPK3
+FBgn0035142,Signalling,HIPK4
+FBgn0035142,Signalling,DYRK1B
+FBgn0035142,Signalling,DYRK3
+FBgn0035142,Signalling,DYRK1A
+FBgn0035142,Signalling,DYRK4
+FBgn0035142,Signalling,DYRK2
+FBgn0266053,Signalling,PATL1
+FBgn0266053,Signalling,PATL2
+FBgn0050021,Signalling,MPP7
+FBgn0050021,Signalling,MPP3
+FBgn0050021,Signalling,MPP4
+FBgn0050021,Signalling,MPP5
+FBgn0050021,Signalling,CASK
+FBgn0050021,Signalling,MPP6
+FBgn0050021,Signalling,MPP1
+FBgn0050021,Signalling,MPP2
+FBgn0266411,Signalling,HIF1A
+FBgn0266411,Signalling,EPAS1
+FBgn0266411,Signalling,HIF3A
+FBgn0038197,Signalling,FOXO4
+FBgn0038197,Signalling,FOXO1
+FBgn0038197,Signalling,FOXO3
+FBgn0038197,Signalling,FOXO6
+FBgn0053193,Signalling,SAV1
+FBgn0020493,Signalling,SMAD7
+FBgn0020493,Signalling,SMAD6
+FBgn0001122,Signalling,GNAO1
+FBgn0001122,Signalling,GNAI2
+FBgn0001122,Signalling,GNAI1
+FBgn0001122,Signalling,GNAT2
+FBgn0001122,Signalling,GNAT3
+FBgn0001122,Signalling,GNAI3
+FBgn0001122,Signalling,GNAZ
+FBgn0001122,Signalling,GNAT1
+FBgn0041191,Signalling,RHEB
+FBgn0041191,Signalling,RHEBL1
+FBgn0001085,Signalling,FZD1
+FBgn0001085,Signalling,FZD7
+FBgn0001085,Signalling,FZD2
+FBgn0001085,Signalling,FZD6
+FBgn0001085,Signalling,FZD3
+FBgn0001085,Signalling,FZD4
+FBgn0001085,Signalling,FZD8
+FBgn0001085,Signalling,FZD10
+FBgn0001085,Signalling,FZD9
+FBgn0001085,Signalling,FZD5
+FBgn0086706,Signalling,ABCE1
+FBgn0025790,Signalling,TARDBP
+FBgn0010379,Signalling,AKT2
+FBgn0010379,Signalling,AKT3
+FBgn0010379,Signalling,AKT1
+FBgn0010379,Signalling,SGK2
+FBgn0010379,Signalling,SGK1
+FBgn0010379,Signalling,RPS6KB1
+FBgn0010379,Signalling,RPS6KB2
+FBgn0010379,Signalling,SGK3
+FBgn0010379,Signalling,RPS6KA1
+FBgn0010379,Signalling,RPS6KA5
+FBgn0010379,Signalling,RPS6KA2
+FBgn0010379,Signalling,RPS6KA4
+FBgn0010379,Signalling,RPS6KA3
+FBgn0024248,Signalling,IRS1
+FBgn0024248,Signalling,IRS2
+FBgn0024248,Signalling,IRS4
+FBgn0021796,Signalling,MTOR
+FBgn0262716,Signalling,ACTR3
+FBgn0262716,Signalling,ACTR3B
+FBgn0262716,Signalling,ACTR3C
+FBgn0003165,Signalling,PUM2
+FBgn0003165,Signalling,PUM1
+FBgn0003964,Signalling,RXRA
+FBgn0003964,Signalling,RXRG
+FBgn0003964,Signalling,RXRB
+FBgn0003964,Signalling,NR2F1
+FBgn0003964,Signalling,NR2F2
+FBgn0003964,Signalling,NR2F6
+FBgn0003964,Signalling,ESRRG
+FBgn0033539,Signalling,GIT2
+FBgn0033539,Signalling,GIT1
+FBgn0039055,Signalling,RASSF4
+FBgn0039055,Signalling,RASSF2
+FBgn0039055,Signalling,RASSF6
+FBgn0039055,Signalling,CRIP1
+FBgn0039055,Signalling,RASSF3
+FBgn0020386,Signalling,PDPK1
+FBgn0020386,Signalling,PDPK2P
+FBgn0026379,Signalling,PTEN
+FBgn0026379,Signalling,TPTE2
+FBgn0034641,Signalling,DCAF1
+FBgn0024179,Signalling,BMPR2
+FBgn0024179,Signalling,AMHR2
+FBgn0024179,Signalling,ACVR2A
+FBgn0024179,Signalling,ACVR2B
+FBgn0024179,Signalling,TGFBR2
+FBgn0038826,Signalling,SYNCRIP
+FBgn0038826,Signalling,HNRNPR
+FBgn0038826,Signalling,RBM46
+FBgn0038826,Signalling,RBM47
+FBgn0038826,Signalling,A1CF
+FBgn0038826,Signalling,DND1
+FBgn0037647,Signalling,RRAGA
+FBgn0037647,Signalling,RRAGB
+FBgn0037874,Signalling,TPT1
+FBgn0037874,Signalling,TPT1P8
+FBgn0037874,Signalling,FLJ44635
+FBgn0020279,Signalling,UBAP2
+FBgn0020279,Signalling,UBAP2L
+FBgn0010300,Signalling,TRIM3
+FBgn0010300,Signalling,TRIM2
+FBgn0042134,Signalling,CAPRIN1
+FBgn0042134,Signalling,CAPRIN2
+FBgn0036372,Signalling,DBNL
+FBgn0036372,Signalling,DBN1
+FBgn0036372,Signalling,MIR6837
+FBgn0259984,Signalling,ADAM10
+FBgn0266672,Signalling,EXOC4
+FBgn0002526,Signalling,LAMA5
+FBgn0002526,Signalling,LAMA3
+FBgn0002526,Signalling,LAMA4
+FBgn0002526,Signalling,LAMA2
+FBgn0002526,Signalling,LAMC1
+FBgn0002526,Signalling,LAMA1
+FBgn0053094,Signalling,PACSIN2
+FBgn0053094,Signalling,PACSIN1
+FBgn0053094,Signalling,PACSIN3
+FBgn0053094,Signalling,ARFGAP3
+FBgn0017581,Signalling,MKNK1
+FBgn0017581,Signalling,MKNK2
+FBgn0046704,Signalling,PPFIA2
+FBgn0046704,Signalling,PPFIA1
+FBgn0046704,Signalling,PPFIA3
+FBgn0046704,Signalling,PPFIA4
+FBgn0003391,Signalling,CDH20
+FBgn0041094,Signalling,DDIT4
+FBgn0041094,Signalling,DDIT4L
+FBgn0029006,Signalling,SMURF2
+FBgn0029006,Signalling,SMURF1
+FBgn0029006,Signalling,ITCH
+FBgn0029006,Signalling,NEDD4L
+FBgn0029006,Signalling,NEDD4
+FBgn0029006,Signalling,WWP2
+FBgn0267002,Signalling,KIF1B
+FBgn0267002,Signalling,KIF1A
+FBgn0267002,Signalling,KIF1C
+FBgn0267002,Signalling,KIF13B
+FBgn0267002,Signalling,KIF13A
+FBgn0015609,Signalling,CDH23
+FBgn0015609,Signalling,FAT3
+FBgn0015609,Signalling,FAT4
+FBgn0015609,Signalling,FAT1
+FBgn0015609,Signalling,DCHS2
+FBgn0015609,Signalling,DCHS1
+FBgn0015609,Signalling,FAT2
+FBgn0036165,Signalling,DDIT4L
+FBgn0036165,Signalling,DDIT4
+FBgn0034646,Signalling,RAE1
+FBgn0259108,Signalling,MAP1A
+FBgn0259108,Signalling,MAP1B
+FBgn0259108,Signalling,MAP1S
+FBgn0266756,Signalling,SYTL4
+FBgn0266756,Signalling,SYTL5
+FBgn0266756,Signalling,SYTL2
+FBgn0266756,Signalling,SYTL3
+FBgn0266756,Signalling,SYTL1
+FBgn0011300,Signalling,TGFBR1
+FBgn0011300,Signalling,ACVR1C
+FBgn0011300,Signalling,ACVR1B
+FBgn0013726,Signalling,7-Sep
+FBgn0013726,Signalling,2-Sep
+FBgn0013726,Signalling,5-Sep
+FBgn0013726,Signalling,4-Sep
+FBgn0013726,Signalling,6-Sep
+FBgn0013726,Signalling,8-Sep
+FBgn0013726,Signalling,11-Sep
+FBgn0013726,Signalling,10-Sep
+FBgn0034135,Signalling,SNTG1
+FBgn0034135,Signalling,SNTG2
+FBgn0262582,Signalling,CIC
+FBgn0040208,Signalling,KATNAL1
+FBgn0040208,Signalling,KATNA1
+FBgn0040208,Signalling,KATNAL2
+FBgn0263289,Signalling,LRRC1
+FBgn0263289,Signalling,SCRIB
+FBgn0003317,Signalling,ACVR1
+FBgn0003317,Signalling,ACVRL1
+FBgn0003317,Signalling,TGFBR1
+FBgn0003317,Signalling,BMPR1A
+FBgn0003317,Signalling,ACVR1C
+FBgn0003317,Signalling,ACVR1B
+FBgn0003317,Signalling,BMPR1B
+FBgn0061469,Signalling,UBE3A
+FBgn0061469,Signalling,HECTD2
+FBgn0039269,Signalling,LIN7B
+FBgn0039269,Signalling,LIN7C
+FBgn0039269,Signalling,LIN7A
+FBgn0039269,Signalling,PDZD11
+FBgn0263933,Signalling,TBL1X
+FBgn0263933,Signalling,TBL1XR1
+FBgn0263933,Signalling,TBL1Y
+FBgn0040230,Signalling,KLHL20
+FBgn0040230,Signalling,KLHL17
+FBgn0011817,Signalling,NLK
+FBgn0002413,Signalling,CSNK1D
+FBgn0002413,Signalling,CSNK1E
+FBgn0002413,Signalling,LOC400927-CSNK1E
+FBgn0002413,Signalling,CSNK1A1
+FBgn0002413,Signalling,CSNK1A1L
+FBgn0037884,Signalling,ARFIP2
+FBgn0037884,Signalling,ARFIP1
+FBgn0034265,Signalling,SNX16
+FBgn0038948,Signalling,JMJD6
+FBgn0025615,Signalling,TOR1A
+FBgn0025615,Signalling,TOR1B
+FBgn0025615,Signalling,TOR2A
+FBgn0025615,Signalling,TOR3A
+FBgn0025615,Signalling,TOR4A
+FBgn0010315,Signalling,CCND2
+FBgn0010315,Signalling,CCND1
+FBgn0010315,Signalling,CCND3
+FBgn0086779,Signalling,CYTH1
+FBgn0086779,Signalling,CYTH3
+FBgn0086779,Signalling,CYTH2
+FBgn0086779,Signalling,CYTH4
+FBgn0005427,Signalling,NRF1
+FBgn0014133,Signalling,TMEM57
+FBgn0020261,Signalling,XRN1
+FBgn0020261,Signalling,XRN2
+FBgn0039924,Signalling,PIP4K2A
+FBgn0039924,Signalling,PIP4K2B
+FBgn0039924,Signalling,PIP4K2C
+FBgn0039924,Signalling,PIP5K1A
+FBgn0039924,Signalling,PIP5K1C
+FBgn0032956,Signalling,CUL2
+FBgn0261986,Signalling,RASSF8
+FBgn0261986,Signalling,RASSF7
+FBgn0002791,Signalling,ANAPC2
+FBgn0033784,Signalling,DCUN1D3
+FBgn0001179,Signalling,ERCC3
+FBgn0034720,Signalling,KAZN
+FBgn0266848,Signalling,DCAF7
+FBgn0011655,Signalling,SMAD4
+FBgn0032221,Signalling,IQCJ-SCHIP1
+FBgn0032221,Signalling,SCHIP1
+FBgn0037265,Signalling,SPG20
+FBgn0011642,Signalling,LPP
+FBgn0011642,Signalling,TRIP6
+FBgn0011642,Signalling,FBLIM1
+FBgn0011642,Signalling,ZYX
+FBgn0029975,Signalling,HSD17B12
+FBgn0029975,Signalling,HSD17B3
+FBgn0029975,Signalling,HSDL1
+FBgn0038167,Signalling,STK11
+FBgn0011742,Signalling,ACTR2
+FBgn0039632,Signalling,CUL5
+FBgn0038473,Signalling,GNL3L
+FBgn0038473,Signalling,GNL3
+FBgn0259176,Signalling,TSC22D1
+FBgn0259176,Signalling,TSC22D2
+FBgn0259176,Signalling,TSC22D4
+FBgn0259176,Signalling,TSC22D3
+FBgn0041092,Signalling,NCOA3
+FBgn0041092,Signalling,NCOA1
+FBgn0041092,Signalling,NCOA2
+FBgn0036448,Signalling,PTPN23
+FBgn0036448,Signalling,PDCD6IP
+FBgn0036318,Signalling,WBP2
+FBgn0036318,Signalling,WBP2NL
+FBgn0024836,Signalling,CELSR2
+FBgn0024836,Signalling,CELSR1
+FBgn0024836,Signalling,CELSR3
+FBgn0024836,Signalling,MIR4793
+FBgn0086687,Signalling,SCD
+FBgn0086687,Signalling,SCD5
+FBgn0263395,Signalling,MAP4K3
+FBgn0263395,Signalling,MAP4K5
+FBgn0263395,Signalling,MAP4K2
+FBgn0263395,Signalling,MAP4K1
+FBgn0032451,Signalling,NIPA2
+FBgn0032451,Signalling,NIPAL1
+FBgn0032451,Signalling,NIPAL4
+FBgn0032451,Signalling,NIPA1
+FBgn0032451,Signalling,NIPAL3
+FBgn0032451,Signalling,NIPAL2
+FBgn0031304,Signalling,TBC1D23
+FBgn0023180,Signalling,ORC6
+FBgn0004390,Signalling,RASA3
+FBgn0004390,Signalling,RASA2
+FBgn0004390,Signalling,RASA4B
+FBgn0004390,Signalling,RASA4
+FBgn0004390,Signalling,RASAL1
+FBgn0000547,Signalling,KIRREL2
+FBgn0000547,Signalling,KIRREL3
+FBgn0000547,Signalling,KIRREL
+FBgn0000547,Signalling,MALT1
+FBgn0033212,Signalling,CARMIL1
+FBgn0033212,Signalling,CARMIL3
+FBgn0033212,Signalling,CARMIL2
+FBgn0261988,Signalling,GRK5
+FBgn0261988,Signalling,GRK4
+FBgn0261988,Signalling,GRK6
+FBgn0261988,Signalling,GRK7
+FBgn0261988,Signalling,GRK1
+FBgn0033402,Signalling,MYD88
+FBgn0024222,Signalling,CHUK
+FBgn0024222,Signalling,IKBKB
+FBgn0042693,Signalling,PPP2R5D
+FBgn0042693,Signalling,PPP2R5C
+FBgn0042693,Signalling,PPP2R5B
+FBgn0042693,Signalling,PPP2R5A
+FBgn0042693,Signalling,PPP2R5E
+FBgn0034259,Signalling,C1QBP
+FBgn0004103,Signalling,PPP1CC
+FBgn0004103,Signalling,PPP1CA
+FBgn0004103,Signalling,PPP1CB
+FBgn0029095,Signalling,EPS8L2
+FBgn0029095,Signalling,EPS8
+FBgn0029095,Signalling,EPS8L1
+FBgn0029095,Signalling,EPS8L3
+FBgn0027492,Signalling,PPP2R5E
+FBgn0027492,Signalling,PPP2R5A
+FBgn0027492,Signalling,PPP2R5B
+FBgn0027492,Signalling,PPP2R5C
+FBgn0027492,Signalling,PPP2R5D
+FBgn0264895,Signalling,RAP1GAP2
+FBgn0264895,Signalling,RAP1GAP
+FBgn0264895,Signalling,SIPA1L3
+FBgn0004859,Signalling,GLI2
+FBgn0004859,Signalling,GLI3
+FBgn0004859,Signalling,GLI1
+FBgn0260439,Signalling,PPP2R1A
+FBgn0260439,Signalling,PPP2R1B
+FBgn0030869,Signalling,SOCS7
+FBgn0030869,Signalling,SOCS6
+FBgn0030869,Signalling,CISH
+FBgn0030869,Signalling,SOCS1
+FBgn0030869,Signalling,SOCS2
+FBgn0030869,Signalling,SOCS3
+FBgn0041100,Signalling,PARK2
+FBgn0004177,Signalling,PPP2CA
+FBgn0004177,Signalling,PPP2CB
+FBgn0035850,Signalling,WIPI2
+FBgn0035850,Signalling,WIPI1
+FBgn0264691,Signalling,MLST8
+FBgn0003366,Signalling,ROS1
+FBgn0003366,Signalling,ALK
+FBgn0003366,Signalling,LTK
+FBgn0033247,Signalling,SEH1L
+FBgn0024509,Signalling,SEC13
+FBgn0033272,Signalling,RRAGC
+FBgn0033272,Signalling,RRAGD
+FBgn0036397,Signalling,NPRL3
+FBgn0030800,Signalling,NPRL2
+FBgn0031399,Signalling,MIOS
+FBgn0260486,Signalling,DOCK9
+FBgn0260486,Signalling,DOCK11
+FBgn0260486,Signalling,DOCK10
+FBgn0260486,Signalling,DOCK7
+FBgn0031216,Signalling,DOCK7
+FBgn0031216,Signalling,DOCK6
+FBgn0031216,Signalling,DOCK8
+FBgn0031216,Signalling,DOCK11
+FBgn0031216,Signalling,DOCK10
+FBgn0031216,Signalling,DOCK9
+FBgn0044452,Signalling,ATG2A
+FBgn0044452,Signalling,ATG2B
+FBgn0259152,Signalling,NEMF
+FBgn0003301,Signalling,ADCY1
+FBgn0003301,Signalling,ADCY3
+FBgn0003301,Signalling,ADCY8
+FBgn0003301,Signalling,ADCY6
+FBgn0003301,Signalling,ADCY4
+FBgn0003301,Signalling,ADCY2
+FBgn0003301,Signalling,ADCY5
+FBgn0003301,Signalling,ADCY7
+FBgn0265597,Signalling,GARNL3
+FBgn0034962,Signalling,LEMD3
+FBgn0034962,Signalling,LEMD2
+FBgn0263593,Signalling,LPIN3
+FBgn0263593,Signalling,LPIN1
+FBgn0263593,Signalling,LPIN2
+FBgn0028484,Signalling,TNK2
+FBgn0028484,Signalling,TNK1
+FBgn0011766,Signalling,E2F3
+FBgn0011766,Signalling,E2F1
+FBgn0011766,Signalling,E2F2
+FBgn0011766,Signalling,E2F6
+FBgn0011766,Signalling,E2F4
+FBgn0011766,Signalling,E2F5
+FBgn0015296,Signalling,SHC1
+FBgn0015296,Signalling,SHC2
+FBgn0015296,Signalling,SHC3
+FBgn0015296,Signalling,SHC4
+FBgn0052406,Signalling,NA
+FBgn0014018,Signalling,NFKB1
+FBgn0014018,Signalling,NFKB2
+FBgn0014018,Signalling,RELB
+FBgn0014018,Signalling,RELA
+FBgn0014018,Signalling,REL
+FBgn0034110,Signalling,ATG9A
+FBgn0034110,Signalling,ATG9B
+FBgn0034110,Signalling,ABCB6
+FBgn0000173,Signalling,UBE2N
+FBgn0000173,Signalling,UBE2NL
+FBgn0035469,Signalling,LAMTOR4
+FBgn0015509,Signalling,CUL1
+FBgn0030613,Signalling,MADD
+FBgn0040344,Signalling,LZTR1
+FBgn0025625,Signalling,SIK2
+FBgn0025625,Signalling,SIK1
+FBgn0025625,Signalling,LOC102724428
+FBgn0034158,Signalling,RALGPS2
+FBgn0034158,Signalling,RALGPS1
+FBgn0265082,Signalling,FARP2
+FBgn0265082,Signalling,FARP1
+FBgn0038504,Signalling,SHOC2
+FBgn0261276,Signalling,OPA1
+FBgn0263987,Signalling,AKAP1
+FBgn0037741,Signalling,TTI1
+FBgn0030812,Signalling,WAC
+FBgn0027518,Signalling,WDR24
+FBgn0264607,NMJ,CAMK2D
+FBgn0264607,NMJ,CAMK2A
+FBgn0264607,NMJ,CAMK2G
+FBgn0264607,NMJ,CAMK2B
+FBgn0015774,NMJ,NTN1
+FBgn0015774,NMJ,NTN3
+FBgn0015774,NMJ,NTN5
+FBgn0015774,NMJ,LAMC1
+FBgn0015774,NMJ,LAMC3
+FBgn0015774,NMJ,NTNG2
+FBgn0015774,NMJ,NTNG1
+FBgn0000547,NMJ,KIRREL2
+FBgn0000547,NMJ,KIRREL3
+FBgn0000547,NMJ,KIRREL
+FBgn0000547,NMJ,MALT1
+FBgn0004647,NMJ,NOTCH1
+FBgn0004647,NMJ,NOTCH2
+FBgn0004647,NMJ,NOTCH3
+FBgn0004647,NMJ,NOTCH4
+FBgn0003371,NMJ,GSK3B
+FBgn0003371,NMJ,GSK3A
+FBgn0000635,NMJ,NCAM1
+FBgn0000635,NMJ,NCAM2
+FBgn0011259,NMJ,SEMA6D
+FBgn0011259,NMJ,SEMA6A
+FBgn0011259,NMJ,SEMA6B
+FBgn0011259,NMJ,SEMA6C
+FBgn0259984,NMJ,ADAM10
+FBgn0011592,NMJ,NEO1
+FBgn0011592,NMJ,DCC
+FBgn0034724,NMJ,PAPLN
+FBgn0034724,NMJ,USH2A
+FBgn0034724,NMJ,KIRREL2
+FBgn0034724,NMJ,LRIT1
+FBgn0034724,NMJ,SDK1
+FBgn0034724,NMJ,IGSF9B
+FBgn0034724,NMJ,LRIT3
+FBgn0034724,NMJ,KIRREL3
+FBgn0034724,NMJ,KIRREL
+FBgn0010905,NMJ,PPP1R9A
+FBgn0010905,NMJ,PPP1R9B
+FBgn0010905,NMJ,SAMD14
+FBgn0011260,NMJ,SEMA3A
+FBgn0011260,NMJ,SEMA3F
+FBgn0011260,NMJ,SEMA3C
+FBgn0011260,NMJ,SEMA4C
+FBgn0011260,NMJ,SEMA4A
+FBgn0011260,NMJ,SEMA4D
+FBgn0011260,NMJ,SEMA4G
+FBgn0011260,NMJ,SEMA6B
+FBgn0011260,NMJ,SEMA6D
+FBgn0011260,NMJ,SEMA6A
+FBgn0011260,NMJ,SEMA6C
+FBgn0011260,NMJ,SEMA5A
+FBgn0011260,NMJ,SEMA5B
+FBgn0011260,NMJ,SEMA7A
+FBgn0011260,NMJ,SEMA3E
+FBgn0011260,NMJ,SEMA4F
+FBgn0011260,NMJ,SEMA3D
+FBgn0011260,NMJ,SEMA3G
+FBgn0011260,NMJ,SEMA4B
+FBgn0004889,NMJ,PPP2R2D
+FBgn0004889,NMJ,PPP2R2A
+FBgn0004889,NMJ,PPP2R2B
+FBgn0004889,NMJ,PPP2R2C
+FBgn0021764,NMJ,SDK2
+FBgn0021764,NMJ,SDK1
+FBgn0003041,NMJ,ECT2
+FBgn0013733,NMJ,DST
+FBgn0013733,NMJ,MACF1
+FBgn0013733,NMJ,PLEC
+FBgn0013733,NMJ,EVPLL
+FBgn0013733,NMJ,DSP
+FBgn0003716,NMJ,BMPR1B
+FBgn0003716,NMJ,BMPR1A
+FBgn0003716,NMJ,TGFBR1
+FBgn0003716,NMJ,ACVR1
+FBgn0003716,NMJ,ACVRL1
+FBgn0003716,NMJ,ACVR1C
+FBgn0003716,NMJ,ACVR1B
+FBgn0001624,NMJ,DLG1
+FBgn0001624,NMJ,DLG4
+FBgn0001624,NMJ,DLG2
+FBgn0001624,NMJ,DLG3
+FBgn0010415,NMJ,SDC2
+FBgn0010415,NMJ,SDC3
+FBgn0010415,NMJ,SDC4
+FBgn0010415,NMJ,SDC1
+FBgn0000575,NMJ,ID4
+FBgn0000575,NMJ,ID1
+FBgn0000575,NMJ,ID2
+FBgn0000575,NMJ,ID3
+FBgn0000499,NMJ,DVL2
+FBgn0000499,NMJ,DVL3
+FBgn0000499,NMJ,DVL1
+FBgn0001324,NMJ,MED12L
+FBgn0001324,NMJ,MED12
+FBgn0015838,NMJ,VANGL2
+FBgn0015838,NMJ,VANGL1
+FBgn0000464,NMJ,PTPRD
+FBgn0000464,NMJ,PTPRF
+FBgn0000464,NMJ,PTPRS
+FBgn0000464,NMJ,PTPRZ1
+FBgn0000629,NMJ,EZH2
+FBgn0000629,NMJ,EZH1
+FBgn0035754,NMJ,MED4
+FBgn0036581,NMJ,MED10
+FBgn0000308,NMJ,PFN4
+FBgn0010333,NMJ,RAC1
+FBgn0010333,NMJ,RAC2
+FBgn0010333,NMJ,RAC3
+FBgn0010333,NMJ,RHOG
+FBgn0010333,NMJ,CDC42
+FBgn0010333,NMJ,RHOJ
+FBgn0040339,NMJ,MED22
+FBgn0036811,NMJ,MED11
+FBgn0024330,NMJ,MED6
+FBgn0000546,NMJ,NR1H3
+FBgn0000546,NMJ,NR1H2
+FBgn0000546,NMJ,NR1H4
+FBgn0001168,NMJ,HES4
+FBgn0001168,NMJ,HES1
+FBgn0001168,NMJ,HES2
+FBgn0001168,NMJ,BHLHE41
+FBgn0001168,NMJ,HES6
+FBgn0001168,NMJ,BHLHE40
+FBgn0001168,NMJ,HEYL
+FBgn0002609,NMJ,HES6
+FBgn0002609,NMJ,HES1
+FBgn0002609,NMJ,HES4
+FBgn0002609,NMJ,BHLHE41
+FBgn0002609,NMJ,HES2
+FBgn0002609,NMJ,BHLHE40
+FBgn0014011,NMJ,RAC1
+FBgn0014011,NMJ,RAC2
+FBgn0014011,NMJ,RAC3
+FBgn0014011,NMJ,RHOG
+FBgn0014011,NMJ,CDC42
+FBgn0014011,NMJ,RHOJ
+FBgn0267698,NMJ,PAK1
+FBgn0267698,NMJ,PAK3
+FBgn0267698,NMJ,PAK2
+FBgn0263456,NMJ,FCHSD2
+FBgn0263456,NMJ,FCHSD1
+FBgn0010341,NMJ,CDC42
+FBgn0010341,NMJ,RHOJ
+FBgn0010341,NMJ,RHOQ
+FBgn0010341,NMJ,RHOG
+FBgn0010341,NMJ,RAC1
+FBgn0010341,NMJ,RAC3
+FBgn0010341,NMJ,RAC2
+FBgn0028734,NMJ,FXR1
+FBgn0028734,NMJ,FXR2
+FBgn0028734,NMJ,FMR1
+FBgn0003410,NMJ,SIAH1
+FBgn0003410,NMJ,SIAH2
+FBgn0003410,NMJ,SIAH3
+FBgn0003870,NMJ,ZBTB45
+FBgn0003870,NMJ,ZBTB24
+FBgn0003870,NMJ,ZBTB9
+FBgn0004419,NMJ,DDX6
+FBgn0003429,NMJ,KCNMA1
+FBgn0003429,NMJ,KCNU1
+FBgn0262733,NMJ,SRC
+FBgn0262733,NMJ,FYN
+FBgn0262733,NMJ,FGR
+FBgn0262733,NMJ,FRK
+FBgn0262733,NMJ,YES1
+FBgn0262733,NMJ,LCK
+FBgn0262733,NMJ,HCK
+FBgn0262733,NMJ,LYN
+FBgn0262733,NMJ,BLK
+FBgn0262733,NMJ,SLA
+FBgn0262733,NMJ,SLA2
+FBgn0262733,NMJ,PTK6
+FBgn0262733,NMJ,TYK2
+FBgn0262733,NMJ,JAK1
+FBgn0262733,NMJ,JAK2
+FBgn0262733,NMJ,JAK3
+FBgn0262733,NMJ,BMX
+FBgn0262733,NMJ,BTK
+FBgn0262733,NMJ,TEC
+FBgn0262733,NMJ,TXK
+FBgn0262733,NMJ,ABL1
+FBgn0262733,NMJ,ABL2
+FBgn0262733,NMJ,SRMS
+FBgn0262733,NMJ,ITK
+FBgn0261885,NMJ,ARID1A
+FBgn0261885,NMJ,ARID1B
+FBgn0261885,NMJ,ARID3C
+FBgn0261885,NMJ,ARID3B
+FBgn0261885,NMJ,ARID3A
+FBgn0002783,NMJ,SMARCC2
+FBgn0002783,NMJ,SMARCC1
+FBgn0000212,NMJ,SMARCA2
+FBgn0000212,NMJ,SMARCA4
+FBgn0000578,NMJ,ENAH
+FBgn0000578,NMJ,EVL
+FBgn0000578,NMJ,VASP
+FBgn0262656,NMJ,MYC
+FBgn0262656,NMJ,MYCN
+FBgn0262656,NMJ,MYCL
+FBgn0005631,NMJ,ROBO2
+FBgn0005631,NMJ,ROBO1
+FBgn0005631,NMJ,ROBO3
+FBgn0005631,NMJ,IGDCC3
+FBgn0005631,NMJ,ROBO4
+FBgn0000017,NMJ,ABL2
+FBgn0000017,NMJ,ABL1
+FBgn0015805,NMJ,HDAC1
+FBgn0015805,NMJ,HDAC2
+FBgn0015805,NMJ,HDAC3
+FBgn0261854,NMJ,PRKCI
+FBgn0261854,NMJ,PRKCZ
+FBgn0036257,NMJ,ARHGAP1
+FBgn0036257,NMJ,ARHGAP8
+FBgn0036257,NMJ,PRR5-ARHGAP8
+FBgn0043010,NMJ,FBXO45
+FBgn0043010,NMJ,SPSB2
+FBgn0043010,NMJ,SPSB4
+FBgn0043010,NMJ,SPSB1
+FBgn0016081,NMJ,FRYL
+FBgn0016081,NMJ,FRY
+FBgn0025637,NMJ,SKP1
+FBgn0259481,NMJ,MOB2
+FBgn0259168,NMJ,DYRK1A
+FBgn0259168,NMJ,DYRK1B
+FBgn0259168,NMJ,DYRK3
+FBgn0259168,NMJ,HIPK2
+FBgn0259168,NMJ,HIPK1
+FBgn0259168,NMJ,HIPK3
+FBgn0259168,NMJ,DYRK4
+FBgn0259168,NMJ,DYRK2
+FBgn0011648,NMJ,SMAD1
+FBgn0011648,NMJ,SMAD5
+FBgn0011648,NMJ,SMAD9
+FBgn0011648,NMJ,SMAD3
+FBgn0011648,NMJ,SMAD2
+FBgn0086384,NMJ,NF2
+FBgn0086384,NMJ,EZR
+FBgn0086384,NMJ,RDX
+FBgn0086384,NMJ,MSN
+FBgn0035060,NMJ,EPS15L1
+FBgn0035060,NMJ,EPS15
+FBgn0011739,NMJ,LATS2
+FBgn0011739,NMJ,LATS1
+FBgn0011739,NMJ,STK38L
+FBgn0011739,NMJ,STK38
+FBgn0041171,NMJ,FBXW7
+FBgn0039044,NMJ,TP73
+FBgn0039044,NMJ,TP63
+FBgn0039044,NMJ,TP53
+FBgn0032956,NMJ,CUL2
+FBgn0010113,NMJ,HECA
+FBgn0262127,NMJ,WWC1
+FBgn0262127,NMJ,WWC2
+FBgn0262127,NMJ,WWC3
+FBgn0003118,NMJ,ETS1
+FBgn0003118,NMJ,ETS2
+FBgn0003118,NMJ,ETV2
+FBgn0010105,NMJ,NA
+FBgn0004595,NMJ,PROX1
+FBgn0004595,NMJ,PROX2
+FBgn0013759,NMJ,CASK
+FBgn0013759,NMJ,MPP1
+FBgn0013759,NMJ,MPP6
+FBgn0013759,NMJ,MPP7
+FBgn0013759,NMJ,MPP2
+FBgn0013759,NMJ,MPP3
+FBgn0013759,NMJ,MPP5
+FBgn0013759,NMJ,MPP4
+FBgn0025800,NMJ,SMAD3
+FBgn0025800,NMJ,SMAD2
+FBgn0025800,NMJ,SMAD5
+FBgn0025800,NMJ,SMAD9
+FBgn0025800,NMJ,SMAD1
+FBgn0023388,NMJ,ITSN2
+FBgn0023388,NMJ,ITSN1
+FBgn0250788,NMJ,SPTBN1
+FBgn0250788,NMJ,SPTBN2
+FBgn0250788,NMJ,SPTB
+FBgn0250788,NMJ,SPTBN4
+FBgn0250788,NMJ,SPTA1
+FBgn0250788,NMJ,SPTBN5
+FBgn0250788,NMJ,SPTAN1
+FBgn0035533,NMJ,TRIP10
+FBgn0035533,NMJ,FNBP1
+FBgn0035533,NMJ,FNBP1L
+FBgn0015279,NMJ,PIK3CD
+FBgn0015279,NMJ,PIK3CB
+FBgn0015279,NMJ,PIK3CA
+FBgn0015279,NMJ,PIK3CG
+FBgn0004876,NMJ,TESK2
+FBgn0004876,NMJ,TESK1
+FBgn0261797,NMJ,DYNC1H1
+FBgn0261797,NMJ,DNAH12
+FBgn0261797,NMJ,DNAH8
+FBgn0261797,NMJ,DNAH3
+FBgn0261797,NMJ,DNAH1
+FBgn0261797,NMJ,DNAH7
+FBgn0261797,NMJ,DNAH6
+FBgn0261797,NMJ,DNAH11
+FBgn0261797,NMJ,DNAH10
+FBgn0261797,NMJ,DNAH17
+FBgn0261797,NMJ,DNAH2
+FBgn0261797,NMJ,DYNC2H1
+FBgn0261797,NMJ,DNAH5
+FBgn0261797,NMJ,DNAH9
+FBgn0266557,NMJ,CHD7
+FBgn0266557,NMJ,CHD9
+FBgn0266557,NMJ,CHD6
+FBgn0266557,NMJ,CHD8
+FBgn0030600,NMJ,MYCBP2
+FBgn0003345,NMJ,TEAD1
+FBgn0003345,NMJ,TEAD3
+FBgn0003345,NMJ,TEAD2
+FBgn0003345,NMJ,TEAD4
+FBgn0261788,NMJ,ANK2
+FBgn0261788,NMJ,ANK3
+FBgn0261788,NMJ,ANK1
+FBgn0002526,NMJ,LAMA5
+FBgn0002526,NMJ,LAMA3
+FBgn0002526,NMJ,LAMA4
+FBgn0002526,NMJ,LAMA2
+FBgn0002526,NMJ,LAMC1
+FBgn0002526,NMJ,LAMA1
+FBgn0026375,NMJ,ARHGAP35
+FBgn0026375,NMJ,ARHGAP5
+FBgn0051721,NMJ,TRIM67
+FBgn0051721,NMJ,TRIM9
+FBgn0051721,NMJ,TRIM46
+FBgn0051721,NMJ,TRIM36
+FBgn0051721,NMJ,TRIM25
+FBgn0051721,NMJ,FSD1
+FBgn0051721,NMJ,MID2
+FBgn0051721,NMJ,FSD1L
+FBgn0051721,NMJ,TRIM63
+FBgn0051721,NMJ,TRIM54
+FBgn0051721,NMJ,TRIM55
+FBgn0051721,NMJ,TRIM59
+FBgn0051721,NMJ,MID1
+FBgn0004657,NMJ,ITGB1
+FBgn0004657,NMJ,ITGB2
+FBgn0004657,NMJ,ITGB7
+FBgn0004657,NMJ,ITGB3
+FBgn0004657,NMJ,ITGB4
+FBgn0004657,NMJ,ITGB5
+FBgn0004657,NMJ,ITGB6
+FBgn0004657,NMJ,ITGB8
+FBgn0004657,NMJ,ITGBL1
+FBgn0011760,NMJ,DYNLL2
+FBgn0011760,NMJ,DYNLL1
+FBgn0250789,NMJ,SPTAN1
+FBgn0250789,NMJ,SPTA1
+FBgn0250789,NMJ,SPTBN2
+FBgn0250789,NMJ,SPTBN1
+FBgn0250789,NMJ,SPTBN5
+FBgn0250789,NMJ,SPTBN4
+FBgn0053208,NMJ,MICAL2
+FBgn0053208,NMJ,MICAL1
+FBgn0053208,NMJ,MICAL3
+FBgn0011570,NMJ,CAPZB
+FBgn0003079,NMJ,BRAF
+FBgn0003079,NMJ,ARAF
+FBgn0003079,NMJ,RAF1
+FBgn0004636,NMJ,RAP1A
+FBgn0004636,NMJ,RAP1B
+FBgn0004636,NMJ,RRAS2
+FBgn0004636,NMJ,RRAS
+FBgn0004636,NMJ,KRAS
+FBgn0004636,NMJ,HRAS
+FBgn0004636,NMJ,RAP2B
+FBgn0004636,NMJ,RAP2A
+FBgn0004636,NMJ,RAP2C
+FBgn0259174,NMJ,NEDD4L
+FBgn0259174,NMJ,NEDD4
+FBgn0259174,NMJ,ITCH
+FBgn0259174,NMJ,WWP2
+FBgn0259174,NMJ,WWP1
+FBgn0259174,NMJ,SMURF2
+FBgn0259174,NMJ,SMURF1
+FBgn0040752,NMJ,SHANK1
+FBgn0040752,NMJ,SHANK2
+FBgn0040752,NMJ,SHANK3
+FBgn0023172,NMJ,ARHGEF12
+FBgn0023172,NMJ,ARHGEF11
+FBgn0023172,NMJ,ARHGEF1
+FBgn0044826,NMJ,PAK1
+FBgn0044826,NMJ,PAK3
+FBgn0044826,NMJ,PAK2
+FBgn0025740,NMJ,PLXNB3
+FBgn0025740,NMJ,PLXND1
+FBgn0025740,NMJ,PLXNB1
+FBgn0025740,NMJ,PLXNB2
+FBgn0025740,NMJ,PLXNC1
+FBgn0025740,NMJ,PLXNA2
+FBgn0025740,NMJ,PLXNA4
+FBgn0025740,NMJ,PLXNA1
+FBgn0025740,NMJ,PLXNA3
+FBgn0024273,NMJ,WAS
+FBgn0024273,NMJ,WASL
+FBgn0026181,NMJ,ROCK2
+FBgn0026181,NMJ,ROCK1
+FBgn0025741,NMJ,PLXNA2
+FBgn0025741,NMJ,PLXNA4
+FBgn0025741,NMJ,PLXNA1
+FBgn0025741,NMJ,PLXNA3
+FBgn0025741,NMJ,PLXNB3
+FBgn0025741,NMJ,PLXND1
+FBgn0025741,NMJ,PLXNB2
+FBgn0025741,NMJ,PLXNB1
+FBgn0024277,NMJ,TRIO
+FBgn0024277,NMJ,KALRN
+FBgn0024277,NMJ,ARHGEF25
+FBgn0004102,NMJ,OTX1
+FBgn0004102,NMJ,OTX2
+FBgn0004102,NMJ,CRX
+FBgn0004102,NMJ,ARGFX
+FBgn0031006,NMJ,RICTOR
+FBgn0050021,NMJ,MPP7
+FBgn0050021,NMJ,MPP3
+FBgn0050021,NMJ,MPP4
+FBgn0050021,NMJ,MPP5
+FBgn0050021,NMJ,CASK
+FBgn0050021,NMJ,MPP6
+FBgn0050021,NMJ,MPP1
+FBgn0050021,NMJ,MPP2
+FBgn0025463,NMJ,SMARCD1
+FBgn0025463,NMJ,SMARCD3
+FBgn0025463,NMJ,SMARCD2
+FBgn0041184,NMJ,SOCS4
+FBgn0041184,NMJ,SOCS5
+FBgn0003520,NMJ,STAU2
+FBgn0003520,NMJ,STAU1
+FBgn0015509,NMJ,CUL1
+FBgn0259483,NMJ,MOB4
+FBgn0259483,NMJ,HSPE1-MOB4
+FBgn0011715,NMJ,SMARCB1
+FBgn0005536,NMJ,PPP1R12B
+FBgn0005536,NMJ,PPP1R12A
+FBgn0005536,NMJ,PPP1R12C
+FBgn0005536,NMJ,PPP1R27
+FBgn0053193,NMJ,SAV1
+FBgn0046704,NMJ,PPFIA2
+FBgn0046704,NMJ,PPFIA1
+FBgn0046704,NMJ,PPFIA3
+FBgn0046704,NMJ,PPFIA4
+FBgn0003744,NMJ,STK38L
+FBgn0003744,NMJ,STK38
+FBgn0003744,NMJ,LATS2
+FBgn0003744,NMJ,LATS1
+FBgn0003256,NMJ,MAPK1
+FBgn0003256,NMJ,MAPK3
+FBgn0003256,NMJ,MAPK7
+FBgn0003256,NMJ,MAPK15
+FBgn0003256,NMJ,MAPK11
+FBgn0003256,NMJ,MAPK13
+FBgn0003256,NMJ,MAPK14
+FBgn0003256,NMJ,MAPK12
+FBgn0262866,NMJ,RPS6KA3
+FBgn0262866,NMJ,RPS6KA2
+FBgn0262866,NMJ,RPS6KA1
+FBgn0262866,NMJ,RPS6KA6
+FBgn0262866,NMJ,RPS6KB1
+FBgn0262866,NMJ,RPS6KB2
+FBgn0262866,NMJ,AKT1
+FBgn0262866,NMJ,AKT2
+FBgn0262866,NMJ,SGK2
+FBgn0262866,NMJ,RPS6KA5
+FBgn0262866,NMJ,AKT3
+FBgn0262866,NMJ,SGK1
+FBgn0262866,NMJ,RPS6KA4
+FBgn0020493,NMJ,SMAD7
+FBgn0020493,NMJ,SMAD6
+FBgn0039213,NMJ,ATL2
+FBgn0039213,NMJ,ATL1
+FBgn0039213,NMJ,ATL3
+FBgn0039213,NMJ,RNF112
+FBgn0041191,NMJ,RHEB
+FBgn0041191,NMJ,RHEBL1
+FBgn0034970,NMJ,YAP1
+FBgn0034970,NMJ,WWTR1
+FBgn0001085,NMJ,FZD1
+FBgn0001085,NMJ,FZD7
+FBgn0001085,NMJ,FZD2
+FBgn0001085,NMJ,FZD6
+FBgn0001085,NMJ,FZD3
+FBgn0001085,NMJ,FZD4
+FBgn0001085,NMJ,FZD8
+FBgn0001085,NMJ,FZD10
+FBgn0001085,NMJ,FZD9
+FBgn0001085,NMJ,FZD5
+FBgn0033159,NMJ,DSCAML1
+FBgn0033159,NMJ,DSCAM
+FBgn0010348,NMJ,ARF1
+FBgn0010348,NMJ,ARF3
+FBgn0010348,NMJ,ARL17B
+FBgn0010348,NMJ,ARF4
+FBgn0010348,NMJ,ARF5
+FBgn0010348,NMJ,ARL17A
+FBgn0010348,NMJ,MIR3620
+FBgn0025790,NMJ,TARDBP
+FBgn0261456,NMJ,STK3
+FBgn0261456,NMJ,STK4
+FBgn0265297,NMJ,PABPC1
+FBgn0265297,NMJ,PABPC4
+FBgn0265297,NMJ,PABPC3
+FBgn0265297,NMJ,PABPC1L
+FBgn0265297,NMJ,PABPC5
+FBgn0265297,NMJ,PABPC4L
+FBgn0265297,NMJ,PABPC1L2B
+FBgn0265297,NMJ,PABPC1L2A
+FBgn0010379,NMJ,AKT2
+FBgn0010379,NMJ,AKT3
+FBgn0010379,NMJ,AKT1
+FBgn0010379,NMJ,SGK2
+FBgn0010379,NMJ,SGK1
+FBgn0010379,NMJ,RPS6KB1
+FBgn0010379,NMJ,RPS6KB2
+FBgn0010379,NMJ,SGK3
+FBgn0010379,NMJ,RPS6KA1
+FBgn0010379,NMJ,RPS6KA5
+FBgn0010379,NMJ,RPS6KA2
+FBgn0010379,NMJ,RPS6KA4
+FBgn0010379,NMJ,RPS6KA3
+FBgn0004395,NMJ,UNK
+FBgn0004395,NMJ,UNKL
+FBgn0033935,NMJ,MAPKAP1
+FBgn0021796,NMJ,MTOR
+FBgn0005198,NMJ,TSC2
+FBgn0262716,NMJ,ACTR3
+FBgn0262716,NMJ,ACTR3B
+FBgn0262716,NMJ,ACTR3C
+FBgn0001108,NMJ,DCTN1
+FBgn0003165,NMJ,PUM2
+FBgn0003165,NMJ,PUM1
+FBgn0029688,NMJ,CEP250
+FBgn0029688,NMJ,TNIP2
+FBgn0029688,NMJ,GOLGA4
+FBgn0029688,NMJ,CENPE
+FBgn0029688,NMJ,CENPF
+FBgn0029688,NMJ,GOLGB1
+FBgn0003317,NMJ,ACVR1
+FBgn0003317,NMJ,ACVRL1
+FBgn0003317,NMJ,TGFBR1
+FBgn0003317,NMJ,BMPR1A
+FBgn0003317,NMJ,ACVR1C
+FBgn0003317,NMJ,ACVR1B
+FBgn0003317,NMJ,BMPR1B
+FBgn0014388,NMJ,SPRY2
+FBgn0014388,NMJ,SPRY4
+FBgn0014388,NMJ,SPRY3
+FBgn0014388,NMJ,SPRY1
+FBgn0019624,NMJ,COX5A
+FBgn0036059,NMJ,NDEL1
+FBgn0036059,NMJ,NDE1
+FBgn0015754,NMJ,PAFAH1B1
+FBgn0026379,NMJ,PTEN
+FBgn0026379,NMJ,TPTE2
+FBgn0024179,NMJ,BMPR2
+FBgn0024179,NMJ,AMHR2
+FBgn0024179,NMJ,ACVR2A
+FBgn0024179,NMJ,ACVR2B
+FBgn0024179,NMJ,TGFBR2
+FBgn0038816,NMJ,LRRK1
+FBgn0038816,NMJ,LRRK2
+FBgn0263111,NMJ,CACNA1B
+FBgn0263111,NMJ,CACNA1A
+FBgn0263111,NMJ,CACNA1E
+FBgn0263111,NMJ,CACNA1C
+FBgn0263111,NMJ,CACNA1S
+FBgn0263111,NMJ,CACNA1D
+FBgn0263111,NMJ,CACNA1F
+FBgn0036372,NMJ,DBNL
+FBgn0036372,NMJ,DBN1
+FBgn0036372,NMJ,MIR6837
+FBgn0034720,NMJ,KAZN
+FBgn0267002,NMJ,KIF1B
+FBgn0267002,NMJ,KIF1A
+FBgn0267002,NMJ,KIF1C
+FBgn0267002,NMJ,KIF13B
+FBgn0267002,NMJ,KIF13A
+FBgn0011300,NMJ,TGFBR1
+FBgn0011300,NMJ,ACVR1C
+FBgn0011300,NMJ,ACVR1B
+FBgn0015609,NMJ,CDH23
+FBgn0015609,NMJ,FAT3
+FBgn0015609,NMJ,FAT4
+FBgn0015609,NMJ,FAT1
+FBgn0015609,NMJ,DCHS2
+FBgn0015609,NMJ,DCHS1
+FBgn0015609,NMJ,FAT2
+FBgn0266464,NMJ,NSF
+FBgn0037375,NMJ,KATNAL1
+FBgn0037375,NMJ,KATNA1
+FBgn0037375,NMJ,KATNAL2
+FBgn0005672,NMJ,TRADD
+FBgn0266672,NMJ,EXOC4
+FBgn0039141,NMJ,SPAST
+FBgn0039141,NMJ,FIGNL1
+FBgn0261649,NMJ,NA
+FBgn0010194,NMJ,WNT5B
+FBgn0010194,NMJ,WNT5A
+FBgn0010194,NMJ,WNT4
+FBgn0010194,NMJ,WNT1
+FBgn0010194,NMJ,WNT9A
+FBgn0010194,NMJ,WNT10B
+FBgn0010194,NMJ,WNT7A
+FBgn0010194,NMJ,WNT2
+FBgn0010194,NMJ,WNT11
+FBgn0010194,NMJ,WNT7B
+FBgn0010194,NMJ,WNT2B
+FBgn0010194,NMJ,WNT6
+FBgn0010194,NMJ,WNT10A
+FBgn0010194,NMJ,WNT3
+FBgn0010194,NMJ,WNT16
+FBgn0010194,NMJ,WNT3A
+FBgn0010194,NMJ,WNT9B
+FBgn0010194,NMJ,WNT8A
+FBgn0010194,NMJ,WNT8B
+FBgn0035437,NMJ,STRIP1
+FBgn0035437,NMJ,STRIP2
+FBgn0001180,NMJ,IKZF5
+FBgn0001180,NMJ,ZNF80
+FBgn0001180,NMJ,ZNF827
+FBgn0001180,NMJ,REST
+FBgn0001180,NMJ,ZNF513
+FBgn0001180,NMJ,IKZF4
+FBgn0034697,NMJ,GOLGA2
+FBgn0034697,NMJ,GOLGA6C
+FBgn0034697,NMJ,GOLGA6B
+FBgn0034697,NMJ,GOLGA8M
+FBgn0034697,NMJ,GOLGA8A
+FBgn0034697,NMJ,GOLGA6A
+FBgn0034697,NMJ,GOLGA8N
+FBgn0034697,NMJ,GOLGA8H
+FBgn0034697,NMJ,GOLGA8B
+FBgn0034697,NMJ,GOLGA8J
+FBgn0034697,NMJ,GOLGA8O
+FBgn0034697,NMJ,GOLGA8K
+FBgn0034697,NMJ,GOLGA6D
+FBgn0034697,NMJ,GOLGA6L4
+FBgn0034697,NMJ,GOLGA6L9
+FBgn0034697,NMJ,GOLGA6L10
+FBgn0034697,NMJ,GOLGA6L2
+FBgn0034697,NMJ,GOLGA6L6
+FBgn0040336,NMJ,BSCL2
+FBgn0011829,NMJ,RET
+FBgn0011829,NMJ,FGFR4
+FBgn0011829,NMJ,FGFR1
+FBgn0011829,NMJ,FGFR3
+FBgn0011829,NMJ,FGFR2
+FBgn0266450,NMJ,GTF3A
+FBgn0266450,NMJ,ZNF658
+FBgn0266450,NMJ,ZFP1
+FBgn0266450,NMJ,ZNF32
+FBgn0266450,NMJ,BCL11B
+FBgn0266450,NMJ,ZNF169
+FBgn0266450,NMJ,ZNF132
+FBgn0266450,NMJ,BCL6B
+FBgn0266450,NMJ,ZNF143
+FBgn0266450,NMJ,ZNF530
+FBgn0266450,NMJ,ZNF417
+FBgn0266450,NMJ,ZBTB7A
+FBgn0266450,NMJ,ZNF358
+FBgn0266450,NMJ,ZNF131
+FBgn0266450,NMJ,ZBTB49
+FBgn0266450,NMJ,ZNF418
+FBgn0266450,NMJ,ZSCAN10
+FBgn0266450,NMJ,GFI1
+FBgn0266450,NMJ,REPIN1
+FBgn0266450,NMJ,ZBTB17
+FBgn0266450,NMJ,ZBTB47
+FBgn0266450,NMJ,ZBTB48
+FBgn0266450,NMJ,ZBTB16
+FBgn0266450,NMJ,PATZ1
+FBgn0266450,NMJ,GLI4
+FBgn0266450,NMJ,ZNF467
+FBgn0266450,NMJ,ZBTB7B
+FBgn0266450,NMJ,ZNF835
+FBgn0266450,NMJ,ZNF569
+FBgn0266450,NMJ,ZBTB41
+FBgn0266450,NMJ,GFI1B
+FBgn0266450,NMJ,ZNF652
+FBgn0266450,NMJ,ZBTB11
+FBgn0266450,NMJ,ZBTB7C
+FBgn0266450,NMJ,ZBTB24
+FBgn0053094,NMJ,PACSIN2
+FBgn0053094,NMJ,PACSIN1
+FBgn0053094,NMJ,PACSIN3
+FBgn0053094,NMJ,ARFGAP3
+FBgn0002973,NMJ,NUMBL
+FBgn0002973,NMJ,NUMB
+FBgn0037891,NMJ,DLST
+FBgn0037262,NMJ,MED31
+FBgn0000414,NMJ,DAB1
+FBgn0000414,NMJ,DAB2
+FBgn0021768,NMJ,NUDC
+FBgn0021768,NMJ,NUDCD3
+FBgn0011785,NMJ,PHIP
+FBgn0011785,NMJ,BRWD3
+FBgn0011785,NMJ,BRWD1
+FBgn0002121,NMJ,LLGL1
+FBgn0002121,NMJ,LLGL2
+FBgn0029840,NMJ,RPTOR
+FBgn0002638,NMJ,RCC1
+FBgn0034646,NMJ,RAE1
+FBgn0259108,NMJ,MAP1A
+FBgn0259108,NMJ,MAP1B
+FBgn0259108,NMJ,MAP1S
+FBgn0003416,NMJ,PLCG1
+FBgn0003416,NMJ,PLCG2
+FBgn0085447,NMJ,TIAM1
+FBgn0085447,NMJ,TIAM2
+FBgn0261931,NMJ,HECW2
+FBgn0261931,NMJ,HECW1
+FBgn0040372,NMJ,EHMT2
+FBgn0040372,NMJ,EHMT1
+FBgn0040372,NMJ,SUV39H2
+FBgn0040372,NMJ,SUV39H1
+FBgn0032833,NMJ,COX4I1
+FBgn0032833,NMJ,COX4I2
+FBgn0035205,NMJ,CTR9
+FBgn0034135,NMJ,SNTG1
+FBgn0034135,NMJ,SNTG2
+FBgn0005427,NMJ,NRF1
+FBgn0040208,NMJ,KATNAL1
+FBgn0040208,NMJ,KATNA1
+FBgn0040208,NMJ,KATNAL2
+FBgn0266053,NMJ,PATL1
+FBgn0266053,NMJ,PATL2
+FBgn0010762,NMJ,GATAD2B
+FBgn0010762,NMJ,GATAD2A
+FBgn0031461,NMJ,TGFB1
+FBgn0031461,NMJ,INHBE
+FBgn0031461,NMJ,INHBC
+FBgn0031461,NMJ,TGFB2
+FBgn0031461,NMJ,INHBB
+FBgn0031461,NMJ,INHBA
+FBgn0031461,NMJ,TGFB3
+FBgn0029157,NMJ,SSH2
+FBgn0029157,NMJ,SSH3
+FBgn0029157,NMJ,SSH1
+FBgn0029157,NMJ,DUSP8
+FBgn0029157,NMJ,DUSP4
+FBgn0029157,NMJ,DUSP16
+FBgn0029157,NMJ,DUSP1
+FBgn0029157,NMJ,DUSP6
+FBgn0029157,NMJ,DUSP18
+FBgn0029157,NMJ,DUSP7
+FBgn0029157,NMJ,DUSP10
+FBgn0029157,NMJ,DUSP2
+FBgn0029157,NMJ,DUSP27
+FBgn0029157,NMJ,STYX
+FBgn0029157,NMJ,DUSP5
+FBgn0029157,NMJ,DUSP3
+FBgn0029157,NMJ,DUSP19
+FBgn0029157,NMJ,DUPD1
+FBgn0029157,NMJ,DUSP13
+FBgn0014020,NMJ,RHOA
+FBgn0014020,NMJ,RHOC
+FBgn0014020,NMJ,RHOB
+FBgn0014020,NMJ,RHOD
+FBgn0014020,NMJ,RHOF
+FBgn0061469,NMJ,UBE3A
+FBgn0061469,NMJ,HECTD2
+FBgn0039269,NMJ,LIN7B
+FBgn0039269,NMJ,LIN7C
+FBgn0039269,NMJ,LIN7A
+FBgn0039269,NMJ,PDZD11
+FBgn0032741,NMJ,HES2
+FBgn0032741,NMJ,HES1
+FBgn0032741,NMJ,HES4
+FBgn0032741,NMJ,HES5
+FBgn0032741,NMJ,BHLHE41
+FBgn0032741,NMJ,HES6
+FBgn0032741,NMJ,BHLHE40
+FBgn0037359,NMJ,MED27
+FBgn0025641,NMJ,DAAM1
+FBgn0025641,NMJ,DAAM2
+FBgn0040230,NMJ,KLHL20
+FBgn0040230,NMJ,KLHL17
+FBgn0011817,NMJ,NLK
+FBgn0037884,NMJ,ARFIP2
+FBgn0037884,NMJ,ARFIP1
+FBgn0013762,NMJ,CDK5
+FBgn0013762,NMJ,CDK2
+FBgn0013762,NMJ,CDK1
+FBgn0013762,NMJ,CDK16
+FBgn0013762,NMJ,CDK18
+FBgn0013762,NMJ,CDK15
+FBgn0013762,NMJ,CDK3
+FBgn0013762,NMJ,CDK14
+FBgn0002733,NMJ,HES6
+FBgn0002733,NMJ,HES2
+FBgn0002733,NMJ,HES1
+FBgn0002733,NMJ,HES4
+FBgn0002733,NMJ,BHLHE41
+FBgn0002733,NMJ,BHLHE40
+FBgn0004177,NMJ,PPP2CA
+FBgn0004177,NMJ,PPP2CB
+FBgn0034265,NMJ,SNX16
+FBgn0025743,NMJ,PAK4
+FBgn0025743,NMJ,PAK5
+FBgn0025743,NMJ,PAK6
+FBgn0038747,NMJ,ARHGAP17
+FBgn0038747,NMJ,ARHGAP44
+FBgn0038747,NMJ,SH3BP1
+FBgn0038747,NMJ,PDXP
+FBgn0026015,NMJ,TOP3B
+FBgn0026015,NMJ,PI4KA
+FBgn0011217,NMJ,UBE2D2
+FBgn0011217,NMJ,UBE2D3
+FBgn0011217,NMJ,UBE2D4
+FBgn0011217,NMJ,UBE2D1
+FBgn0011217,NMJ,UBE2DNL
+FBgn0011217,NMJ,UBE2E2
+FBgn0011217,NMJ,UBE2E3
+FBgn0011217,NMJ,UBE2E1
+FBgn0031375,NMJ,FEZF2
+FBgn0031375,NMJ,FEZF1
+FBgn0004574,NMJ,STXBP1
+FBgn0004574,NMJ,STXBP2
+FBgn0004574,NMJ,STXBP3
+FBgn0014133,NMJ,TMEM57
+FBgn0002791,NMJ,ANAPC2
+FBgn0011655,NMJ,SMAD4
+FBgn0037265,NMJ,SPG20
+FBgn0040465,NMJ,NA
+FBgn0025638,NMJ,RBX1
+FBgn0025638,NMJ,RNF7
+FBgn0010300,NMJ,TRIM3
+FBgn0010300,NMJ,TRIM2
+FBgn0003205,NMJ,KRAS
+FBgn0003205,NMJ,HRAS
+FBgn0003205,NMJ,NRAS
+FBgn0003205,NMJ,ERAS
+FBgn0003205,NMJ,RRAS2
+FBgn0003205,NMJ,RRAS
+FBgn0003205,NMJ,RAP1A
+FBgn0003205,NMJ,RAP1B
+FBgn0003205,NMJ,MRAS
+FBgn0003205,NMJ,RALB
+FBgn0003205,NMJ,RIT2
+FBgn0003205,NMJ,RIT1
+FBgn0003205,NMJ,RALA
+FBgn0038826,NMJ,SYNCRIP
+FBgn0038826,NMJ,HNRNPR
+FBgn0038826,NMJ,RBM46
+FBgn0038826,NMJ,RBM47
+FBgn0038826,NMJ,A1CF
+FBgn0038826,NMJ,DND1
+FBgn0086362,NMJ,NA
+FBgn0030276,NMJ,DYNC1LI2
+FBgn0030276,NMJ,DYNC1LI1
+FBgn0001319,NMJ,EBF3
+FBgn0001319,NMJ,EBF2
+FBgn0001319,NMJ,EBF1
+FBgn0001319,NMJ,EBF4
+FBgn0001122,NMJ,GNAO1
+FBgn0001122,NMJ,GNAI2
+FBgn0001122,NMJ,GNAI1
+FBgn0001122,NMJ,GNAT2
+FBgn0001122,NMJ,GNAT3
+FBgn0001122,NMJ,GNAI3
+FBgn0001122,NMJ,GNAZ
+FBgn0001122,NMJ,GNAT1
+FBgn0259789,NMJ,ZNF114
+FBgn0259176,NMJ,TSC22D1
+FBgn0259176,NMJ,TSC22D2
+FBgn0259176,NMJ,TSC22D4
+FBgn0259176,NMJ,TSC22D3
+FBgn0031256,NMJ,DNAJB11
+FBgn0011742,NMJ,ACTR2
+FBgn0264324,NMJ,DOCK3
+FBgn0264324,NMJ,DOCK4
+FBgn0264324,NMJ,DOCK1
+FBgn0264324,NMJ,DOCK5
+FBgn0264324,NMJ,DOCK2
+FBgn0016059,NMJ,SEMA6B
+FBgn0016059,NMJ,SEMA6D
+FBgn0016059,NMJ,SEMA6A
+FBgn0016059,NMJ,SEMA6C
+FBgn0000382,NMJ,PTPN11
+FBgn0000382,NMJ,PTPN6
+FBgn0262518,NMJ,RAB8A
+FBgn0262518,NMJ,RAB8B
+FBgn0262518,NMJ,RAB10
+FBgn0262518,NMJ,RAB13
+FBgn0039697,NMJ,ETFB
+FBgn0036448,NMJ,PTPN23
+FBgn0036448,NMJ,PDCD6IP
+FBgn0024836,NMJ,CELSR2
+FBgn0024836,NMJ,CELSR1
+FBgn0024836,NMJ,CELSR3
+FBgn0024836,NMJ,MIR4793
+FBgn0264959,NMJ,FRK
+FBgn0264959,NMJ,FYN
+FBgn0264959,NMJ,YES1
+FBgn0264959,NMJ,SRC
+FBgn0264959,NMJ,FGR
+FBgn0264959,NMJ,PTK6
+FBgn0264959,NMJ,TYK2
+FBgn0264959,NMJ,JAK1
+FBgn0264959,NMJ,JAK2
+FBgn0264959,NMJ,JAK3
+FBgn0264959,NMJ,BMX
+FBgn0264959,NMJ,LCK
+FBgn0264959,NMJ,BTK
+FBgn0264959,NMJ,TEC
+FBgn0264959,NMJ,HCK
+FBgn0264959,NMJ,LYN
+FBgn0264959,NMJ,TXK
+FBgn0264959,NMJ,BLK
+FBgn0264959,NMJ,ABL2
+FBgn0264959,NMJ,ABL1
+FBgn0264959,NMJ,SRMS
+FBgn0264959,NMJ,ITK
+FBgn0015296,NMJ,SHC1
+FBgn0015296,NMJ,SHC2
+FBgn0015296,NMJ,SHC3
+FBgn0015296,NMJ,SHC4
+FBgn0032451,NMJ,NIPA2
+FBgn0032451,NMJ,NIPAL1
+FBgn0032451,NMJ,NIPAL4
+FBgn0032451,NMJ,NIPA1
+FBgn0032451,NMJ,NIPAL3
+FBgn0032451,NMJ,NIPAL2
+FBgn0264607,Synaptic transmission,CAMK2D
+FBgn0264607,Synaptic transmission,CAMK2A
+FBgn0264607,Synaptic transmission,CAMK2G
+FBgn0264607,Synaptic transmission,CAMK2B
+FBgn0003371,Synaptic transmission,GSK3B
+FBgn0003371,Synaptic transmission,GSK3A
+FBgn0000635,Synaptic transmission,NCAM1
+FBgn0000635,Synaptic transmission,NCAM2
+FBgn0001624,Synaptic transmission,DLG1
+FBgn0001624,Synaptic transmission,DLG4
+FBgn0001624,Synaptic transmission,DLG2
+FBgn0001624,Synaptic transmission,DLG3
+FBgn0267698,Synaptic transmission,PAK1
+FBgn0267698,Synaptic transmission,PAK3
+FBgn0267698,Synaptic transmission,PAK2
+FBgn0000578,Synaptic transmission,ENAH
+FBgn0000578,Synaptic transmission,EVL
+FBgn0000578,Synaptic transmission,VASP
+FBgn0000017,Synaptic transmission,ABL2
+FBgn0000017,Synaptic transmission,ABL1
+FBgn0043010,Synaptic transmission,FBXO45
+FBgn0043010,Synaptic transmission,SPSB2
+FBgn0043010,Synaptic transmission,SPSB4
+FBgn0043010,Synaptic transmission,SPSB1
+FBgn0025637,Synaptic transmission,SKP1
+FBgn0259168,Synaptic transmission,DYRK1A
+FBgn0259168,Synaptic transmission,DYRK1B
+FBgn0259168,Synaptic transmission,DYRK3
+FBgn0259168,Synaptic transmission,HIPK2
+FBgn0259168,Synaptic transmission,HIPK1
+FBgn0259168,Synaptic transmission,HIPK3
+FBgn0259168,Synaptic transmission,DYRK4
+FBgn0259168,Synaptic transmission,DYRK2
+FBgn0011648,Synaptic transmission,SMAD1
+FBgn0011648,Synaptic transmission,SMAD5
+FBgn0011648,Synaptic transmission,SMAD9
+FBgn0011648,Synaptic transmission,SMAD3
+FBgn0011648,Synaptic transmission,SMAD2
+FBgn0035060,Synaptic transmission,EPS15L1
+FBgn0035060,Synaptic transmission,EPS15
+FBgn0015279,Synaptic transmission,PIK3CD
+FBgn0015279,Synaptic transmission,PIK3CB
+FBgn0015279,Synaptic transmission,PIK3CA
+FBgn0015279,Synaptic transmission,PIK3CG
+FBgn0266557,Synaptic transmission,CHD7
+FBgn0266557,Synaptic transmission,CHD9
+FBgn0266557,Synaptic transmission,CHD6
+FBgn0266557,Synaptic transmission,CHD8
+FBgn0030600,Synaptic transmission,MYCBP2
+FBgn0261788,Synaptic transmission,ANK2
+FBgn0261788,Synaptic transmission,ANK3
+FBgn0261788,Synaptic transmission,ANK1
+FBgn0011570,Synaptic transmission,CAPZB
+FBgn0031006,Synaptic transmission,RICTOR
+FBgn0050021,Synaptic transmission,MPP7
+FBgn0050021,Synaptic transmission,MPP3
+FBgn0050021,Synaptic transmission,MPP4
+FBgn0050021,Synaptic transmission,MPP5
+FBgn0050021,Synaptic transmission,CASK
+FBgn0050021,Synaptic transmission,MPP6
+FBgn0050021,Synaptic transmission,MPP1
+FBgn0050021,Synaptic transmission,MPP2
+FBgn0003520,Synaptic transmission,STAU2
+FBgn0003520,Synaptic transmission,STAU1
+FBgn0259483,Synaptic transmission,MOB4
+FBgn0259483,Synaptic transmission,HSPE1-MOB4
+FBgn0262866,Synaptic transmission,RPS6KA3
+FBgn0262866,Synaptic transmission,RPS6KA2
+FBgn0262866,Synaptic transmission,RPS6KA1
+FBgn0262866,Synaptic transmission,RPS6KA6
+FBgn0262866,Synaptic transmission,RPS6KB1
+FBgn0262866,Synaptic transmission,RPS6KB2
+FBgn0262866,Synaptic transmission,AKT1
+FBgn0262866,Synaptic transmission,AKT2
+FBgn0262866,Synaptic transmission,SGK2
+FBgn0262866,Synaptic transmission,RPS6KA5
+FBgn0262866,Synaptic transmission,AKT3
+FBgn0262866,Synaptic transmission,SGK1
+FBgn0262866,Synaptic transmission,RPS6KA4
+FBgn0020493,Synaptic transmission,SMAD7
+FBgn0020493,Synaptic transmission,SMAD6
+FBgn0041191,Synaptic transmission,RHEB
+FBgn0041191,Synaptic transmission,RHEBL1
+FBgn0033935,Synaptic transmission,MAPKAP1
+FBgn0021796,Synaptic transmission,MTOR
+FBgn0039617,Synaptic transmission,IGLON5
+FBgn0039617,Synaptic transmission,OPCML
+FBgn0039617,Synaptic transmission,NTM
+FBgn0039617,Synaptic transmission,NEGR1
+FBgn0039617,Synaptic transmission,LSAMP
+FBgn0262716,Synaptic transmission,ACTR3
+FBgn0262716,Synaptic transmission,ACTR3B
+FBgn0262716,Synaptic transmission,ACTR3C
+FBgn0003165,Synaptic transmission,PUM2
+FBgn0003165,Synaptic transmission,PUM1
+FBgn0003317,Synaptic transmission,ACVR1
+FBgn0003317,Synaptic transmission,ACVRL1
+FBgn0003317,Synaptic transmission,TGFBR1
+FBgn0003317,Synaptic transmission,BMPR1A
+FBgn0003317,Synaptic transmission,ACVR1C
+FBgn0003317,Synaptic transmission,ACVR1B
+FBgn0003317,Synaptic transmission,BMPR1B
+FBgn0263111,Synaptic transmission,CACNA1B
+FBgn0263111,Synaptic transmission,CACNA1A
+FBgn0263111,Synaptic transmission,CACNA1E
+FBgn0263111,Synaptic transmission,CACNA1C
+FBgn0263111,Synaptic transmission,CACNA1S
+FBgn0263111,Synaptic transmission,CACNA1D
+FBgn0263111,Synaptic transmission,CACNA1F
+FBgn0036372,Synaptic transmission,DBNL
+FBgn0036372,Synaptic transmission,DBN1
+FBgn0036372,Synaptic transmission,MIR6837
+FBgn0002526,Synaptic transmission,LAMA5
+FBgn0002526,Synaptic transmission,LAMA3
+FBgn0002526,Synaptic transmission,LAMA4
+FBgn0002526,Synaptic transmission,LAMA2
+FBgn0002526,Synaptic transmission,LAMC1
+FBgn0002526,Synaptic transmission,LAMA1
+FBgn0267002,Synaptic transmission,KIF1B
+FBgn0267002,Synaptic transmission,KIF1A
+FBgn0267002,Synaptic transmission,KIF1C
+FBgn0267002,Synaptic transmission,KIF13B
+FBgn0267002,Synaptic transmission,KIF13A
+FBgn0053094,Synaptic transmission,PACSIN2
+FBgn0053094,Synaptic transmission,PACSIN1
+FBgn0053094,Synaptic transmission,PACSIN3
+FBgn0053094,Synaptic transmission,ARFGAP3
+FBgn0024277,Synaptic transmission,TRIO
+FBgn0024277,Synaptic transmission,KALRN
+FBgn0024277,Synaptic transmission,ARHGEF25
+FBgn0029840,Synaptic transmission,RPTOR
+FBgn0035437,Synaptic transmission,STRIP1
+FBgn0035437,Synaptic transmission,STRIP2
+FBgn0034646,Synaptic transmission,RAE1
+FBgn0259108,Synaptic transmission,MAP1A
+FBgn0259108,Synaptic transmission,MAP1B
+FBgn0259108,Synaptic transmission,MAP1S
+FBgn0061469,Synaptic transmission,UBE3A
+FBgn0061469,Synaptic transmission,HECTD2
+FBgn0003169,Synaptic transmission,ACVR2B
+FBgn0003169,Synaptic transmission,ACVR2A
+FBgn0003169,Synaptic transmission,TGFBR2
+FBgn0003169,Synaptic transmission,BMPR2
+FBgn0040230,Synaptic transmission,KLHL20
+FBgn0040230,Synaptic transmission,KLHL17
+FBgn0034265,Synaptic transmission,SNX16
+FBgn0005198,Synaptic transmission,TSC2
+FBgn0262733,Synaptic transmission,SRC
+FBgn0262733,Synaptic transmission,FYN
+FBgn0262733,Synaptic transmission,FGR
+FBgn0262733,Synaptic transmission,FRK
+FBgn0262733,Synaptic transmission,YES1
+FBgn0262733,Synaptic transmission,LCK
+FBgn0262733,Synaptic transmission,HCK
+FBgn0262733,Synaptic transmission,LYN
+FBgn0262733,Synaptic transmission,BLK
+FBgn0262733,Synaptic transmission,SLA
+FBgn0262733,Synaptic transmission,SLA2
+FBgn0262733,Synaptic transmission,PTK6
+FBgn0262733,Synaptic transmission,TYK2
+FBgn0262733,Synaptic transmission,JAK1
+FBgn0262733,Synaptic transmission,JAK2
+FBgn0262733,Synaptic transmission,JAK3
+FBgn0262733,Synaptic transmission,BMX
+FBgn0262733,Synaptic transmission,BTK
+FBgn0262733,Synaptic transmission,TEC
+FBgn0262733,Synaptic transmission,TXK
+FBgn0262733,Synaptic transmission,ABL1
+FBgn0262733,Synaptic transmission,ABL2
+FBgn0262733,Synaptic transmission,SRMS
+FBgn0262733,Synaptic transmission,ITK
+FBgn0013762,Synaptic transmission,CDK5
+FBgn0013762,Synaptic transmission,CDK2
+FBgn0013762,Synaptic transmission,CDK1
+FBgn0013762,Synaptic transmission,CDK16
+FBgn0013762,Synaptic transmission,CDK18
+FBgn0013762,Synaptic transmission,CDK15
+FBgn0013762,Synaptic transmission,CDK3
+FBgn0013762,Synaptic transmission,CDK14
+FBgn0010379,Synaptic transmission,AKT2
+FBgn0010379,Synaptic transmission,AKT3
+FBgn0010379,Synaptic transmission,AKT1
+FBgn0010379,Synaptic transmission,SGK2
+FBgn0010379,Synaptic transmission,SGK1
+FBgn0010379,Synaptic transmission,RPS6KB1
+FBgn0010379,Synaptic transmission,RPS6KB2
+FBgn0010379,Synaptic transmission,SGK3
+FBgn0010379,Synaptic transmission,RPS6KA1
+FBgn0010379,Synaptic transmission,RPS6KA5
+FBgn0010379,Synaptic transmission,RPS6KA2
+FBgn0010379,Synaptic transmission,RPS6KA4
+FBgn0010379,Synaptic transmission,RPS6KA3
+FBgn0002791,Synaptic transmission,ANAPC2
+FBgn0034720,Synaptic transmission,KAZN
+FBgn0011655,Synaptic transmission,SMAD4
+FBgn0037265,Synaptic transmission,SPG20
+FBgn0038826,Synaptic transmission,SYNCRIP
+FBgn0038826,Synaptic transmission,HNRNPR
+FBgn0038826,Synaptic transmission,RBM46
+FBgn0038826,Synaptic transmission,RBM47
+FBgn0038826,Synaptic transmission,A1CF
+FBgn0038826,Synaptic transmission,DND1
+FBgn0001122,Synaptic transmission,GNAO1
+FBgn0001122,Synaptic transmission,GNAI2
+FBgn0001122,Synaptic transmission,GNAI1
+FBgn0001122,Synaptic transmission,GNAT2
+FBgn0001122,Synaptic transmission,GNAT3
+FBgn0001122,Synaptic transmission,GNAI3
+FBgn0001122,Synaptic transmission,GNAZ
+FBgn0001122,Synaptic transmission,GNAT1
+FBgn0011742,Synaptic transmission,ACTR2
+FBgn0010300,Synaptic transmission,TRIM3
+FBgn0010300,Synaptic transmission,TRIM2
+FBgn0039141,Synaptic transmission,SPAST
+FBgn0039141,Synaptic transmission,FIGNL1
+FBgn0053202,Synaptic transmission,PAPLN
+FBgn0053202,Synaptic transmission,USH2A
+FBgn0053202,Synaptic transmission,KIRREL2
+FBgn0053202,Synaptic transmission,LRIT1
+FBgn0053202,Synaptic transmission,SDK1
+FBgn0053202,Synaptic transmission,IGSF9B
+FBgn0053202,Synaptic transmission,LRIT3
+FBgn0053202,Synaptic transmission,KIRREL3
+FBgn0053202,Synaptic transmission,KIRREL
+FBgn0005427,Synaptic transmission,NRF1
+FBgn0032451,Synaptic transmission,NIPA2
+FBgn0032451,Synaptic transmission,NIPAL1
+FBgn0032451,Synaptic transmission,NIPAL4
+FBgn0032451,Synaptic transmission,NIPA1
+FBgn0032451,Synaptic transmission,NIPAL3
+FBgn0032451,Synaptic transmission,NIPAL2
+FBgn0261552,Cytoskeleton,NOVA2
+FBgn0261552,Cytoskeleton,NOVA1
+FBgn0265487,Cytoskeleton,MBNL2
+FBgn0265487,Cytoskeleton,MBNL1
+FBgn0265487,Cytoskeleton,MBNL3
+FBgn0265487,Cytoskeleton,ZC3H10
+FBgn0005411,Cytoskeleton,U2AF2
+FBgn0022986,Cytoskeleton,KHDRBS3
+FBgn0022986,Cytoskeleton,KHDRBS2
+FBgn0022986,Cytoskeleton,KHDRBS1
+FBgn0022986,Cytoskeleton,QKI
+FBgn0267791,Cytoskeleton,HNRNPK
+FBgn0267791,Cytoskeleton,PCBP4
+FBgn0267791,Cytoskeleton,PCBP3
+FBgn0267791,Cytoskeleton,PCBP2
+FBgn0267791,Cytoskeleton,MIR7-1
+FBgn0000662,Cytoskeleton,WTAP
+FBgn0031883,Cytoskeleton,RBM39
+FBgn0031883,Cytoskeleton,RBM23
+FBgn0265998,Cytoskeleton,CLK2
+FBgn0265998,Cytoskeleton,CLK4
+FBgn0265998,Cytoskeleton,CLK3
+FBgn0265998,Cytoskeleton,CLK1
+FBgn0024285,Cytoskeleton,SRSF11
+FBgn0024285,Cytoskeleton,SREK1
+FBgn0028577,Cytoskeleton,PUF60
+FBgn0265298,Cytoskeleton,SRSF2
+FBgn0265298,Cytoskeleton,SRSF8
+FBgn0265298,Cytoskeleton,SRSF10
+FBgn0003742,Cytoskeleton,TRA2A
+FBgn0003742,Cytoskeleton,TRA2B
+FBgn0052062,Cytoskeleton,RBFOX3
+FBgn0052062,Cytoskeleton,RBFOX2
+FBgn0052062,Cytoskeleton,RBFOX1
+FBgn0031456,Cytoskeleton,TNPO3
+FBgn0003261,Cytoskeleton,DDX17
+FBgn0003261,Cytoskeleton,DDX5
+FBgn0028474,Cytoskeleton,RBM25
+FBgn0003977,Cytoskeleton,KIAA1429
+FBgn0000114,Cytoskeleton,CELF2
+FBgn0000114,Cytoskeleton,CELF1
+FBgn0000114,Cytoskeleton,CELF6
+FBgn0000114,Cytoskeleton,CELF4
+FBgn0000114,Cytoskeleton,CELF3
+FBgn0000114,Cytoskeleton,CELF5
+FBgn0261792,Cytoskeleton,SNRPC
+FBgn0022984,Cytoskeleton,KHDRBS3
+FBgn0022984,Cytoskeleton,KHDRBS2
+FBgn0022984,Cytoskeleton,KHDRBS1
+FBgn0022984,Cytoskeleton,QKI
+FBgn0004401,Cytoskeleton,CIZ1
+FBgn0010247,Cytoskeleton,PARP1
+FBgn0010247,Cytoskeleton,PARP2
+FBgn0005649,Cytoskeleton,TIAL1
+FBgn0005649,Cytoskeleton,TIA1
+FBgn0264270,Cytoskeleton,ELAVL3
+FBgn0264270,Cytoskeleton,ELAVL2
+FBgn0264270,Cytoskeleton,ELAVL1
+FBgn0264270,Cytoskeleton,ELAVL4
+FBgn0035872,Cytoskeleton,CPSF6
+FBgn0035872,Cytoskeleton,CPSF7
+FBgn0001215,Cytoskeleton,HNRNPA2B1
+FBgn0001215,Cytoskeleton,HNRNPA1L2
+FBgn0001215,Cytoskeleton,HNRNPA3
+FBgn0001215,Cytoskeleton,HNRNPA1
+FBgn0001215,Cytoskeleton,HNRNPA0
+FBgn0001215,Cytoskeleton,MIR4444-1
+FBgn0001215,Cytoskeleton,HNRNPAB
+FBgn0001215,Cytoskeleton,DAZAP1
+FBgn0001215,Cytoskeleton,HNRNPD
+FBgn0016978,Cytoskeleton,SNRNP70
+FBgn0260944,Cytoskeleton,SRSF3
+FBgn0260944,Cytoskeleton,SRSF7
+FBgn0263396,Cytoskeleton,HNRNPAB
+FBgn0263396,Cytoskeleton,HNRNPDL
+FBgn0263396,Cytoskeleton,HNRNPD
+FBgn0263396,Cytoskeleton,HNRNPA1
+FBgn0263396,Cytoskeleton,HNRNPA1L2
+FBgn0263396,Cytoskeleton,HNRNPA3
+FBgn0263396,Cytoskeleton,HNRNPA2B1
+FBgn0032016,Cytoskeleton,METTL14
+FBgn0004237,Cytoskeleton,HNRNPA2B1
+FBgn0004237,Cytoskeleton,HNRNPA1L2
+FBgn0004237,Cytoskeleton,HNRNPA3
+FBgn0004237,Cytoskeleton,HNRNPA1
+FBgn0004237,Cytoskeleton,HNRNPA0
+FBgn0004237,Cytoskeleton,MIR4444-1
+FBgn0004237,Cytoskeleton,HNRNPAB
+FBgn0004237,Cytoskeleton,DAZAP1
+FBgn0004237,Cytoskeleton,HNRNPD
+FBgn0082831,Cytoskeleton,DIDO1
+FBgn0082831,Cytoskeleton,SPOCD1
+FBgn0082831,Cytoskeleton,PHF3
+FBgn0266917,Cytoskeleton,SF3A1
+FBgn0262737,Cytoskeleton,PCBP3
+FBgn0262737,Cytoskeleton,PCBP2
+FBgn0262737,Cytoskeleton,PCBP1
+FBgn0262737,Cytoskeleton,PCBP4
+FBgn0262737,Cytoskeleton,HNRNPK
+FBgn0036340,Cytoskeleton,SRRM1
+FBgn0011305,Cytoskeleton,SRSF7
+FBgn0011305,Cytoskeleton,SRSF3
+FBgn0017457,Cytoskeleton,U2AF1
+FBgn0017457,Cytoskeleton,U2AF1L4
+FBgn0017457,Cytoskeleton,U2AF1L5
+FBgn0017457,Cytoskeleton,ZRSR2
+FBgn0001942,Cytoskeleton,EIF4A1
+FBgn0001942,Cytoskeleton,EIF4A2
+FBgn0001942,Cytoskeleton,MIR1248
+FBgn0001942,Cytoskeleton,EIF4A3
+FBgn0011640,Cytoskeleton,RBM4B
+FBgn0011640,Cytoskeleton,RBM4
+FBgn0011640,Cytoskeleton,RBM14-RBM4
+FBgn0011640,Cytoskeleton,RBM14
+FBgn0027548,Cytoskeleton,RBM15B
+FBgn0027548,Cytoskeleton,RBM15
+FBgn0025790,Cytoskeleton,TARDBP
+FBgn0035235,Cytoskeleton,RBM12B
+FBgn0035235,Cytoskeleton,RBM12
+FBgn0037716,Cytoskeleton,SON
+FBgn0001179,Cytoskeleton,ERCC3
+FBgn0022985,Cytoskeleton,KHDRBS3
+FBgn0022985,Cytoskeleton,KHDRBS2
+FBgn0022985,Cytoskeleton,KHDRBS1
+FBgn0022985,Cytoskeleton,QKI
+FBgn0004587,Cytoskeleton,SRSF6
+FBgn0004587,Cytoskeleton,SRSF4
+FBgn0004587,Cytoskeleton,SRSF5
+FBgn0004587,Cytoskeleton,SRSF9
+FBgn0039139,Cytoskeleton,METTL3
+FBgn0003449,Cytoskeleton,SNRPA
+FBgn0003449,Cytoskeleton,SNRPB2
+FBgn0023216,Cytoskeleton,PARG
+FBgn0023216,Cytoskeleton,BPHL
+FBgn0264491,Cytoskeleton,QKI
+FBgn0264491,Cytoskeleton,KHDRBS3
+FBgn0264491,Cytoskeleton,KHDRBS2
+FBgn0264491,Cytoskeleton,KHDRBS1
+FBgn0039600,Cytoskeleton,PRPF39
+FBgn0014870,Cytoskeleton,FUBP1
+FBgn0014870,Cytoskeleton,FUBP3
+FBgn0014870,Cytoskeleton,KHSRP
+FBgn0014870,Cytoskeleton,MIR3940
+FBgn0004838,Cytoskeleton,DAZAP1
+FBgn0004838,Cytoskeleton,HNRNPA3
+FBgn0004838,Cytoskeleton,HNRNPA1
+FBgn0004838,Cytoskeleton,MSI2
+FBgn0004838,Cytoskeleton,MSI1
+FBgn0004838,Cytoskeleton,HNRNPA1L2
+FBgn0004838,Cytoskeleton,HNRNPA2B1
+FBgn0263391,NMJ,ADD1
+FBgn0263391,NMJ,ADD2
+FBgn0263391,NMJ,ADD3
+FBgn0020618,NMJ,RACK1
+FBgn0020510,NMJ,ABI2
+FBgn0020510,NMJ,ABI1
+FBgn0020510,NMJ,ABI3
+FBgn0027509,NMJ,TBCD
+FBgn0010397,NMJ,LMNA
+FBgn0010397,NMJ,LMNB1
+FBgn0010397,NMJ,LMNB2
+FBgn0010397,NMJ,LMNTD1
+FBgn0010397,NMJ,MIR7108
+FBgn0039994,NMJ,ARHGAP18
+FBgn0039994,NMJ,ARHGAP40
+FBgn0039994,NMJ,ARHGAP28
+FBgn0027948,NMJ,CKAP5
+FBgn0033692,NMJ,WASHC1
+FBgn0033692,NMJ,WASH3P
+FBgn0033692,NMJ,LOC102723897
+FBgn0033692,NMJ,WASH6P
+FBgn0033692,NMJ,WASH2P
+FBgn0041781,NMJ,WASF3
+FBgn0041781,NMJ,WASF1
+FBgn0041781,NMJ,WASF2
+FBgn0004117,NMJ,TPM3
+FBgn0004117,NMJ,TPM2
+FBgn0004117,NMJ,TPM1
+FBgn0004117,NMJ,TPM4
+FBgn0003475,NMJ,SPIRE1
+FBgn0003475,NMJ,SPIRE2
+FBgn0011202,NMJ,DIAPH2
+FBgn0011202,NMJ,DIAPH3
+FBgn0011202,NMJ,DIAPH1
+FBgn0011202,NMJ,GRID2IP
+FBgn0002525,NMJ,LMNA
+FBgn0002525,NMJ,LMNB1
+FBgn0002525,NMJ,LMNB2
+FBgn0002525,NMJ,LMNTD1
+FBgn0002525,NMJ,MIR7108
+FBgn0034577,NMJ,CAPZA1
+FBgn0034577,NMJ,CAPZA2
+FBgn0034577,NMJ,CAPZA3
+FBgn0038369,NMJ,ARPC3
+FBgn0031437,NMJ,ARPC5
+FBgn0031437,NMJ,ARPC5L
+FBgn0001961,NMJ,ARPC1A
+FBgn0001961,NMJ,ARPC1B
+FBgn0001105,NMJ,GNB1
+FBgn0001105,NMJ,GNB4
+FBgn0001105,NMJ,GNB2
+FBgn0001105,NMJ,GNB3
+FBgn0032859,NMJ,ARPC2
+FBgn0263197,NMJ,CAMSAP2
+FBgn0263197,NMJ,CAMSAP1
+FBgn0263197,NMJ,CAMSAP3
+FBgn0051363,NMJ,HN1L
+FBgn0051363,NMJ,HN1
+FBgn0000256,NMJ,FMN2
+FBgn0000256,NMJ,FMN1
+FBgn0061198,NMJ,BRK1
+FBgn0003392,NMJ,DNM1
+FBgn0003392,NMJ,DNM2
+FBgn0003392,NMJ,DNM3
+FBgn0003392,NMJ,DNM1P34
+FBgn0003392,NMJ,DNM1L
+FBgn0023081,NMJ,CDC42BPA
+FBgn0023081,NMJ,CDC42BPG
+FBgn0023081,NMJ,CDC42BPB
+FBgn0023081,NMJ,DMPK
+FBgn0023081,NMJ,ROCK1
+FBgn0023081,NMJ,ROCK2
+FBgn0004908,NMJ,ARL2
+FBgn0004908,NMJ,ARL2-SNX15
+FBgn0001250,NMJ,ITGA8
+FBgn0001250,NMJ,ITGA2B
+FBgn0001250,NMJ,ITGA5
+FBgn0001250,NMJ,ITGAV
+FBgn0036980,NMJ,RHOBTB2
+FBgn0036980,NMJ,RHOBTB1
+FBgn0243516,NMJ,WIPF1
+FBgn0243516,NMJ,WIPF2
+FBgn0026620,NMJ,TACC1
+FBgn0026620,NMJ,TACC2
+FBgn0026620,NMJ,TACC3
+FBgn0021760,NMJ,CLASP1
+FBgn0021760,NMJ,CLASP2
+FBgn0264695,NMJ,MYH7
+FBgn0264695,NMJ,MYH7B
+FBgn0264695,NMJ,MYH15
+FBgn0264695,NMJ,MYH6
+FBgn0264695,NMJ,MYH3
+FBgn0264695,NMJ,MYH2
+FBgn0264695,NMJ,MYH4
+FBgn0264695,NMJ,MYH1
+FBgn0264695,NMJ,MYH8
+FBgn0264695,NMJ,MYH13
+FBgn0264695,NMJ,MYO5B
+FBgn0264695,NMJ,MYH9
+FBgn0264695,NMJ,MYH10
+FBgn0264695,NMJ,MYH11
+FBgn0264695,NMJ,MYO5C
+FBgn0264695,NMJ,MYH14
+FBgn0264695,NMJ,MYO5A
+FBgn0015589,NMJ,APC2
+FBgn0015589,NMJ,APC
+FBgn0004921,NMJ,GNG7
+FBgn0004921,NMJ,GNG12
+FBgn0004921,NMJ,GNG11
+FBgn0004921,NMJ,GNG10
+FBgn0004921,NMJ,GNG5
+FBgn0004921,NMJ,GNG2
+FBgn0004921,NMJ,GNG3
+FBgn0004921,NMJ,GNG4
+FBgn0004921,NMJ,GNG8
+FBgn0004921,NMJ,GNGT1
+FBgn0004921,NMJ,GNG13
+FBgn0004921,NMJ,GNGT2
+FBgn0261560,NMJ,EIF4EBP2
+FBgn0261560,NMJ,EIF4EBP1
+FBgn0261560,NMJ,EIF4EBP3
+FBgn0004449,NMJ,TENM2
+FBgn0004449,NMJ,TENM1
+FBgn0004449,NMJ,TENM4
+FBgn0004449,NMJ,TENM3
+FBgn0038320,NMJ,CYFIP1
+FBgn0038320,NMJ,CYFIP2
+FBgn0260945,NMJ,ULK1
+FBgn0260945,NMJ,ULK2
+FBgn0260945,NMJ,ULK3
+FBgn0029095,NMJ,EPS8L2
+FBgn0029095,NMJ,EPS8
+FBgn0029095,NMJ,EPS8L1
+FBgn0029095,NMJ,EPS8L3
+FBgn0036819,NMJ,DTNBP1
+FBgn0036819,NMJ,DBNDD2
+FBgn0036819,NMJ,DBNDD1
+FBgn0263289,NMJ,LRRC1
+FBgn0263289,NMJ,SCRIB
+FBgn0019968,NMJ,KIF13B
+FBgn0019968,NMJ,KIF13A
+FBgn0019968,NMJ,KIF1B
+FBgn0019968,NMJ,KIF1A
+FBgn0019968,NMJ,KIF1C
+FBgn0015790,NMJ,RAB11A
+FBgn0015790,NMJ,RAB11B
+FBgn0032465,NMJ,YIPF5
+FBgn0032465,NMJ,YIPF7
+FBgn0014010,NMJ,RAB5B
+FBgn0014010,NMJ,RAB5C
+FBgn0014010,NMJ,RAB5A
+FBgn0014010,NMJ,RAB22A
+FBgn0014010,NMJ,RAB17
+FBgn0014010,NMJ,RAB31
+FBgn0041188,NMJ,ATXN2
+FBgn0041188,NMJ,ATXN2L
+FBgn0038659,NMJ,SH3GL3
+FBgn0038659,NMJ,SH3GL1
+FBgn0038659,NMJ,SH3GL2
+FBgn0000044,NMJ,ACTB
+FBgn0000044,NMJ,ACTG1
+FBgn0000044,NMJ,ACTC1
+FBgn0000044,NMJ,ACTG2
+FBgn0000044,NMJ,ACTA1
+FBgn0000044,NMJ,ACTA2
+FBgn0000044,NMJ,ACTBL2
+FBgn0000044,NMJ,POTEI
+FBgn0000044,NMJ,POTEJ
+FBgn0000044,NMJ,POTEF
+FBgn0000044,NMJ,ACTRT3
+FBgn0000044,NMJ,ACTR1B
+FBgn0000044,NMJ,ACTR1A
+FBgn0000044,NMJ,POTEE
+FBgn0031866,NMJ,NLGN4X
+FBgn0031866,NMJ,NLGN1
+FBgn0031866,NMJ,NLGN3
+FBgn0031866,NMJ,NLGN4Y
+FBgn0031866,NMJ,NLGN2
+FBgn0267001,NMJ,TENM3
+FBgn0267001,NMJ,TENM4
+FBgn0267001,NMJ,TENM1
+FBgn0267001,NMJ,TENM2
+FBgn0027505,NMJ,RAB3GAP2
+FBgn0036896,NMJ,MAP3K13
+FBgn0036896,NMJ,MAP3K12
+FBgn0034310,NMJ,NUP85
+FBgn0015803,NMJ,ARHGEF6
+FBgn0015803,NMJ,ARHGEF7
+FBgn0034691,NMJ,SYNJ1
+FBgn0034691,NMJ,SYNJ2
+FBgn0003169,NMJ,ACVR2B
+FBgn0003169,NMJ,ACVR2A
+FBgn0003169,NMJ,TGFBR2
+FBgn0003169,NMJ,BMPR2
+FBgn0003380,NMJ,KCNA1
+FBgn0003380,NMJ,KCNA2
+FBgn0003380,NMJ,KCNA3
+FBgn0003380,NMJ,KCNA5
+FBgn0003380,NMJ,KCNA7
+FBgn0003380,NMJ,KCNA10
+FBgn0003380,NMJ,KCNA4
+FBgn0003380,NMJ,KCNA6
+FBgn0026080,NMJ,KAT5
+FBgn0026080,NMJ,KAT8
+FBgn0026080,NMJ,KAT7
+FBgn0038947,NMJ,SAR1B
+FBgn0038947,NMJ,SAR1A
+FBgn0026317,NMJ,TSC1
+FBgn0034072,NMJ,DAG1
+FBgn0014009,NMJ,RAB2A
+FBgn0014009,NMJ,RAB2B
+FBgn0039450,NMJ,YIF1B
+FBgn0039450,NMJ,YIF1A
+FBgn0038975,NMJ,NRXN1
+FBgn0038975,NMJ,NRXN3
+FBgn0038975,NMJ,NRXN2
+FBgn0039213,Signalling,ATL2
+FBgn0039213,Signalling,ATL1
+FBgn0039213,Signalling,ATL3
+FBgn0039213,Signalling,RNF112
+FBgn0039141,Signalling,SPAST
+FBgn0039141,Signalling,FIGNL1
+FBgn0262518,Signalling,RAB8A
+FBgn0262518,Signalling,RAB8B
+FBgn0262518,Signalling,RAB10
+FBgn0262518,Signalling,RAB13
+FBgn0000253,Traffic,CALM1
+FBgn0000253,Traffic,CALM3
+FBgn0000253,Traffic,CALML3
+FBgn0000253,Traffic,CALM2
+FBgn0000253,Traffic,CALML4
+FBgn0000253,Traffic,CABP4
+FBgn0000253,Traffic,CABP5
+FBgn0000253,Traffic,CALML5
+FBgn0000253,Traffic,CABP7
+FBgn0000253,Traffic,CABP1
+FBgn0000253,Traffic,CABP2
+FBgn0000253,Traffic,CALN1
+FBgn0000253,Traffic,C2orf61
+FBgn0041605,Traffic,CPLX1
+FBgn0041605,Traffic,CPLX2
+FBgn0030608,Traffic,PLIN1
+FBgn0030608,Traffic,PLIN2
+FBgn0030608,Traffic,PLIN3
+FBgn0030608,Traffic,PLIN5
+FBgn0011726,Traffic,CFL2
+FBgn0011726,Traffic,DSTN
+FBgn0011726,Traffic,CFL1
+FBgn0086357,Traffic,SEC61A2
+FBgn0086357,Traffic,SEC61A1
+FBgn0261873,Traffic,MPP5
+FBgn0261873,Traffic,CASK
+FBgn0261873,Traffic,MPP6
+FBgn0261873,Traffic,MPP7
+FBgn0261873,Traffic,MPP1
+FBgn0261873,Traffic,MPP2
+FBgn0261873,Traffic,MPP3
+FBgn0261873,Traffic,MPP4
+FBgn0005355,Traffic,SUFU
+FBgn0000352,Traffic,KIF7
+FBgn0000352,Traffic,KIF27
+FBgn0001079,Traffic,STK36
+FBgn0026207,Traffic,NUP88
+FBgn0031187,Traffic,USP2
+FBgn0031187,Traffic,USP21
+FBgn0031187,Traffic,USP8
+FBgn0003310,Traffic,NA
+FBgn0264978,Traffic,SCFD1
+FBgn0002413,Traffic,CSNK1D
+FBgn0002413,Traffic,CSNK1E
+FBgn0002413,Traffic,LOC400927-CSNK1E
+FBgn0002413,Traffic,CSNK1A1
+FBgn0002413,Traffic,CSNK1A1L
+FBgn0052654,Traffic,SEC16A
+FBgn0052654,Traffic,SEC16B
+FBgn0263006,Traffic,ATP2A1
+FBgn0263006,Traffic,ATP2A3
+FBgn0263006,Traffic,ATP2A2
+FBgn0263006,Traffic,ATP2C2
+FBgn0263006,Traffic,ATP2C1
+FBgn0266670,Traffic,EXOC2
+FBgn0013343,Traffic,STX1A
+FBgn0013343,Traffic,STX1B
+FBgn0013343,Traffic,STX2
+FBgn0013343,Traffic,STX3
+FBgn0013343,Traffic,STX4
+FBgn0013343,Traffic,STX11
+FBgn0013343,Traffic,STX19
+FBgn0004636,Traffic,RAP1A
+FBgn0004636,Traffic,RAP1B
+FBgn0004636,Traffic,RRAS2
+FBgn0004636,Traffic,RRAS
+FBgn0004636,Traffic,KRAS
+FBgn0004636,Traffic,HRAS
+FBgn0004636,Traffic,RAP2B
+FBgn0004636,Traffic,RAP2A
+FBgn0004636,Traffic,RAP2C
+FBgn0030685,Traffic,ARHGAP26
+FBgn0030685,Traffic,ARHGAP42
+FBgn0030685,Traffic,ARHGAP10
+FBgn0030685,Traffic,OPHN1
+FBgn0039302,Traffic,RANBP2
+FBgn0039302,Traffic,RGPD3
+FBgn0039302,Traffic,RGPD1
+FBgn0039302,Traffic,RGPD2
+FBgn0039302,Traffic,RGPD4
+FBgn0039302,Traffic,RGPD6
+FBgn0039302,Traffic,RGPD8
+FBgn0039302,Traffic,RGPD5
+FBgn0039302,Traffic,RANBP1
+FBgn0011225,Traffic,MYO6
+FBgn0004598,Traffic,PCSK5
+FBgn0004598,Traffic,PCSK4
+FBgn0004598,Traffic,FURIN
+FBgn0004598,Traffic,PCSK6
+FBgn0004598,Traffic,PCSK2
+FBgn0004598,Traffic,PCSK1
+FBgn0004598,Traffic,PCSK7
+FBgn0262866,Traffic,RPS6KA3
+FBgn0262866,Traffic,RPS6KA2
+FBgn0262866,Traffic,RPS6KA1
+FBgn0262866,Traffic,RPS6KA6
+FBgn0262866,Traffic,RPS6KB1
+FBgn0262866,Traffic,RPS6KB2
+FBgn0262866,Traffic,AKT1
+FBgn0262866,Traffic,AKT2
+FBgn0262866,Traffic,SGK2
+FBgn0262866,Traffic,RPS6KA5
+FBgn0262866,Traffic,AKT3
+FBgn0262866,Traffic,SGK1
+FBgn0262866,Traffic,RPS6KA4
+FBgn0041585,Traffic,ORAI1
+FBgn0041585,Traffic,ORAI3
+FBgn0041585,Traffic,ORAI2
+FBgn0014018,Traffic,NFKB1
+FBgn0014018,Traffic,NFKB2
+FBgn0014018,Traffic,RELB
+FBgn0014018,Traffic,RELA
+FBgn0014018,Traffic,REL
+FBgn0025864,Traffic,DENND4A
+FBgn0025864,Traffic,DENND4C
+FBgn0025864,Traffic,DENND4B
+FBgn0003321,Traffic,NXF1
+FBgn0003321,Traffic,NXF3
+FBgn0003321,Traffic,NXF5
+FBgn0003321,Traffic,NXF2B
+FBgn0003321,Traffic,NXF2
+FBgn0038065,Traffic,SNX12
+FBgn0038065,Traffic,SNX3
+FBgn0030695,Traffic,PGLYRP3
+FBgn0030695,Traffic,PGLYRP4
+FBgn0030695,Traffic,PGLYRP1
+FBgn0030695,Traffic,PGLYRP2
+FBgn0015622,Traffic,CANX
+FBgn0015622,Traffic,CLGN
+FBgn0036141,Traffic,WLS
+FBgn0029006,Traffic,SMURF2
+FBgn0029006,Traffic,SMURF1
+FBgn0029006,Traffic,ITCH
+FBgn0029006,Traffic,NEDD4L
+FBgn0029006,Traffic,NEDD4
+FBgn0029006,Traffic,WWP2
+FBgn0014396,Traffic,TIMELESS
+FBgn0086913,Traffic,RAB26
+FBgn0086913,Traffic,RAB37
+FBgn0002638,Traffic,RCC1
+FBgn0021761,Traffic,NUP155
+FBgn0028400,Traffic,SYT4
+FBgn0028400,Traffic,SYT11
+FBgn0028400,Traffic,TC2N
+FBgn0010051,Traffic,ITPR1
+FBgn0010051,Traffic,ITPR2
+FBgn0010051,Traffic,ITPR3
+FBgn0024234,Traffic,BMP7
+FBgn0024234,Traffic,BMP6
+FBgn0024234,Traffic,BMP5
+FBgn0024234,Traffic,BMP8B
+FBgn0024234,Traffic,BMP8A
+FBgn0024234,Traffic,GDF1
+FBgn0024234,Traffic,LEFTY1
+FBgn0024234,Traffic,BMP10
+FBgn0024234,Traffic,GDF15
+FBgn0024234,Traffic,TGFB2
+FBgn0024234,Traffic,NODAL
+FBgn0024234,Traffic,BMP2
+FBgn0024234,Traffic,TGFB3
+FBgn0024234,Traffic,GDF2
+FBgn0024234,Traffic,GDF3
+FBgn0024234,Traffic,GDF9
+FBgn0024234,Traffic,TGFB1
+FBgn0024234,Traffic,LEFTY2
+FBgn0024234,Traffic,GDF10
+FBgn0024234,Traffic,INHA
+FBgn0024234,Traffic,BMP15
+FBgn0024234,Traffic,BMP3
+FBgn0024234,Traffic,BMP4
+FBgn0035762,Traffic,RINT1
+FBgn0001316,Traffic,NA
+FBgn0264493,Traffic,SPOP
+FBgn0264493,Traffic,SPOPL
+FBgn0031455,Traffic,SNAPIN
+FBgn0020497,Traffic,XPO1
+FBgn0260744,Traffic,SLC35F6
+FBgn0025678,Traffic,PDIA6
+FBgn0038947,Traffic,SAR1B
+FBgn0038947,Traffic,SAR1A
+FBgn0262126,Traffic,SEC24C
+FBgn0262126,Traffic,SEC24D
+FBgn0000273,Traffic,PRKACB
+FBgn0000273,Traffic,PRKACA
+FBgn0000273,Traffic,PRKACG
+FBgn0000273,Traffic,PRKX
+FBgn0023479,Traffic,PRSS12
+FBgn0010660,Traffic,NUP214
+FBgn0036448,Traffic,PTPN23
+FBgn0036448,Traffic,PDCD6IP
+FBgn0044871,Traffic,GOSR1
+FBgn0040475,Traffic,SNX18
+FBgn0040475,Traffic,SNX33
+FBgn0040475,Traffic,SNX9
+FBgn0259173,Traffic,SRRM1
+FBgn0010391,Traffic,SRPRA
+FBgn0045073,Traffic,STIM1
+FBgn0045073,Traffic,STIM2
+FBgn0015789,Traffic,RAB10
+FBgn0015789,Traffic,RAB8B
+FBgn0015789,Traffic,RAB13
+FBgn0015789,Traffic,RAB8A
+FBgn0035900,Traffic,ZC3H3
+FBgn0000635,Stress,NCAM1
+FBgn0000635,Stress,NCAM2
+FBgn0000253,Stress,CALM1
+FBgn0000253,Stress,CALM3
+FBgn0000253,Stress,CALML3
+FBgn0000253,Stress,CALM2
+FBgn0000253,Stress,CALML4
+FBgn0000253,Stress,CABP4
+FBgn0000253,Stress,CABP5
+FBgn0000253,Stress,CALML5
+FBgn0000253,Stress,CABP7
+FBgn0000253,Stress,CABP1
+FBgn0000253,Stress,CABP2
+FBgn0000253,Stress,CALN1
+FBgn0000253,Stress,C2orf61
+FBgn0022382,Stress,PRKAR2A
+FBgn0022382,Stress,PRKAR2B
+FBgn0022382,Stress,PRKAR1B
+FBgn0022382,Stress,PRKAR1A
+FBgn0029095,Stress,EPS8L2
+FBgn0029095,Stress,EPS8
+FBgn0029095,Stress,EPS8L1
+FBgn0029095,Stress,EPS8L3
+FBgn0004635,Stress,RHBDL3
+FBgn0004635,Stress,RHBDL1
+FBgn0004635,Stress,RHBDL2
+FBgn0013750,Stress,ARF6
+FBgn0001624,Stress,DLG1
+FBgn0001624,Stress,DLG4
+FBgn0001624,Stress,DLG2
+FBgn0001624,Stress,DLG3
+FBgn0003165,Stress,PUM2
+FBgn0003165,Stress,PUM1
+FBgn0027932,Stress,NA
+FBgn0003301,Stress,ADCY1
+FBgn0003301,Stress,ADCY3
+FBgn0003301,Stress,ADCY8
+FBgn0003301,Stress,ADCY6
+FBgn0003301,Stress,ADCY4
+FBgn0003301,Stress,ADCY2
+FBgn0003301,Stress,ADCY5
+FBgn0003301,Stress,ADCY7
+FBgn0036697,Stress,ROGDI
+FBgn0000273,Stress,PRKACB
+FBgn0000273,Stress,PRKACA
+FBgn0000273,Stress,PRKACG
+FBgn0000273,Stress,PRKX
+FBgn0029823,Stress,SHMT1
+FBgn0029823,Stress,SHMT2
+FBgn0029823,Stress,MIR6778
+FBgn0000055,Stress,HPGD
+FBgn0005672,Stress,TRADD
+FBgn0003969,Stress,RASA1
+FBgn0012036,Stress,ALDH2
+FBgn0012036,Stress,ALDH1B1
+FBgn0012036,Stress,ALDH1A1
+FBgn0012036,Stress,ALDH1A2
+FBgn0012036,Stress,ALDH1A3
+FBgn0012036,Stress,ALDH16A1
+FBgn0012036,Stress,ALDH8A1
+FBgn0012036,Stress,ALDH1L2
+FBgn0012036,Stress,ALDH1L1
+FBgn0012036,Stress,ALDH9A1
+FBgn0037884,Stress,ARFIP2
+FBgn0037884,Stress,ARFIP1
+FBgn0003371,Stress,GSK3B
+FBgn0003371,Stress,GSK3A
+FBgn0003429,Stress,KCNMA1
+FBgn0003429,Stress,KCNU1
+FBgn0003479,Stress,RAD51
+FBgn0003479,Stress,DMC1
+FBgn0002413,Stress,CSNK1D
+FBgn0002413,Stress,CSNK1E
+FBgn0002413,Stress,LOC400927-CSNK1E
+FBgn0002413,Stress,CSNK1A1
+FBgn0002413,Stress,CSNK1A1L
+FBgn0023076,Stress,CLOCK
+FBgn0023076,Stress,NPAS2
+FBgn0023076,Stress,PASD1
+FBgn0003068,Stress,PER3
+FBgn0003068,Stress,PER2
+FBgn0003068,Stress,PER1
+FBgn0025777,Stress,HOMER2
+FBgn0025777,Stress,HOMER1
+FBgn0025777,Stress,HOMER3
+FBgn0004435,Stress,GNAQ
+FBgn0004435,Stress,GNA11
+FBgn0004435,Stress,GNA14
+FBgn0004435,Stress,GNA15
+FBgn0004435,Stress,GNAT2
+FBgn0004435,Stress,GNAZ
+FBgn0004435,Stress,GNAT3
+FBgn0004367,Stress,ATR
+FBgn0011286,Stress,RYR2
+FBgn0011286,Stress,RYR1
+FBgn0011286,Stress,RYR3
+FBgn0026575,Stress,GTF3A
+FBgn0026575,Stress,THBS3
+FBgn0036816,Stress,SLC13A4
+FBgn0036816,Stress,SLC13A3
+FBgn0036816,Stress,SLC13A5
+FBgn0036816,Stress,SLC13A2
+FBgn0036816,Stress,SLC13A1
+FBgn0004512,Stress,ABCB11
+FBgn0004512,Stress,ABCB4
+FBgn0004512,Stress,ABCB1
+FBgn0004512,Stress,ABCB5
+FBgn0004512,Stress,ABCB8
+FBgn0043791,Stress,ALPL
+FBgn0043791,Stress,ALPPL2
+FBgn0043791,Stress,ALPI
+FBgn0043791,Stress,ALPP
+FBgn0028400,Stress,SYT4
+FBgn0028400,Stress,SYT11
+FBgn0028400,Stress,TC2N
+FBgn0010051,Stress,ITPR1
+FBgn0010051,Stress,ITPR2
+FBgn0010051,Stress,ITPR3
+FBgn0039357,Stress,SLC25A26
+FBgn0003380,Stress,KCNA1
+FBgn0003380,Stress,KCNA2
+FBgn0003380,Stress,KCNA3
+FBgn0003380,Stress,KCNA5
+FBgn0003380,Stress,KCNA7
+FBgn0003380,Stress,KCNA10
+FBgn0003380,Stress,KCNA4
+FBgn0003380,Stress,KCNA6
+FBgn0050169,Stress,BRCA2
+FBgn0023094,Stress,ARNTL
+FBgn0023094,Stress,ARNTL2
+FBgn0263395,Stress,MAP4K3
+FBgn0263395,Stress,MAP4K5
+FBgn0263395,Stress,MAP4K2
+FBgn0263395,Stress,MAP4K1
+FBgn0039882,Stress,SLC52A3
+FBgn0039882,Stress,SLC52A2
+FBgn0039882,Stress,SLC52A1
+FBgn0004784,Stress,PRKCG
+FBgn0004784,Stress,PRKCB
+FBgn0004784,Stress,PRKCA
+FBgn0030038,Stress,BLMH
+FBgn0015222,Stress,FTH1
+FBgn0015222,Stress,FTHL17
+FBgn0015222,Stress,FTMT
+FBgn0015221,Stress,FTMT
+FBgn0032456,Stress,ABCC3
+FBgn0032456,Stress,ABCC1
+FBgn0032456,Stress,ABCC6
+FBgn0032456,Stress,ABCC2
+FBgn0032456,Stress,ABCC8
+FBgn0032456,Stress,ABCC9
+FBgn0032456,Stress,ABCC4
+FBgn0032456,Stress,ABCC10
+FBgn0032456,Stress,ABCC12
+FBgn0032456,Stress,ABCC11
+FBgn0032456,Stress,ABCC5
+FBgn0002022,Stress,SLC39A7
+FBgn0002022,Stress,SLC39A13
+FBgn0038681,Stress,CYP24A1
+FBgn0038681,Stress,CYP27A1
+FBgn0038681,Stress,CYP27B1
+FBgn0038681,Stress,CYP27C1
+FBgn0032151,Stress,CHRFAM7A
+FBgn0032151,Stress,CHRNA7
+FBgn0032151,Stress,CHRNA9
+FBgn0032151,Stress,CHRND
+FBgn0032151,Stress,CHRNB2
+FBgn0032151,Stress,CHRNA6
+FBgn0032151,Stress,CHRNA2
+FBgn0032151,Stress,CHRNB1
+FBgn0032151,Stress,CHRNA1
+FBgn0032151,Stress,CHRNA4
+FBgn0032151,Stress,CHRNA10
+FBgn0032151,Stress,CHRNA5
+FBgn0032151,Stress,CHRNB3
+FBgn0032151,Stress,CHRNG
+FBgn0032151,Stress,CHRNE
+FBgn0032151,Stress,CHRNA3
+FBgn0032151,Stress,CHRNB4
+FBgn0033631,Stress,SOD3
+FBgn0033631,Stress,SOD1
+FBgn0264978,Stress,SCFD1
+FBgn0038771,Stress,ESD
+FBgn0035432,Stress,SLC30A1
+FBgn0035432,Stress,SLC30A10
+FBgn0005626,Stress,TH
+FBgn0005626,Stress,TPH2
+FBgn0005626,Stress,PAH
+FBgn0005626,Stress,TPH1
+FBgn0264078,Synaptic transmission,FLOT2
+FBgn0264078,Synaptic transmission,FLOT1
+FBgn0031450,Synaptic transmission,HGS
+FBgn0034708,Synaptic transmission,VPS35
+FBgn0038065,Synaptic transmission,SNX12
+FBgn0038065,Synaptic transmission,SNX3
+FBgn0045866,Synaptic transmission,TMED10
+FBgn0036141,Synaptic transmission,WLS
+FBgn0036448,Synaptic transmission,PTPN23
+FBgn0036448,Synaptic transmission,PDCD6IP
+FBgn0029709,Synaptic transmission,TMED2
+FBgn0035001,Signalling,STK10
+FBgn0035001,Signalling,SLK
+FBgn0004868,Signalling,GDI1
+FBgn0004868,Signalling,GDI2
+FBgn0037754,Signalling,DIRAS2
+FBgn0037754,Signalling,DIRAS1
+FBgn0037754,Signalling,DIRAS3
+FBgn0037116,Signalling,ALS2
+FBgn0037116,Signalling,ALS2CL
+FBgn0037116,Signalling,MORN4
+FBgn0032020,Signalling,RABIF
+FBgn0031882,Signalling,RAB30
+FBgn0015794,Signalling,RAB18
+FBgn0015793,Signalling,RAB43
+FBgn0015793,Signalling,RAB19
+FBgn0015793,Signalling,ISY1
+FBgn0032821,Signalling,ARHGAP33
+FBgn0032821,Signalling,ARHGAP32
+FBgn0032821,Signalling,ARHGAP31
+FBgn0032821,Signalling,ARHGAP30
+FBgn0036980,Signalling,RHOBTB2
+FBgn0036980,Signalling,RHOBTB1
+FBgn0026378,Signalling,CHM
+FBgn0026378,Signalling,CHML
+FBgn0032210,Signalling,CYLD
+FBgn0266521,NMJ,STMN4
+FBgn0266521,NMJ,STMN3
+FBgn0266521,NMJ,STMN2
+FBgn0266521,NMJ,STMN1
+FBgn0041605,NMJ,CPLX1
+FBgn0041605,NMJ,CPLX2
+FBgn0002921,NMJ,ATP1A3
+FBgn0002921,NMJ,ATP1A1
+FBgn0002921,NMJ,ATP1A2
+FBgn0002921,NMJ,ATP1A4
+FBgn0002921,NMJ,ATP12A
+FBgn0002921,NMJ,ATP4A
+FBgn0001291,NMJ,JUN
+FBgn0001291,NMJ,JUND
+FBgn0001291,NMJ,JUNB
+FBgn0260934,NMJ,MARK3
+FBgn0260934,NMJ,MARK4
+FBgn0260934,NMJ,MARK1
+FBgn0260934,NMJ,MARK2
+FBgn0260934,NMJ,SIK3
+FBgn0086677,NMJ,NA
+FBgn0036376,NMJ,PPFIBP2
+FBgn0036376,NMJ,PPFIBP1
+FBgn0003360,NMJ,SLC25A4
+FBgn0003360,NMJ,SLC25A5
+FBgn0003360,NMJ,SLC25A6
+FBgn0003360,NMJ,SLC25A31
+FBgn0001297,NMJ,FOSL2
+FBgn0001297,NMJ,FOSL1
+FBgn0001297,NMJ,FOS
+FBgn0001297,NMJ,FOSB
+FBgn0001297,NMJ,JDP2
+FBgn0001297,NMJ,ATF3
+FBgn0001297,NMJ,BATF
+FBgn0001297,NMJ,BATF2
+FBgn0001297,NMJ,BATF3
+FBgn0001297,NMJ,ATF7
+FBgn0001297,NMJ,CREB5
+FBgn0001297,NMJ,ATF2
+FBgn0000173,NMJ,UBE2N
+FBgn0000173,NMJ,UBE2NL
+FBgn0016975,Synaptic transmission,STON2
+FBgn0016975,Synaptic transmission,STON1-GTF2A1L
+FBgn0016975,Synaptic transmission,GTF2A1
+FBgn0016975,Synaptic transmission,STON1
+FBgn0016976,Synaptic transmission,NA
+FBgn0028582,Synaptic transmission,EPN1
+FBgn0028582,Synaptic transmission,EPN2
+FBgn0028582,Synaptic transmission,EPN3
+FBgn0028582,Synaptic transmission,ENTHD1
+FBgn0028582,Synaptic transmission,CLINT1
+FBgn0023388,Synaptic transmission,ITSN2
+FBgn0023388,Synaptic transmission,ITSN1
+FBgn0004636,Synaptic transmission,RAP1A
+FBgn0004636,Synaptic transmission,RAP1B
+FBgn0004636,Synaptic transmission,RRAS2
+FBgn0004636,Synaptic transmission,RRAS
+FBgn0004636,Synaptic transmission,KRAS
+FBgn0004636,Synaptic transmission,HRAS
+FBgn0004636,Synaptic transmission,RAP2B
+FBgn0004636,Synaptic transmission,RAP2A
+FBgn0004636,Synaptic transmission,RAP2C
+FBgn0036192,Synaptic transmission,BLOC1S6
+FBgn0034691,Synaptic transmission,SYNJ1
+FBgn0034691,Synaptic transmission,SYNJ2
+FBgn0264855,Synaptic transmission,AP2A2
+FBgn0264855,Synaptic transmission,AP2A1
+FBgn0004575,Synaptic transmission,SYN3
+FBgn0004575,Synaptic transmission,SYN1
+FBgn0004575,Synaptic transmission,SYN2
+FBgn0031455,Synaptic transmission,SNAPIN
+FBgn0038816,Synaptic transmission,LRRK1
+FBgn0038816,Synaptic transmission,LRRK2

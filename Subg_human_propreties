@@ -1,0 +1,52 @@
+modulo,is_connected,islands
+adult behavior,FALSE,13
+border follicle cell migration,FALSE,18
+cell growth,FALSE,17
+cell recognition,FALSE,15
+cellular homeostasis,FALSE,12
+cognition,FALSE,10
+endocytosis,FALSE,11
+import into cell,FALSE,11
+learning or memory,FALSE,5
+locomotory behavior,FALSE,12
+MAPK cascade,FALSE,16
+membrane organization,FALSE,14
+multicellular organism aging,FALSE,3
+negative regulation of catabolic process,FALSE,13
+neuromuscular synaptic transmission,FALSE,8
+neuron recognition,FALSE,15
+neurotransmitter secretion,FALSE,17
+neurotransmitter transport,FALSE,17
+phospholipid metabolic process,FALSE,50
+positive regulation of hydrolase activity,FALSE,15
+positive regulation of molecular function,FALSE,22
+protein localization to membrane,FALSE,8
+Ras protein signal transduction,FALSE,10
+receptor-mediated endocytosis,FALSE,11
+regulation of actin cytoskeleton organization,FALSE,8
+regulation of actin filament-based process,FALSE,10
+regulation of cellular localization,FALSE,10
+regulation of cellular response to stress,FALSE,12
+regulation of endocytosis,FALSE,8
+regulation of GTPase activity,FALSE,9
+regulation of hydrolase activity,FALSE,23
+regulation of kinase activity,FALSE,15
+regulation of neuromuscular junction development,FALSE,6
+regulation of neurotransmitter levels,FALSE,3
+regulation of supramolecular fiber organization,FALSE,7
+regulation of synapse assembly,FALSE,12
+regulation of synaptic growth at neuromuscular junction,FALSE,6
+regulation of transferase activity,FALSE,16
+regulation of vesicle-mediated transport,FALSE,11
+response to antibiotic,FALSE,8
+response to drug,FALSE,13
+response to ethanol,FALSE,12
+response to toxic substance,FALSE,17
+signal release,FALSE,19
+signal release from synapse,FALSE,17
+signal transduction by protein phosphorylation,FALSE,10
+small GTPase mediated signal transduction,FALSE,11
+stress-activated protein kinase signaling cascade,FALSE,3
+synaptic growth at neuromuscular junction,FALSE,3
+synaptic vesicle cycle,FALSE,8
+vesicle-mediated transport in synapse,FALSE,9

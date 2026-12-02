@@ -1,0 +1,52 @@
+modulo,is_connected,islands,main_component_size,size_of_graph,percentage_of_main_on_total
+adult behavior,FALSE,13,138,150,92
+border follicle cell migration,FALSE,18,719,736,97.69021739130434
+cell growth,FALSE,17,363,379,95.77836411609498
+cell recognition,FALSE,15,144,159,90.56603773584906
+cellular homeostasis,FALSE,12,372,383,97.12793733681463
+cognition,FALSE,10,245,255,96.07843137254902
+endocytosis,FALSE,11,463,473,97.88583509513742
+import into cell,FALSE,11,569,579,98.27288428324698
+learning or memory,FALSE,5,230,235,97.87234042553192
+locomotory behavior,FALSE,12,151,162,93.20987654320987
+MAPK cascade,FALSE,16,343,358,95.81005586592178
+membrane organization,FALSE,14,555,569,97.53954305799648
+multicellular organism aging,FALSE,3,113,115,98.26086956521739
+negative regulation of catabolic process,FALSE,13,249,263,94.67680608365019
+neuromuscular synaptic transmission,FALSE,8,57,64,89.0625
+neuron recognition,FALSE,15,124,139,89.20863309352518
+neurotransmitter secretion,FALSE,17,136,152,89.47368421052632
+neurotransmitter transport,FALSE,17,163,179,91.06145251396647
+phospholipid metabolic process,FALSE,50,169,231,73.16017316017316
+positive regulation of hydrolase activity,FALSE,15,88,102,86.27450980392157
+positive regulation of molecular function,FALSE,22,275,297,92.5925925925926
+protein localization to membrane,FALSE,8,325,332,97.89156626506023
+Ras protein signal transduction,FALSE,10,175,184,95.1086956521739
+receptor-mediated endocytosis,FALSE,11,164,175,93.71428571428572
+regulation of actin cytoskeleton organization,FALSE,8,237,244,97.1311475409836
+regulation of actin filament-based process,FALSE,10,286,295,96.94915254237289
+regulation of cellular localization,FALSE,10,487,496,98.18548387096774
+regulation of cellular response to stress,FALSE,12,415,426,97.41784037558685
+regulation of endocytosis,FALSE,8,415,422,98.34123222748815
+regulation of GTPase activity,FALSE,9,404,414,97.58454106280193
+regulation of hydrolase activity,FALSE,23,98,120,81.66666666666667
+regulation of kinase activity,FALSE,15,389,403,96.52605459057072
+regulation of neuromuscular junction development,FALSE,6,407,412,98.7864077669903
+regulation of neurotransmitter levels,FALSE,3,161,163,98.77300613496932
+regulation of supramolecular fiber organization,FALSE,7,322,328,98.17073170731707
+regulation of synapse assembly,FALSE,12,220,232,94.82758620689656
+regulation of synaptic growth at neuromuscular junction,FALSE,6,409,414,98.79227053140096
+regulation of transferase activity,FALSE,16,273,288,94.79166666666666
+regulation of vesicle-mediated transport,FALSE,11,460,470,97.87234042553192
+response to antibiotic,FALSE,8,58,65,89.23076923076924
+response to drug,FALSE,13,1479,1491,99.19517102615694
+response to ethanol,FALSE,12,82,94,87.2340425531915
+response to toxic substance,FALSE,17,165,181,91.16022099447514
+signal release,FALSE,19,254,273,93.04029304029304
+signal release from synapse,FALSE,17,136,152,89.47368421052632
+signal transduction by protein phosphorylation,FALSE,10,2296,2305,99.60954446854664
+small GTPase mediated signal transduction,FALSE,11,366,377,97.08222811671088
+stress-activated protein kinase signaling cascade,FALSE,3,104,106,98.11320754716981
+synaptic growth at neuromuscular junction,FALSE,3,201,203,99.01477832512316
+synaptic vesicle cycle,FALSE,8,226,233,96.99570815450643
+vesicle-mediated transport in synapse,FALSE,9,246,254,96.8503937007874
